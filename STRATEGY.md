@@ -4,7 +4,44 @@ Account: @sheltrx (Instagram Professional), posted through the Windsor.ai connec
 Audience: everyone, Zomato-style. Relate everyday life to where people live: PG, hostel, flat, housing society, gate, guard, neighbours, deliveries, visitors. Brand page, not an information page.
 Approval: nothing is posted without Dhiraj's explicit "approve" in the Claude app.
 
-## DIRECTION RESET (20 Nov 2026, decided by Dhiraj)
+## LOCKED PLAN (27 Nov 2026, confirmed by Dhiraj). This section overrides everything below it.
+
+### Positioning
+- Page promise: "Har khabar ka ghar ka pata" (shown on every slide). Motive: "ye page smart hai".
+- Every post takes a big news story and shows, as a chain, how it reaches the reader's home: kitchen, rent, electricity, EMI, salary, PG food. The reader leaves understanding the story and able to explain it.
+- Topic mix: about 70% close to home (rent, food prices, electricity and water, safety, moving cities for work, PG/hostel/housing rules, budget/GST effects); about 30% big world stories (war, oil, tech), always ending at the home.
+- Bio from day 1: "Har khabar ka ghar ka pata · by SheltrX". Product never pitched. A reveal post ("Ye page kaun chalata hai?") around month 3, only when Dhiraj says so.
+
+### Guardrails
+- Politics only as EFFECT (budget, GST, rent laws, tariffs). No posts about elections, politicians, parties or religion.
+- No jokes about tragedies, deaths, disasters, attacks.
+- Zero wrong facts: every number from 2 reliable sources; last slide lists sources; Dhiraj sees source links with each approval. If a mistake is found, post a correction openly.
+- No generic memes or one-line jokes. Humour only when it comes naturally inside a smart post.
+
+### Formats (Mon, Wed, Fri, Sun)
+| Day | Format | What |
+| --- | --- | --- |
+| Mon | GHAR TAK | 6-8 slide chain: cover hook, what happened, 2-3 verified numbers, the chain to the home, "Yaad rakhna" takeaway, sources |
+| Wed | SACH YA JHOOTH | a viral claim of the week checked: claim, verdict stamp (SACH / JHOOTH / AADHA SACH), what is actually true, sources |
+| Fri | GHAR TAK | second chain of the week |
+| Sun | EK NUMBER | 2-3 slides: one striking number of the week, what it means for the home, source |
+Each carousel is written so it can later become a reel (same slides + voiceover).
+
+### Look (LOCKED)
+- Editorial carousel, 1080x1350, built ONLY with tools/make_carousel.py (see its docstring for the spec). Paper #F6F4EE slides, navy #18293D cover and takeaway, purple #6856E6 emphasis, Poppins headlines, Inter body, series tag + slide number + rule at top, "sheltrx · har khabar ka ghar ka pata" at bottom.
+- Mascot Shelu is SMALL and only a signature: wearing round glasses and holding a teacher's pointer stick (tools/shel.py teacher_svg). Only on the cover and the takeaway slide. Never the hero of the post, never a joke character.
+- Reference sample: samples/ghar-tak-hormuz/.
+- tools/make_post.py and the old 2D joke posts are retired.
+
+### Schedule (IST)
+| What | When | Approval |
+| --- | --- | --- |
+| Feed carousel | Mon, Wed, Fri, Sun at 7:00 PM | Options sent by 12:00 noon the same day; Dhiraj must approve |
+| Stories | Only on approved special occasions, live at 12:00 AM (midnight) | List approved at the start of the month; each story design sent for approval at 12:00 noon the day before |
+| Monthly occasions list | 1st of every month | Dhiraj approves which days |
+No regular story after each post. Nothing is published without Dhiraj's explicit approval; if not approved by 7 PM (posts) or by midnight (stories), nothing goes out.
+
+## HISTORY: DIRECTION RESET (20 Nov 2026, decided by Dhiraj)
 
 The 2D flat character posts were judged childish and dated. Posting is PAUSED (the "Shelu post approval" scheduled task is disabled) until the new direction is final.
 

@@ -73,8 +73,23 @@ def shel(expr="neutral", cx=540, cy=690, s=1.0, props=()):
     if "laptop" in props:
         g.append('<rect x="-130" y="120" width="260" height="96" rx="12" fill="#cfd6e0"/><circle cx="0" cy="168" r="14" fill="#fff"/>'
                  f'<circle cx="-140" cy="196" r="26" fill="{PURPLE}" stroke="{DARK}" stroke-width="6"/><circle cx="140" cy="196" r="26" fill="{PURPLE}" stroke="{DARK}" stroke-width="6"/>')
+    if "glasses" in props:
+        for ex in (-80, 80):
+            g.append(f'<circle cx="{ex}" cy="10" r="62" fill="none" stroke="{NAVY}" stroke-width="11"/>')
+        g.append(f'<path d="M-18 4 q18 -14 36 0" stroke="{NAVY}" stroke-width="11" fill="none"/>')
+        g.append(f'<path d="M-142 0 L-178 -14 M142 0 L178 -14" stroke="{NAVY}" stroke-width="11" stroke-linecap="round"/>')
+    if "stick" in props:
+        g.append('<line x1="150" y1="150" x2="330" y2="-170" stroke="#b9793f" stroke-width="16" stroke-linecap="round"/>'
+                 '<circle cx="330" cy="-170" r="12" fill="#18293D"/>'
+                 f'<circle cx="150" cy="150" r="30" fill="{PURPLE}" stroke="{DARK}" stroke-width="6"/>')
     g.append("</g>")
     return "".join(g)
+
+
+def teacher_svg(expr="happy", size=220):
+    """Small signature mascot: Shelu with glasses and a pointer stick (LOCKED, 27 Nov 2026)."""
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{int(size*1.05)}" viewBox="-200 -200 560 420">'
+            + shel(expr, 0, 0, 1.0, ("glasses", "stick")) + '</svg>')
 
 
 if __name__ == "__main__":

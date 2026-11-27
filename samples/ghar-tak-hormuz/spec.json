@@ -1,0 +1,10 @@
+{"series": "GHAR TAK",
+ "slides": [
+  {"type": "cover", "kicker": "Iran war · Hormuz", "title": "Samundar ki ek patli gali.\nTumhari *rasoi ka cylinder* usi se hoke aata hai.", "sub": "Swipe karo, poori chain samjho."},
+  {"type": "text", "title": "Ye gali hai *Strait of Hormuz*", "body": "Iran aur Oman ke beech ka patla samundari raasta. Gulf ka tel aur gas yahin se duniya tak jaata hai. Feb 2026 mein Iran war shuru hone ke baad se ye danger zone hai."},
+  {"type": "stat", "stat": "41%", "title": "India ke crude ka hissa jo 2025 mein Hormuz se aaya", "body": "Aur LPG ka bhi ek bada hissa isi raaste se aata hai.", "src": "S&P Global, Down To Earth"},
+  {"type": "stat", "stat": "5x", "title": "War ke baad Gulf se tanker ka *bhaada*", "body": "Jan-Feb mein lagbhag $0.95 prati barrel tha.", "src": "ThePrint, 9 Nov 2026"},
+  {"type": "chain", "title": "Ab chain dekho", "steps": ["Hormuz mein khatra", "Tanker ka bhaada aur insurance", "India ka import bill", "LPG ka daam", "Tumhari rasoi"]},
+  {"type": "takeaway", "title": "Agli baar cylinder mehnga ho,\nto yaad rakhna: kahani *Hormuz* se shuru hui thi.", "body": "LPG ke daam crude se jude hote hain."},
+  {"type": "sources", "items": ["S&P Global: India weighs alternate crudes as Iran conflict drags on, 5 Mar 2026", "Down To Earth: Oil and gas prices surge as West Asia conflict disrupts Hormuz", "ThePrint: West Asia crisis hits India's Gulf oil shipping, tanker freight costs up 5x, 9 Nov 2026", "Upstox: Oil is swapping ships mid-sea to reach India, 5 Nov 2026"]}
+ ]}
