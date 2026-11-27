@@ -1,0 +1,11 @@
+{"series": "GHAR TAK",
+ "slides": [
+  {"type": "cover", "kicker": "US tariff · 25 Nov", "title": "America ne India ke liye ek number bola: *17%*.\nIska asar factory se hote hue *ghar ki kamai* tak jaata hai.", "sub": "Swipe karo, poori chain samjho."},
+  {"type": "text", "title": "Hua kya?", "body": "America ke trade office ne Indian saaman par 25% tariff ka proposal diya hai. Agar India trade deal sign kare, to ye 17% tak aa sakta hai. Tariff yaani America mein bikne wale Indian saaman par lagne wala tax."},
+  {"type": "stat", "stat": "17%", "title": "India par, *deal hone par*", "body": "Bangladesh, Cambodia aur Thailand par 18%. China aur Vietnam par 20%. Ye sab bhi deal ki shart par.", "src": "CNBC, 26 Nov 2026"},
+  {"type": "stat", "stat": "1%", "title": "Kai Asian deshon se India ki *badhat*", "body": "Sunne mein chhota. Par jab do desh ek hi kapda ya part bech rahe hon, to itna farak order dila sakta hai.", "src": "GTRI via Business Standard, 26 Nov 2026"},
+  {"type": "text", "title": "Kin cheezon par *asar*?", "body": "Kapde, chemicals, electronics, solar products aur gaadiyan. In sectors ko US market mein price par fayda mil sakta hai, agar deal ho jaaye."},
+  {"type": "chain", "title": "Ab chain dekho", "steps": ["America ka tariff", "US mein Indian saaman ka daam", "Export ke orders", "Factory ka kaam aur shifts", "Ghar ki kamai"]},
+  {"type": "takeaway", "title": "Trade deal ki khabar Delhi aur Washington ki lagti hai.\nPar uska *asar* factory wale ghar tak aata hai.", "body": "Deal abhi hui nahi hai. Exporters ki body EEPC kehti hai ki ye proposal India ki badhat kam bhi kar sakta hai."},
+  {"type": "sources", "items": ["CNBC: How Trump's latest tariff moves hand India an edge over rival Asian exporters, 26 Nov 2026", "Business Standard: New US tariff may give India edge over Asian peers if trade deal done: GTRI, 26 Nov 2026", "Financial Express (via TheReader): US tariff proposal favours India over Vietnam, ASEAN, 26 Nov 2026", "SteelOrbis: EEPC says Indian exporters face risk of erosion of competitive edge, 27 Nov 2026"]}
+ ]}
