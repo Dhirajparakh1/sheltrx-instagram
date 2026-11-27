@@ -1,4 +1,4 @@
-status: APPROVED by Dhiraj in chat, 27 Nov 4:46 PM IST (publish at 7 PM as a 5-image carousel, no story)
+status: POSTED (carousel media id 18104063633643210; published 27 Nov, 7:01 PM IST; approved by Dhiraj in chat 4:46 PM IST; no incident at the concert found before posting)
 format: GHAR TAK (Friday), 5 slides
 post_time: 2026-11-27 19:00 IST
 note: before publishing, check the news for any incident at the concert; if anything has happened, do not post and ask Dhiraj.
