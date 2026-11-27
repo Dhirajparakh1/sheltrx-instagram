@@ -38,9 +38,10 @@ Each carousel is written so it can later become a reel (same slides + voiceover)
 | What | When | Approval |
 | --- | --- | --- |
 | Feed carousel | Mon, Wed, Fri, Sun at 7:00 PM | Options sent by 12:00 noon the same day; Dhiraj must approve |
-| Stories | Only on approved special occasions, live at 12:00 AM (midnight) | List approved at the start of the month; each story design sent for approval at 12:00 noon the day before |
+| Post story | Right after every feed post goes live (7 PM) | Covered by the post approval; the story is ONLY the post's first slide (01.jpg), nothing else |
+| Festival stories | Only on approved special occasions, live at 12:00 AM (midnight) | List approved at the start of the month; each story design sent for approval at 12:00 noon the day before |
 | Monthly occasions list | 1st of every month | Dhiraj approves which days |
-No regular story after each post. Nothing is published without Dhiraj's explicit approval; if not approved by 7 PM (posts) or by midnight (stories), nothing goes out.
+Nothing is published without Dhiraj's explicit approval; if not approved by 7 PM (posts) or by midnight (stories), nothing goes out.
 
 ## HISTORY: DIRECTION RESET (20 Nov 2026, decided by Dhiraj)
 
