@@ -86,7 +86,8 @@ def slide_html(spec, s, i, n, story=False):
     elif t == "text":
         inner = f'<h2>{rich(s["title"])}</h2><p>{esc(s.get("body",""))}</p>'
     elif t == "stat":
-        inner = (f'<div class="stat">{esc(s["stat"])}</div><h2>{rich(s["title"])}</h2>'
+        fs = 230 if len(s["stat"]) <= 5 else (160 if len(s["stat"]) <= 8 else 120)
+        inner = (f'<div class="stat" style="font-size:{fs}px">{esc(s["stat"])}</div><h2>{rich(s["title"])}</h2>'
                  + (f'<p>{esc(s["body"])}</p>' if s.get("body") else "")
                  + (f'<div class="src">Source: {esc(s["src"])}</div>' if s.get("src") else ""))
     elif t == "chain":

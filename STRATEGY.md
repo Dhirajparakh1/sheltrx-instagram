@@ -21,9 +21,10 @@ Approval: nothing is posted without Dhiraj's explicit "approve" in the Claude ap
 ### Formats (Mon, Wed, Fri, Sun)
 | Day | Format | What |
 | --- | --- | --- |
-| Mon | GHAR TAK | 6-8 slide chain: cover hook, what happened, 2-3 verified numbers, the chain to the home, "Yaad rakhna" takeaway, sources |
+| Mon | GHAR TAK | 4-5 slides MAX (Dhiraj, 27 Nov: 8 was too many): cover hook, what happened, 2-3 verified numbers, the chain to the home, "Yaad rakhna" takeaway, sources |
 | Wed | SACH YA JHOOTH | a viral claim of the week checked: claim, verdict stamp (SACH / JHOOTH / AADHA SACH), what is actually true, sources |
-| Fri | GHAR TAK | second chain of the week |
+| Fri | GHAR TAK | second one of the week, also 4-5 slides |
+Pick stories people will actually care about (surprising, personal, close to the home). Dry policy stories (e.g. tariff proposals) were rejected as boring.
 | Sun | EK NUMBER | 2-3 slides: one striking number of the week, what it means for the home, source |
 Each carousel is written so it can later become a reel (same slides + voiceover).
 
