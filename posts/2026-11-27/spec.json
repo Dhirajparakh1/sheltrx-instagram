@@ -1,8 +1,8 @@
 {"series": "GHAR TAK",
  "slides": [
-  {"type": "cover", "kicker": "ICMR survey · 26 Nov", "title": "India ke har 3 mein se 2 teenagers mein ek cheez ki kami hai.\nAur wo *iron nahi* hai.", "sub": "Swipe karo."},
-  {"type": "stat", "stat": "66%", "title": "10 se 19 saal ke bachchon mein *Vitamin B12* ki kami", "body": "Ladke 66.1%, ladkiyan 65.4%. ICMR-NIN ka national survey.", "src": "PTI, Deccan Chronicle, 27 Nov 2026"},
-  {"type": "stat", "stat": "36% vs 65%", "title": "Ladkiyon mein *iron* ki kami vs *B12* ki kami", "body": "Par India ke nutrition programmes ka focus ab tak iron aur folic acid par raha hai. B12 ki jaanch routine nahi hai.", "src": "PTI, Matrix News, 27 Nov 2026"},
-  {"type": "takeaway", "title": "Ghar ki thali bhari dikhti hai.\nPar *bhari* aur *poori* alag cheez hai.", "body": "Ghar mein teenager hai, to agli baar doctor se B12 ke baare mein zaroor poochna."},
-  {"type": "sources", "items": ["PTI via Awaz The Voice: Two-thirds of Indian adolescents have vitamin B12 deficiency: ICMR survey, 27 Nov 2026", "Deccan Chronicle: Nearly two-thirds of Indian adolescents have vitamin B12 deficiency, 27 Nov 2026", "The Hindu: Two-thirds of adolescents in India are deficient in vitamin B12, 26 Nov 2026", "Matrix News: ICMR survey finds vitamin B12 deficiency in about two-thirds of Indian adolescents"]}
+  {"type": "cover", "kicker": "Mumbai · Diljit concert", "title": "Ek email aaya.\nAur *500 se zyada policewale* ek concert par lag gaye.", "sub": "Swipe karo, poori chain samjho."},
+  {"type": "stat", "stat": "500+", "title": "Policewale Mahalaxmi Racecourse par, aaj ke *Diljit* show ke liye", "body": "26 Nov ko, 26/11 ki barsi par, ek email aaya. Usme Amitabh Bachchan ke ghar Jalsa, Diljit ke concert aur Metro stations ke naam the. Police jaanch kar rahi hai.", "src": "Daily Pioneer, The Hans India, 27 Nov 2026"},
+  {"type": "chain", "title": "Ab chain dekho", "steps": ["Ek dhamki bhara email", "Police alert", "Bomb squad ki talaashi", "Gate par extra checking", "Tumhari lambi line"]},
+  {"type": "takeaway", "title": "Gate par lambi checking ho, to gussa mat karna.\nWo kisi aur ki *dhamki* ki keemat hai.", "body": "Isliye har dhamki par poori taiyaari hoti hai, jab tak jaanch puri na ho."},
+  {"type": "sources", "items": ["Daily Pioneer: Over 500 police personnel deployed for Diljit Dosanjh's Mumbai concert after bomb threat, 27 Nov 2026", "The Hans India: Amitabh Bachchan's Jalsa, Diljit Dosanjh's Mumbai concert face bomb threat, 27 Nov 2026", "The420.in: Mumbai Police investigate bomb threat targeting Amitabh Bachchan's home and Diljit's concert, 27 Nov 2026"]}
  ]}
