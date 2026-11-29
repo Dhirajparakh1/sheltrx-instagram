@@ -1,0 +1,32 @@
+{
+ "series": "EK NUMBER",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Delhi · Hawa",
+   "title": "News mein Delhi ka *ek* AQI aata hai.\nTumhare mohalle ka kitna hai?",
+   "sub": "Swipe karo, number dekho."
+  },
+  {
+   "type": "stat",
+   "stat": "2x+",
+   "title": "Ek hi subah, ek hi shehar. Sabse kharab station, sabse saaf wale se *double* se zyada.",
+   "body": "28 Nov: CRRI Mathura Rd 333, Lodhi Rd 148.\n26 Nov: Anand Vihar 327, Aurobindo Marg 139.\nShehar ka average? 'Poor', 200 ke upar.",
+   "src": "CPCB data via Business Standard, Outlook, IANS, 26-28 Nov 2026"
+  },
+  {
+   "type": "takeaway",
+   "title": "Delhi ka AQI ek average hai.\nTumhare *ghar* ka number alag ho sakta hai.",
+   "body": "Subah walk ya bachchon ko bahar bhejne se pehle, apne sabse paas wale station ka AQI dekho."
+  },
+  {
+   "type": "sources",
+   "items": [
+    "Business Standard: Delhi's poor air streak continues, AQI at 226, 26 Nov 2026",
+    "Outlook India: Delhi AQI today, air stays 'poor', 27 Nov 2026",
+    "Business Standard (via News Minimalist): Delhi AQI worsens to 252, six stations 'very poor', 28 Nov 2026",
+    "IANS (Telangana Today), NationPress: Delhi AQI 279, 'poor', 28 Nov 2026"
+   ]
+  }
+ ]
+}
