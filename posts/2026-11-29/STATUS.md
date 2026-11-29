@@ -1,4 +1,4 @@
-status: APPROVED (approved by Dhiraj in the Claude app, 29 Nov ~1:20 PM IST; to publish at 7:00 PM IST)
+status: ON HOLD (7 PM check found Delhi AQI worsened to 329 "very poor" on 29 Nov; slide 2 line "Poor, 200 ke upar" outdated. Not posted; corrected slide 2 + sources sent to Dhiraj for approval)
 format: EK NUMBER (Sunday), 4 slides
 post_time: 2026-11-29 19:00 IST
 story: story.jpg (slide 01 fitted on 1080x1920)
