@@ -3,40 +3,36 @@
  "slides": [
   {
    "type": "cover",
-   "kicker": "1 December · kal se",
-   "title": "Kal se pump par\n*card swipe* mehnga\npad sakta hai.",
-   "sub": "Swipe karo, dekho jeb par kya badla."
+   "kicker": "World Chess Championship · Geneva",
+   "title": "Aaj 7:30 baje\n*Gukesh* apna taj\nbachane baithega.",
+   "sub": "Ghar par chai ke saath dekhna. Pehle ye samjho."
   },
   {
    "type": "stat",
-   "stat": "1%",
-   "title": "SBI Card ki nayi fee, *poore* fuel bill par",
-   "body": "Ek billing cycle mein fuel Rs 50,000 se upar gaya, to poore amount par 1%. Rs 55,000 = Rs 550 fee. Transport ka ek payment Rs 30,000 se upar ho, to us par bhi 1%.",
-   "src": "Outlook Money, 17 Nov · Credsense, 26 Nov 2026"
+   "stat": "2-3",
+   "title": "Gukesh *peeche* hain, 20 saal ke Sindarov se",
+   "body": "Pehle 4 game draw. Phir 29 Nov ko Game 5 Sindarov ne jeeta. Kul 14 game, jo pehle 7.5 point laaye, wahi champion.",
+   "src": "ChessBase India, National Herald, World Chess, 29 Nov 2026"
   },
   {
-   "type": "chain",
-   "title": "Aur kal kya-kya badlega",
-   "steps": [
-    "Tata cars avg 0.5% mehngi",
-    "Is saal ki chauthi hike",
-    "LPG ka naya rate kal subah",
-    "Abhi Delhi cylinder Rs 942",
-    "Tumhara mahine ka budget"
-   ]
+   "type": "stat",
+   "stat": "$200K",
+   "title": "Har jeete hue game ka *inaam*",
+   "body": "Poora prize fund $2.5 million hai. Har jeet par $200,000, baaki paisa dono mein barabar baatega.",
+   "src": "World Chess, ChessBase India"
   },
   {
    "type": "takeaway",
-   "title": "Statement aaye, to\n*fee wali line*\nzaroor padhna.",
-   "body": "Rs 50,000 ki limit poore billing cycle ki hai, ek swipe ki nahi."
+   "title": "Ek haar se match\nkhatam nahi hota.\n*9 game* baaki hain.",
+   "body": "2024 mein Gukesh ne Ding Liren ko 7.5-6.5 se haraya tha. Aaj Game 6 mein white unke paas."
   },
   {
    "type": "sources",
    "items": [
-    "Outlook Money: SBI Credit Card charges to change from December 1, 17 Nov 2026",
-    "Credsense: SBI Card 1% fee on fuel and transport from 1 December 2026, 26 Nov 2026",
-    "Free Press Journal + Sahi: Tata Motors 0.5% average price hike from 1 Dec, 24 Nov 2026",
-    "Goodreturns (29 Nov) + India TV (1 Nov 2026): Delhi 14.2 kg LPG Rs 942"
+    "ChessBase India: Sindarov beats Gukesh in Game 5 and takes the lead, 29 Nov 2026",
+    "National Herald: Sindarov beats Gukesh in game five, takes 3-2 lead, 29 Nov 2026",
+    "World Chess (FIDE platform): Gukesh vs Sindarov, everything you need to know, 29 Nov 2026",
+    "ChessBase India: World Championship 2026 preview, schedule and rules, 23 Nov 2026"
    ]
   }
  ]
