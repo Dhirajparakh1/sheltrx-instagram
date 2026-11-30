@@ -1,4 +1,4 @@
-status: APPROVED (Dhiraj approved in chat, 30 Nov 3:48 PM IST: "Done krdena"). Publish at 7 PM after news check.
+status: POSTED (carousel media id 17994917817086406, story media id 18120898364119005; published 30 Nov 7:01 PM IST; approved by Dhiraj in chat 3:48 PM IST; 7 PM check: score still 2-3, Game 6 on schedule)
 format: GHAR TAK (Monday), 5 slides
 post_time: 2026-11-30 19:00 IST
 note: Game 6 starts 7:30 PM IST, after posting. Before publishing, confirm score is still 2-3 and nothing has changed (forfeit, postponement).
