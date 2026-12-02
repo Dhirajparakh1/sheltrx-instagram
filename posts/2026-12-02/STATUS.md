@@ -1,4 +1,4 @@
-status: APPROVED (Dhiraj approved in chat 2 Dec ~5:35 PM IST; publish 7:00 PM IST; story = story.jpg)
+status: POSTED (carousel media id 18143722891753326, story media id 18613191922070986; published 2 Dec 7:01 PM IST; approved by Dhiraj in chat ~5:35 PM IST; 7 PM check: no new RBI cheque book rule, RBI clarification still stands)
 format: SACH YA JHOOTH (Wednesday), 5 slides
 post_time: 2026-12-02 19:00 IST
 claim: "Old CTS cheque books invalid after 31 Dec 2026; new ones from 1 Jan 2027" -> JHOOTH (RBI post on X, 7 Nov 2026)
