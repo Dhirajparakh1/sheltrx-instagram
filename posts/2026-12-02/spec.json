@@ -1,0 +1,10 @@
+{
+  "series": "SACH YA JHOOTH",
+  "slides": [
+    {"type": "cover", "kicker": "Family WhatsApp group se", "title": "Ghar ki *cheque book* 31 Dec ke baad bekaar?", "sub": "Ye message bahut forward hua. Sach dekhte hain."},
+    {"type": "verdict", "claim": "31 Dec 2026 ke baad purani CTS cheque book band. 1 Jan 2027 se nayi leni padegi.", "verdict": "JHOOTH", "body": "RBI ne 7 Nov ko X par saaf kaha: aisa koi naya rule nahi. Message \"factually incorrect and misleading\" hai."},
+    {"type": "text", "title": "Toh *sach* kya hai?", "body": "Aapki abhi wali CTS cheque book chalti rahegi.\nNayi cheque book ke liye bank jaane ki zaroorat nahi.\nRBI ne cheque book par koi naya badlaav announce nahi kiya."},
+    {"type": "takeaway", "title": "Bank ka rule *RBI* batata hai, WhatsApp nahi.", "body": "Aisa message aaye to rbi.org.in ya apne bank se check karo. Phir forward karo."},
+    {"type": "sources", "items": ["RBI, post on X, 7 Nov 2026: message on CTS cheque books is misleading", "Upstox News: No new cheque book rules from Jan 2027, 8 Nov 2026", "Outlook Money: Will existing cheque books become invalid after Dec 31?, 9 Nov 2026", "CAclubindia: RBI clarifies no change in cheque books from 1 Jan 2027, 11 Nov 2026"]}
+  ]
+}
