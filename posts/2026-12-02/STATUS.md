@@ -1,4 +1,4 @@
-status: PREPARED (sent to Dhiraj 2 Dec ~12:10 PM IST; awaiting approval; nothing posts without his explicit approve before 7 PM)
+status: APPROVED (Dhiraj approved in chat 2 Dec ~5:35 PM IST; publish 7:00 PM IST; story = story.jpg)
 format: SACH YA JHOOTH (Wednesday), 5 slides
 post_time: 2026-12-02 19:00 IST
 claim: "Old CTS cheque books invalid after 31 Dec 2026; new ones from 1 Jan 2027" -> JHOOTH (RBI post on X, 7 Nov 2026)
