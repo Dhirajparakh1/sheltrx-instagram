@@ -1,7 +1,8 @@
-status: PREPARED (new topic sent to Dhiraj 4 Dec afternoon; awaiting explicit approval; NOT approved yet)
+status: APPROVED (Dhiraj in chat "appprove", 4 Dec ~6:54 PM IST); publish at 7:00 PM IST
 format: GHAR TAK (Friday), 5 slides, Bir Billing paragliding mid-air cake video, pilot booked
 history: LPG commercial cylinder draft was sent first; Dhiraj asked to change the topic and picked this one.
 post_time: 2026-12-04 19:00 IST
+story: story.jpg (slide 01 fitted on 1080x1920)
 note: the Navy Day festival story for today is already POSTED; see FESTIVAL_STATUS.md. This file is the feed carousel only.
 note: before publishing, check for any new development (arrest, statement, new accident, tourist named or booked). Tone stays serious; no jokes.
 sources:
