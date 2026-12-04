@@ -1,39 +1,22 @@
 {
  "series": "GHAR TAK",
  "slides": [
-  {
-   "type": "cover",
-   "kicker": "LPG · 1 Dec 2026",
-   "title": "Ghar ka cylinder\n*same* hai.\nDhabe wala lagatar\n4th baar mehnga.",
-   "sub": "Ek gas, do daam. Tumhari thali tak ka hisaab."
-  },
-  {
-   "type": "stat",
-   "stat": "₹2,840",
-   "title": "Dhabe wala 19 kg cylinder, lagatar *4th baar* mehnga",
-   "body": "1 Dec ko Delhi mein ₹20 badha. 4 mahine mein kul ₹100 se zyada. Ghar ka 14.2 kg wala ₹942 par same hai, June se.",
-   "src": "Business Today, Goodreturns, Journal Arta, 1 Dec 2026"
-  },
-  {
-   "type": "stat",
-   "stat": "2.2x",
-   "title": "Bahar ka gas, ghar ke gas se *dugne se zyada*",
-   "body": "Ghar: ₹942 ÷ 14.2 kg = ₹66/kg.\nDhaba: ₹2,840 ÷ 19 kg = ₹149/kg.\nRestaurant, dhaba, cloud kitchen, caterer sab yahi cylinder lete hain.",
-   "src": "Hisaab: Delhi rates, 1 Dec 2026"
-  },
-  {
-   "type": "takeaway",
-   "title": "Sirf ₹20 se thali\nnahi badhti.\n*4 hike* milke\nbadha sakte hain.",
-   "body": "Tiffin ya canteen ka rate badhe, to ek wajah gas bhi hai. Ghar ka cylinder abhi same."
-  },
-  {
-   "type": "sources",
-   "items": [
-    "Business Today: Commercial LPG price hike, 19 kg cylinder rates, 1 Dec 2026",
-    "Goodreturns: Commercial LPG costlier by Rs 20, 14.2 kg unchanged, 1 Dec 2026",
-    "Journal Arta: Fourth increase adds to business costs, 1 Dec 2026",
-    "Open: How the hike affects restaurants and households, 1 Dec 2026"
-   ]
-  }
+  {"type": "cover", "kicker": "Bir Billing · Himachal",
+   "title": "Hawa mein\nbirthday cake.\nZameen pe\n*FIR*.",
+   "sub": "Ek viral video, aur trip pe jaane se pehle ki ek seekh."},
+  {"type": "text",
+   "title": "Video viral hua, phir pilot pe *case*",
+   "body": "29-30 Nov: tandem paragliding mein ek tourist hawa mein cake kaat rahi hai, pilot use badhava de raha hai.\n4 Dec: Kangra police ne pilot pe case darj kiya. Shikayat paragliding supervisor ne ki."},
+  {"type": "text",
+   "title": "Ye mazaak kyun nahi: isi ilaake mein *10 Nov* ko ek tourist ki jaan gayi",
+   "body": "Bir Billing mein tandem flight se girkar 26 saal ke tourist ki maut hui thi. Tab bhi pilot pe FIR hui. Hawa mein pilot ka dhyan ek second bhi hate, to risk hai."},
+  {"type": "takeaway",
+   "title": "Reel baad mein.\nPehle pilot ka\n*licence* dekho.",
+   "body": "Registered operator chuno. Mausam kharab ho to flight mat lo. Hawa mein haath khaali, dhyan pilot ka."},
+  {"type": "sources", "items": [
+   "The Tribune: Birthday celebration mid-air lands Bir-Billing paraglider pilot in police case, 4 Dec 2026",
+   "Amar Ujala: Hawa mein cake kaatkar jashn, paraglider pilot par FIR, 4 Dec 2026",
+   "Brut India: Pilot booked after woman cuts birthday cake mid-air, 4 Dec 2026",
+   "Daily Jagran: Greater Noida tourist dies during paragliding flight in Kangra, Nov 2026"]}
  ]
 }

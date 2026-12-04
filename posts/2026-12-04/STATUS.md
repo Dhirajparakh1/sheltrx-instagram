@@ -1,10 +1,12 @@
-status: PREPARED (carousel sent to Dhiraj ~12:05 PM IST 4 Dec; awaiting explicit approval; NOT approved yet)
-format: GHAR TAK (Friday), 5 slides, LPG commercial cylinder 4th straight hike
+status: PREPARED (new topic sent to Dhiraj 4 Dec afternoon; awaiting explicit approval; NOT approved yet)
+format: GHAR TAK (Friday), 5 slides, Bir Billing paragliding mid-air cake video, pilot booked
+history: LPG commercial cylinder draft was sent first; Dhiraj asked to change the topic and picked this one.
 post_time: 2026-12-04 19:00 IST
 note: the Navy Day festival story for today is already POSTED; see FESTIVAL_STATUS.md. This file is the feed carousel only.
-note: before publishing, check for any new LPG price change or correction to the 1 Dec rates.
+note: before publishing, check for any new development (arrest, statement, new accident, tourist named or booked). Tone stays serious; no jokes.
 sources:
-- https://www.businesstoday.in/latest/economy/story/commercial-lpg-price-hike-december-2026-19-kg-cylinder-rates-570392-2026-12-01
-- https://www.goodreturns.in/news/lpg-prices-hike-from-december-1-commercial-lpg-hike-rs-20-domestic-lpg-prices-city-wise-lpg-rates-1550619.html
-- https://journalarta.com/en/2026/12/01/india-raises-commercial-lpg-prices-from-december-1-as-fourth-increase-adds-to-business-costs/
-- https://openthemagazine.com/india/commercial-lpg-price-rises-in-december-how-the-hike-affects-restaurants-and-indian-households
+- https://www.tribuneindia.com/news/himachal/birthday-celebration-mid-air-lands-bir-billing-paraglider-pilot-in-police-case/amp/
+- https://amarujala.com/himachal-pradesh/dharamshala-celebration-held-by-cutting-a-cake-in-mid-air-fir-registered-against-paraglider-pilot-2026-12-04
+- https://www.brut.media/in/videos/culture-lifestyle/social-media/bir-billing-paragliding-video-pilot-booked-after-woman-cuts-birthday-cake-mid-air
+- https://www.thedailyjagran.com/india/news/greater-noida-tourist-dies-after-falling-during-paragliding-flight-in-himachals-kangra-second-such-death-in-5-weeks-10335991
+- https://www.republicworld.com/viral/would-your-dare-woman-cuts-cake-while-paragliding-at-10000-feet-video-sparks-debate-watch-2026-11-29-142123
