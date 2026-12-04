@@ -1,4 +1,4 @@
-status: APPROVED (Dhiraj in chat "appprove", 4 Dec ~6:54 PM IST); publish at 7:00 PM IST
+status: POSTED (carousel media id 18185025619432534, story media id 18111134864633660; published 4 Dec 7:00 PM IST; approved by Dhiraj in chat ~6:54 PM IST; 7 PM check: no new development found)
 format: GHAR TAK (Friday), 5 slides, Bir Billing paragliding mid-air cake video, pilot booked
 history: LPG commercial cylinder draft was sent first; Dhiraj asked to change the topic and picked this one.
 post_time: 2026-12-04 19:00 IST
