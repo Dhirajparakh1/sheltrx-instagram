@@ -1,5 +1,10 @@
-status: POSTED (festival story, media id 18343078873259084; published 4 Dec 2026 ~04:05 AM IST)
-occasion: Indian Navy Day
-approved: by Dhiraj in chat ("done upload it"), 4 Dec ~04:00 AM IST, after the 12:00 AM slot had passed; posted right away on his instruction
-file: festival_story.jpg (v4)
-note: the midnight posting task must NOT post this story again.
+status: PREPARED (carousel sent to Dhiraj ~12:05 PM IST 4 Dec; awaiting explicit approval; NOT approved yet)
+format: GHAR TAK (Friday), 5 slides, LPG commercial cylinder 4th straight hike
+post_time: 2026-12-04 19:00 IST
+note: the Navy Day festival story for today is already POSTED; see FESTIVAL_STATUS.md. This file is the feed carousel only.
+note: before publishing, check for any new LPG price change or correction to the 1 Dec rates.
+sources:
+- https://www.businesstoday.in/latest/economy/story/commercial-lpg-price-hike-december-2026-19-kg-cylinder-rates-570392-2026-12-01
+- https://www.goodreturns.in/news/lpg-prices-hike-from-december-1-commercial-lpg-hike-rs-20-domestic-lpg-prices-city-wise-lpg-rates-1550619.html
+- https://journalarta.com/en/2026/12/01/india-raises-commercial-lpg-prices-from-december-1-as-fourth-increase-adds-to-business-costs/
+- https://openthemagazine.com/india/commercial-lpg-price-rises-in-december-how-the-hike-affects-restaurants-and-indian-households
