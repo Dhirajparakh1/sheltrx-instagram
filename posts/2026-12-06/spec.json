@@ -1,0 +1,21 @@
+{
+ "series": "EK NUMBER",
+ "slides": [
+  {"type": "cover", "kicker": "RBI · Repo rate · 4 Dec",
+   "title": "Ghar ka loan chal raha hai?\nEMI ka number *badhne* wala hai.",
+   "sub": "Ek number. Swipe karo."},
+  {"type": "stat", "stat": "₹2,300+",
+   "title": "₹50 lakh, 20 saal ka home loan: har mahine itni *zyada* EMI.",
+   "body": "Oct mein repo +0.25%, 4 Dec ko +0.50%. Ab repo 6%.\nBank poora badhaav de: loan rate 7.50% se 8.25%.",
+   "src": "RBI policy, 4 Dec 2026 · EMI hisaab: Finnovate + humara calculation"},
+  {"type": "takeaway",
+   "title": "Repo badha =\nloan *mehenga*.",
+   "body": "Floating rate loan hai? Bank ka message dhyan se padho: EMI badhegi ya tenure lambi hogi. Choice mile to soch ke chuno."},
+  {"type": "sources", "items": [
+   "RBI: Monetary Policy Statement, MPC resolution 2-4 Dec 2026 (repo 6.00%, +50 bps)",
+   "Deccan Herald: RBI hikes repo rate by 50 bps, home loan EMIs may rise, 4 Dec 2026",
+   "Moneylife: RBI raises repo rate by 50bps to 6%, 4 Dec 2026",
+   "Finnovate: RBI repo rate hike Dec 2026 (₹50 lakh, 20 saal, +0.75% = ₹2,324/mahina)"
+  ]}
+ ]
+}
