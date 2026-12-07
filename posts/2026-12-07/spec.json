@@ -1,0 +1,23 @@
+{
+ "series": "GHAR TAK",
+ "slides": [
+  {"type": "cover", "kicker": "SpiceJet · 5-10 Dec",
+   "title": "Ticket booked.\nBag packed.\nPlane\n*zameen pe*.",
+   "sub": "Ek airline ka cash khatam hua. Aapke paise ka kya?"},
+  {"type": "stat", "stat": "66 → 20",
+   "title": "DGCA ne roz ki flights *66 se 20* kar di",
+   "body": "2 Dec ko sirf 6 flights udi. Ab 5-10 Dec saari scheduled flights band. 11 Dec se naye schedule ke saath wapas, airline ke mutabik.",
+   "src": "ANI · PTI · IANS, 4-5 Dec 2026"},
+  {"type": "chain", "title": "Airline ke hisaab se aapke *ghar tak*",
+   "steps": ["Jet fuel 2x se zyada mehnga", "SpiceJet ka cash khatam", "Fuel, airport ke bill baaki", "Flights band", "Aapki ghar wali trip atki"]},
+  {"type": "takeaway",
+   "title": "Flight cancel?\nRefund *aapka\nhaq* hai.",
+   "body": "Doosri flight ya poora refund, aap chuno. Card payment: 7 din mein. Credit shell sirf aapki marzi se."},
+  {"type": "sources", "items": [
+   "ThePrint (ANI): SpiceJet seeks govt nod to suspend flights, 4 Dec 2026",
+   "Siasat (PTI): Crisis-hit SpiceJet to suspend scheduled flights from Dec 5 to 10, 4 Dec 2026",
+   "Telangana Today (IANS): SpiceJet pauses scheduled flights temporarily, 5 Dec 2026",
+   "Khaleej Times (ANI): SpiceJet did not operate any scheduled flights on Dec 3, 4 Dec 2026",
+   "Goodreturns Hindi / Nomad Lawyer: SpiceJet refund rules aur passenger rights, 5-7 Dec 2026"]}
+ ]
+}
