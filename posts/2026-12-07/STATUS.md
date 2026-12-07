@@ -1,4 +1,4 @@
-status: APPROVED (approved by Dhiraj in chat 5:28 PM IST; publish 7:00 PM IST)
+status: POSTED (carousel media id 18124383280948928, story media id 18137233018739143; published 7 Dec 7:02 PM IST; approved by Dhiraj in chat 5:28 PM IST; 7 PM check: pause 5-10 Dec and 11 Dec restart plan unchanged; new: lessor warned Delhi HC of insolvency, Dubai slots reallocated, no change to post facts)
 format: GHAR TAK (Monday), 5 slides, SpiceJet suspends all scheduled flights 5-10 Dec
 post_time: 2026-12-07 19:00 IST
 story: story.jpg (slide 01 fitted on 1080x1920)
