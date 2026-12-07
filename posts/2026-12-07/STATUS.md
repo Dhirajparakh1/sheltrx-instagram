@@ -1,4 +1,4 @@
-status: PREPARED (options sent to Dhiraj ~11:55 AM IST; recommended option 1 built; waiting for approval)
+status: APPROVED (approved by Dhiraj in chat 5:28 PM IST; publish 7:00 PM IST)
 format: GHAR TAK (Monday), 5 slides, SpiceJet suspends all scheduled flights 5-10 Dec
 post_time: 2026-12-07 19:00 IST
 story: story.jpg (slide 01 fitted on 1080x1920)
