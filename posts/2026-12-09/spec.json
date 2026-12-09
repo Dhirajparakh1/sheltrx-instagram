@@ -1,0 +1,10 @@
+{
+  "series": "SACH YA JHOOTH",
+  "slides": [
+    {"type": "cover", "kicker": "Family group mein ye video aaya?", "title": "*SRK* Rinku Singh ki shaadi mein?", "sub": "Ye clip har jagah forward ho raha hai. Sach dekhte hain."},
+    {"type": "verdict", "claim": "Shah Rukh Khan, Gauri aur Suhana ke saath Rinku Singh ki shaadi mein pahunche.", "verdict": "JHOOTH", "body": "Video asli hai, par purana. Ye March 2026 mein Mumbai mein Arjun Tendulkar ki shaadi ka clip hai."},
+    {"type": "chain", "title": "Ek purane video ka *naya safar*", "steps": ["March: Arjun Tendulkar ki shaadi", "4 Dec: Rinku ki shaadi, Lucknow", "Purane clip pe naya caption", "Aapka family group"]},
+    {"type": "takeaway", "title": "Video sach ho sakta hai, *caption* jhooth.", "body": "Forward se pehle poocho: ye kab ka hai, kahan ka hai?"},
+    {"type": "sources", "items": ["Asianet Newsable: Did Shah Rukh Khan attend Rinku Singh's wedding? Truth behind viral video, 9 Dec 2026", "News18 (via News Minimalist): SRK at Rinku Singh's wedding? Viral video fact-checked, 9 Dec 2026"]}
+  ]
+}
