@@ -1,4 +1,4 @@
-status: PREPARED (sent to Dhiraj ~12:00 PM IST with 4 options; option 1 built as recommendation; waiting for approval)
+status: NOT POSTED (no approval received; Dhiraj turned off all @sheltrx scheduled tasks on 12 Dec 2026)
 format: GHAR TAK (Friday), 5 slides, Kon Honar Crorepati first Rs 1 crore winner -> tax on prize winnings
 post_time: 2026-12-11 19:00 IST
 story: story.jpg (slide 01 fitted on 1080x1920)
