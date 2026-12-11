@@ -1,0 +1,23 @@
+{
+ "series": "GHAR TAK",
+ "slides": [
+  {"type": "cover", "kicker": "Kon Honar Crorepati · 10 Dec",
+   "title": "₹1 crore jeete.\nGhar *kitna*\naaya?",
+   "sub": "60 saal ke Dilip Kulkarni show ke pehle crorepati bane. Ab hisaab dekho."},
+  {"type": "stat", "stat": "₹31.2L",
+   "title": "₹1 crore mein se *pehle hi* gaye",
+   "body": "Inaam pe seedha 30% tax + 4% cess = 31.2%. Koi slab, koi 80C chhoot nahi. Haath mein ₹68.8 lakh, surcharge lage to aur kam.",
+   "src": "ClearTax · Bajaj Finserv · Goodreturns"},
+  {"type": "chain", "title": "Jeet se *ghar tak*",
+   "steps": ["₹1 crore ka cheque", "30% tax + 4% cess", "Slab ya chhoot nahi", "Surcharge alag", "Ghar aaye ₹68.8L ya kam"]},
+  {"type": "takeaway",
+   "title": "Kamaai pe slab.\nInaam pe\n*seedha 30%*.",
+   "body": "Lottery, game show ya quiz, jo bhi jeeto: asli number hamesha chhota hota hai. Plan usi se banao."},
+  {"type": "sources", "items": [
+   "india.com: Who is Dilip Kulkarni? First Rs 1 crore winner on Madhuri Dixit's show, 10 Dec 2026",
+   "Variety India: Dilip Kulkarni becomes first contestant to win ₹1 crore, 10 Dec 2026",
+   "MediaBrief: Kon Honar Crorepati gets its first ₹1 crore winner, 10 Dec 2026",
+   "ClearTax: Tax on KBC winning amount",
+   "Bajaj Finserv / Goodreturns: Tax on lottery winnings, ₹1 crore prize par TDS"]}
+ ]
+}
