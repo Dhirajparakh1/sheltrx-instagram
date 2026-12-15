@@ -111,7 +111,7 @@ def slide_html(spec, s, i, n, story=False):
         items = "".join(f"<li>{esc(x)}</li>" for x in s["items"])
         inner = f'<h2>Sources</h2><ul class="srcs">{items}</ul>'
     num = "" if story else f"{i:02d} / {n:02d}"
-    foot = f'<div class="foot"><div class="brand">sheltrx<span>har khabar ka ghar ka pata</span></div></div>'
+    foot = f'<div class="foot"><div class="brand">sheltrx<span>adulting ka unofficial guide</span></div></div>'
     wrap_style = ' style="top:300px;bottom:420px"' if story else ""
     mstyle = m.replace('class="mascot"', 'class="mascot" style="bottom:330px"') if story else m
     return (f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS.replace('HPX', str(H) + 'px')}</style></head>"

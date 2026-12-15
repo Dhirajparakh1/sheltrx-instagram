@@ -4,7 +4,49 @@ Account: @sheltrx (Instagram Professional), posted through the Windsor.ai connec
 Audience: everyone, Zomato-style. Relate everyday life to where people live: PG, hostel, flat, housing society, gate, guard, neighbours, deliveries, visitors. Brand page, not an information page.
 Approval: nothing is posted without Dhiraj's explicit "approve" in the Claude app.
 
-## LOCKED PLAN (27 Nov 2026, confirmed by Dhiraj). This section overrides everything below it.
+## CURRENT PLAN (16 Dec 2026, Dhiraj gave Claude a free hand). This section overrides everything below it.
+
+Dhiraj was not enjoying the news-page format. Claude now runs @sheltrx as the page's own social media team: it decides the genres, topics, formats and the weekly mix, posts, measures, and learns what works. Dhiraj only approves each day's post.
+
+### Positioning
+- Bio (written by Dhiraj): "Your unofficial guide to adulting · DM us your worst landlord story · Also solving the PG mess, but shhh".
+- Page = "ghar se door rehne walon ka dost": for 18-30 year olds living away from home (PG, hostel, flat, first job). Voice of a big brother/sister who has lived in PGs and flats for years: warm, sharp, practical, a bit witty. Hinglish.
+- Start with Pune (pilot city), then all of India.
+- No news-page format by default. Big news only when it directly changes renters' or young earners' lives, and then through a genre below.
+- SheltrX product is still not pitched. Footer: "sheltrx · adulting ka unofficial guide". A reveal ("Ye page kaun chalata hai?") only when Dhiraj says so (target around 1,000 followers), later tied to app features (Pass On, rewards, EatClub giveaways).
+
+### Genres being tested (17-30 Dec), each about twice
+1. PG KA SACH: expectation vs reality of PG/flat life, specific not generic (reel)
+2. EK GALTI, EK SABAK: adulting mistakes and checklists (deposit, agreement, first salary, moving) (carousel or reel, save-worthy). Sample: samples/reel-ek-galti/
+3. KAUNSA WALA HO TUM: roommate/PG-people types, tag-a-friend (carousel)
+4. SHEHAR KI KEEMAT: Pune vs Bangalore vs Delhi etc: PG rent, thali, auto, with real verified numbers (carousel)
+5. GHAR KI YAAD: emotional, mom's food, late-night calls, festivals away from home (reel or single image)
+6. KYA AAP JAANTE HO: tenant rights and useful facts, verified with 2 sources (reel)
+7. LANDLORD KI KAHANIYAN: from DMs (only if the sender clearly wants it shared; always anonymised) or publicly reported cases (carousel)
+After the test, keep the top 3 genres by score, plus 1 new genre being tested each week. Rotate so the same genre never runs two days in a row.
+
+### Rules
+- Never a generic meme or a line that could be posted any week without a specific insight; every post gives the reader something (a check, a fact, a feeling they recognise precisely, or a number).
+- Politics: never sides, never elections/parties/religion. No jokes on tragedies. Every fact and number verified with 2 reliable sources; sources go in the caption or last slide.
+- Carousels 4-6 slides. Reels 15-30 s, 4-7 scenes, made with tools/make_reel.py (no sources slide; sources in caption). Hook in the first scene: specific and surprising.
+- Captions: hook line under 125 characters, 1-3 short lines, one easy question, 3-5 specific hashtags incl. one Pune/city tag where it fits, no links.
+
+### Schedule (IST)
+| What | When |
+| --- | --- |
+| Approval request (1 main option + 1 backup) | Every day, by 10:00 AM |
+| Feed post (reel or carousel) | Every day at 7:00 PM, only if Dhiraj approved; otherwise nothing |
+| Story | Right after every post: the post's first slide/scene via tools/story_from_slide.py (for reels use cover.jpg) |
+| Comment replies | Every day at 9:00 PM, in the page voice; hide spam/abuse; never argue |
+| Weekly learning report | Every Monday with the approval message |
+| Festival stories | Claude picks the occasions itself each month and posts the story at 12:00 AM without approval; Dhiraj gets a notification after |
+Dhiraj gets a push notification after every post and story.
+
+### Learning loop
+- Score per post (from Windsor media insights after 48 h): follows x5 + shares x3 + saves x2 + comments x2 + non-follower reach / 10.
+- Log every post in LEARNINGS.md (date, genre, format, topic, hook, reach, non-follower reach, saves, shares, follows, score) and write 1-2 lessons each week.
+
+## HISTORY: LOCKED PLAN (27 Nov 2026, confirmed by Dhiraj). This section overrides everything below it.
 
 ### Positioning
 - Page promise: "Har khabar ka ghar ka pata" (shown on every slide). Motive: "ye page smart hai".
