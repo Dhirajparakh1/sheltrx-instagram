@@ -47,6 +47,11 @@ Dhiraj gets a push notification after every post and story.
 - Log every post in LEARNINGS.md (date, genre, format, topic, hook, reach, non-follower reach, saves, shares, follows, score) and write 1-2 lessons each week.
 
 
+### Animated reels (17 Dec 2026, Dhiraj: text-slide reels don't work, make animated shorts like trending pages)
+- tools/make_reel.py now renders ANIMATED shorts by default via tools/make_short.py (Shelu bounces/blinks/waves stick, words pop in, numbers spin, confetti, progress bar). Output still reel.mp4 + cover.jpg. Prefer reels over carousels for most days now.
+- Keep scenes short (1 idea, max ~14 words each), 6-8 scenes, 25-35 s. Set per-slide "mood" for Shelu to match the beat.
+- Free path only (no paid credits). Voice will come from VoiceStudio on Dhiraj's PC (his cloned voice, commercial-licence engine) once set up.
+
 ### Reel audio (17 Dec 2026)
 - Every reel gets ORIGINAL background music from tools/make_music.py (no copyright). Set "music" in spec.json: lofi (default), upbeat, warm (GHAR KI YAAD), curious (KYA AAP JAANTE HO); "seed" changes the tune.
 - Voiceover: if a voice/ folder next to spec.json has scene_01.mp3, scene_02.mp3 ... each scene lasts as long as its line and the music ducks under the voice. Voice files come from a TTS tool once Dhiraj connects one (ElevenLabs connector or Sarvam API); until then reels are music-only.

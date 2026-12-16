@@ -51,6 +51,13 @@ def mix_audio(silent, total, voice_at, spec, out_mp4, tmp):
 
 def main(spec_path, out):
     spec = json.load(open(spec_path, encoding="utf-8"))
+    if spec.get("style", "animated") == "animated":
+        # 17 Dec 2026: reels are animated shorts by default (tools/make_short.py); "style": "slides" keeps the old look
+        import shutil
+        from make_short import main as make_short
+        make_short(spec_path, out)
+        shutil.copy(os.path.join(out, "short.mp4"), os.path.join(out, "reel.mp4"))
+        return
     os.makedirs(out, exist_ok=True)
     slides = [s for s in spec["slides"] if s["type"] != "sources"]
     tmp = tempfile.mkdtemp()
