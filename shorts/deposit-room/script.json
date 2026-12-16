@@ -1,0 +1,26 @@
+{
+  "title": "Room dekhne gaye aur owner bola: abhi deposit do!",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.4,
+  "gap": 0.26,
+  "music": "bed",
+  "sources": [
+    "Common-sense room-hunting checks (water pressure, indoor mobile signal, written deposit terms, gate timing). No legal or statistical claims."
+  ],
+  "lines": [
+    { "text": "Socho, tum naye shehar mein room dekhne gaye ho,", "caps": "Naye *shehar, | room *dekhne gaye," },
+    { "text": "aur owner bolta hai, abhi deposit do, warna room gaya.", "caps": "Owner: *abhi | deposit *do, | warna room *gaya!" },
+    { "text": "Ruko. Step one: nal khol ke dekho,", "caps": "*Ruko. | Step *one: | nal *kholo," },
+    { "text": "kyunki paani ka pressure hi asli test hai.", "caps": "paani ka *pressure | asli *test hai." },
+    { "text": "Step two: room ke andar call karo,", "caps": "Step *two: | andar *call karo," },
+    { "text": "gate pe full signal, andar zero, ye sabse common dhokha hai.", "caps": "gate pe *full, | andar *zero, | common *dhokha." },
+    { "text": "Step three: deposit ki shart likhit mein lo,", "caps": "Step *three: | shart *likhit mein," },
+    { "text": "kab wapas milega, aur kitna katega.", "caps": "kab *wapas, | kitna *katega." },
+    { "text": "Step four: raat ka rule pucho, gate kab band hota hai.", "caps": "Step *four: | raat ka *rule, | gate kab *band?" },
+    { "text": "Kyunki room das minute mein pasand aata hai,", "caps": "das *minute | mein *pasand," },
+    { "text": "par galti gyaarah mahine bhugatni padti hai.", "caps": "par *galti | gyaarah *mahine!" },
+    { "text": "Bhejo us dost ko jo room dhoondh raha hai.", "caps": "*Bhejo | us *dost ko." }
+  ]
+}

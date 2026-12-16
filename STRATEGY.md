@@ -47,6 +47,20 @@ Dhiraj gets a push notification after every post and story.
 - Log every post in LEARNINGS.md (date, genre, format, topic, hook, reach, non-follower reach, saves, shares, follows, score) and write 1-2 lessons each week.
 
 
+### LOCKED FORMAT: STICK STORY SHORTS (17 Dec 2026, Dhiraj: "isi tarah ka shorts chahiye, final hai, lock karo")
+- All reels/shorts for @sheltrx use the faceless-shorts skill, style **stick-story** (ink-black stick people with acting eyes,
+  flat rooms day/night, gold numbered step cards, red cross / green check, cinema bars only on the scary beat,
+  one picture per clause = cut every 1.5-3 s, 2-4 word captions on a dark bar with ONE gold word, built-in music bed + soft pops/whooshes).
+- Reference short: shorts/deposit-room/ (script.json + shots.js). Start new ones from the skill's stick-story example
+  (new_video.sh stick-story <name>), copy the SheltrX bits from the reference: Hinglish narration, PG/hostel/flat situations,
+  end shot with the "sheltrx" pill + "adulting ka unofficial guide" pill.
+- Length 30-45 s, ~95-110 words, Hinglish written like a friend talking. Topics: PG/hostel/flat life, room hunting, deposits,
+  roommates, landlord situations, money and adulting tips. No product pitch. Facts checked; no legal claims without sources.
+- VOICE: Dhiraj records the script on his phone (or exports from VoiceStudio), one take, ~0.5 s pause between lines.
+  python3 tools/align_recording.py <project> <recording> splits it by pauses and re-times the video (no Whisper needed).
+  No recording yet -> captions-only (estimate.py --wps 3.0), still post-ready.
+- Always QA with the contact sheet before rendering (see skill section 4).
+
 ### Animated reels (17 Dec 2026, Dhiraj: text-slide reels don't work, make animated shorts like trending pages)
 - tools/make_reel.py now renders ANIMATED shorts by default via tools/make_short.py (Shelu bounces/blinks/waves stick, words pop in, numbers spin, confetti, progress bar). Output still reel.mp4 + cover.jpg. Prefer reels over carousels for most days now.
 - Keep scenes short (1 idea, max ~14 words each), 6-8 scenes, 25-35 s. Set per-slide "mood" for Shelu to match the beat.
