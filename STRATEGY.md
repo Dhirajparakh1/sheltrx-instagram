@@ -56,7 +56,7 @@ Dhiraj gets a push notification after every post and story.
   end shot with the "sheltrx" pill + "adulting ka unofficial guide" pill.
 - Length 30-45 s, ~95-110 words, Hinglish written like a friend talking. Topics: PG/hostel/flat life, room hunting, deposits,
   roommates, landlord situations, money and adulting tips. No product pitch. Facts checked; no legal claims without sources.
-- VOICE: Dhiraj records the script on his phone (or exports from VoiceStudio), one take, ~0.5 s pause between lines.
+- VOICE (LOCKED 17 Dec 2026): Kokoro AI voice **hm_omega** (male Hindi), free, in the cloud. Every line in script.json gets a "speak" field in Devanagari; run ~/.faceless-shorts/venv/bin/python tools/hindi_voice.py <project> (needs the faceless-shorts setup.sh once per machine). Fallback: Dhiraj records the script on his phone (or exports from VoiceStudio), one take, ~0.5 s pause between lines.
   python3 tools/align_recording.py <project> <recording> splits it by pauses and re-times the video (no Whisper needed).
   No recording yet -> captions-only (estimate.py --wps 3.0), still post-ready.
 - Always QA with the contact sheet before rendering (see skill section 4).

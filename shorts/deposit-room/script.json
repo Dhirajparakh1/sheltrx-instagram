@@ -1,26 +1,74 @@
 {
-  "title": "Room dekhne gaye aur owner bola: abhi deposit do!",
-  "voice": "am_puck",
-  "speed": 1.0,
-  "lead": 0.35,
-  "outro": 1.4,
-  "gap": 0.26,
-  "music": "bed",
-  "sources": [
-    "Common-sense room-hunting checks (water pressure, indoor mobile signal, written deposit terms, gate timing). No legal or statistical claims."
-  ],
-  "lines": [
-    { "text": "Socho, tum naye shehar mein room dekhne gaye ho,", "caps": "Naye *shehar, | room *dekhne gaye," },
-    { "text": "aur owner bolta hai, abhi deposit do, warna room gaya.", "caps": "Owner: *abhi | deposit *do, | warna room *gaya!" },
-    { "text": "Ruko. Step one: nal khol ke dekho,", "caps": "*Ruko. | Step *one: | nal *kholo," },
-    { "text": "kyunki paani ka pressure hi asli test hai.", "caps": "paani ka *pressure | asli *test hai." },
-    { "text": "Step two: room ke andar call karo,", "caps": "Step *two: | andar *call karo," },
-    { "text": "gate pe full signal, andar zero, ye sabse common dhokha hai.", "caps": "gate pe *full, | andar *zero, | common *dhokha." },
-    { "text": "Step three: deposit ki shart likhit mein lo,", "caps": "Step *three: | shart *likhit mein," },
-    { "text": "kab wapas milega, aur kitna katega.", "caps": "kab *wapas, | kitna *katega." },
-    { "text": "Step four: raat ka rule pucho, gate kab band hota hai.", "caps": "Step *four: | raat ka *rule, | gate kab *band?" },
-    { "text": "Kyunki room das minute mein pasand aata hai,", "caps": "das *minute | mein *pasand," },
-    { "text": "par galti gyaarah mahine bhugatni padti hai.", "caps": "par *galti | gyaarah *mahine!" },
-    { "text": "Bhejo us dost ko jo room dhoondh raha hai.", "caps": "*Bhejo | us *dost ko." }
-  ]
+ "title": "Room dekhne gaye aur owner bola: abhi deposit do!",
+ "voice": "hm_omega",
+ "speed": 1.0,
+ "lead": 0.35,
+ "outro": 1.4,
+ "gap": 0.26,
+ "music": "bed",
+ "sources": [
+  "Common-sense room-hunting checks (water pressure, indoor mobile signal, written deposit terms, gate timing). No legal or statistical claims."
+ ],
+ "lines": [
+  {
+   "text": "Socho, tum naye shehar mein room dekhne gaye ho,",
+   "caps": "Naye *shehar, | room *dekhne gaye,",
+   "speak": "सोचो, तुम नए शहर में रूम देखने गए हो,"
+  },
+  {
+   "text": "aur owner bolta hai, abhi deposit do, warna room gaya.",
+   "caps": "Owner: *abhi | deposit *do, | warna room *gaya!",
+   "speak": "और ओनर बोलता है, अभी डिपॉज़िट दो, वरना रूम गया!"
+  },
+  {
+   "text": "Ruko. Step one: nal khol ke dekho,",
+   "caps": "*Ruko. | Step *one: | nal *kholo,",
+   "speak": "रुको. स्टेप वन: नल खोल के देखो,"
+  },
+  {
+   "text": "kyunki paani ka pressure hi asli test hai.",
+   "caps": "paani ka *pressure | asli *test hai.",
+   "speak": "क्योंकि पानी का प्रेशर ही असली टेस्ट है."
+  },
+  {
+   "text": "Step two: room ke andar call karo,",
+   "caps": "Step *two: | andar *call karo,",
+   "speak": "स्टेप टू: रूम के अंदर कॉल करो,"
+  },
+  {
+   "text": "gate pe full signal, andar zero, ye sabse common dhokha hai.",
+   "caps": "gate pe *full, | andar *zero, | common *dhokha.",
+   "speak": "गेट पे फुल सिग्नल, अंदर ज़ीरो, ये सबसे कॉमन धोखा है."
+  },
+  {
+   "text": "Step three: deposit ki shart likhit mein lo,",
+   "caps": "Step *three: | shart *likhit mein,",
+   "speak": "स्टेप थ्री: डिपॉज़िट की शर्त लिखित में लो,"
+  },
+  {
+   "text": "kab wapas milega, aur kitna katega.",
+   "caps": "kab *wapas, | kitna *katega.",
+   "speak": "कब वापस मिलेगा, और कितना कटेगा."
+  },
+  {
+   "text": "Step four: raat ka rule pucho, gate kab band hota hai.",
+   "caps": "Step *four: | raat ka *rule, | gate kab *band?",
+   "speak": "स्टेप फोर: रात का रूल पूछो, गेट कब बंद होता है."
+  },
+  {
+   "text": "Kyunki room das minute mein pasand aata hai,",
+   "caps": "das *minute | mein *pasand,",
+   "speak": "क्योंकि रूम दस मिनट में पसंद आता है,"
+  },
+  {
+   "text": "par galti gyaarah mahine bhugatni padti hai.",
+   "caps": "par *galti | gyaarah *mahine!",
+   "speak": "पर गलती ग्यारह महीने भुगतनी पड़ती है."
+  },
+  {
+   "text": "Bhejo us dost ko jo room dhoondh raha hai.",
+   "caps": "*Bhejo | us *dost ko.",
+   "speak": "भेजो उस दोस्त को जो रूम ढूंढ रहा है."
+  }
+ ]
 }
