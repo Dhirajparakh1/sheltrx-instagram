@@ -46,6 +46,12 @@ Dhiraj gets a push notification after every post and story.
 - Score per post (from Windsor media insights after 48 h): follows x5 + shares x3 + saves x2 + comments x2 + non-follower reach / 10.
 - Log every post in LEARNINGS.md (date, genre, format, topic, hook, reach, non-follower reach, saves, shares, follows, score) and write 1-2 lessons each week.
 
+
+### Reel audio (17 Dec 2026)
+- Every reel gets ORIGINAL background music from tools/make_music.py (no copyright). Set "music" in spec.json: lofi (default), upbeat, warm (GHAR KI YAAD), curious (KYA AAP JAANTE HO); "seed" changes the tune.
+- Voiceover: if a voice/ folder next to spec.json has scene_01.mp3, scene_02.mp3 ... each scene lasts as long as its line and the music ducks under the voice. Voice files come from a TTS tool once Dhiraj connects one (ElevenLabs connector or Sarvam API); until then reels are music-only.
+- Voice script rules: Hinglish, one short line per scene (max ~12 words), spoken like a friend, not a newsreader.
+
 ## HISTORY: LOCKED PLAN (27 Nov 2026, confirmed by Dhiraj). This section overrides everything below it.
 
 ### Positioning

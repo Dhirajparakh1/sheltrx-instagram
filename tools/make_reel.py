@@ -29,11 +29,20 @@ def main(spec_path, out):
     os.makedirs(out, exist_ok=True)
     slides = [s for s in spec["slides"] if s["type"] != "sources"]
     tmp = tempfile.mkdtemp()
-    clips, total = [], 0.0
+    vdir = os.path.join(os.path.dirname(os.path.abspath(spec_path)), "voice")
+    clips, total, voice_at = [], 0.0, []
     for i, s in enumerate(slides, 1):
         img = os.path.join(out, f"scene_{i:02d}.jpg")
         shot(slide_html(spec, s, i, len(slides), story=True).replace("</style>", REEL_CSS + "</style>"), 1080, 1920, img)
-        d = float(s.get("secs") or min(5.0, max(2.5, 1.4 + 0.2 * words(s))))
+        vf_path = next((os.path.join(vdir, f"scene_{i:02d}.{e}") for e in ("mp3", "wav", "m4a")
+                        if os.path.exists(os.path.join(vdir, f"scene_{i:02d}.{e}"))), None)
+        if vf_path:  # scene lasts as long as its voice line, plus a breath
+            vlen = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", vf_path],
+                                        capture_output=True, text=True).stdout.strip())
+            d = vlen + 0.7
+            voice_at.append((vf_path, total + 0.3))
+        else:
+            d = float(s.get("secs") or min(5.0, max(2.5, 1.4 + 0.2 * words(s))))
         clip = os.path.join(tmp, f"c{i:02d}.mp4")
         vf = (f"scale=1080:1920,format=yuv420p,"
               f"fade=t=in:st=0:d={FADE},fade=t=out:st={d - FADE:.2f}:d={FADE}")
@@ -44,16 +53,30 @@ def main(spec_path, out):
     open(lst, "w").write("".join(f"file '{c}'\n" for c in clips))
     silent = os.path.join(tmp, "v.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", silent], check=True)
-    # soft original pad: three quiet sine tones with a slow swell, faded in/out
-    pad = ("aevalsrc='0.05*sin(2*PI*220*t)*(0.6+0.4*sin(2*PI*0.25*t))"
-           "+0.035*sin(2*PI*277.18*t)+0.03*sin(2*PI*329.63*t)':s=44100:d=" + f"{total:.2f}")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-f", "lavfi", "-i", pad,
-                    "-filter_complex", f"[1:a]afade=t=in:d=1,afade=t=out:st={max(0, total - 1.2):.2f}:d=1.2[a]",
-                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-shortest",
+    # original background music (tools/make_music.py), mood from spec["music"], default lofi
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from make_music import make_music
+    music = make_music(total, spec.get("music", "lofi"), os.path.join(tmp, "m.wav"), int(spec.get("seed", 7)))
+    ins = ["-i", silent, "-i", music]
+    if voice_at:
+        # voice on top; music ducks under it (sidechain), louder when no one speaks
+        parts, labels = [], []
+        for k, (vp, at) in enumerate(voice_at):
+            ins += ["-i", vp]
+            ms = int(at * 1000)
+            parts.append(f"[{k + 2}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={ms}|{ms},volume=1.6[v{k}]")
+            labels.append(f"[v{k}]")
+        fc = ";".join(parts) + f";{''.join(labels)}amix=inputs={len(labels)}:normalize=0[vo];[vo]asplit[vo1][vo2];" \
+             f"[1:a]volume=0.55[mu];[mu][vo1]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=350[duck];" \
+             f"[duck][vo2]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]"
+    else:
+        fc = "[1:a]volume=0.8,alimiter=limit=0.95[a]"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", fc,
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-t", f"{total:.2f}",
                     "-movflags", "+faststart", os.path.join(out, "reel.mp4")], check=True)
     from PIL import Image
     Image.open(os.path.join(out, "scene_01.jpg")).save(os.path.join(out, "cover.jpg"), quality=92)
-    print(f"reel.mp4 {total:.1f}s, {len(slides)} scenes")
+    print(f"reel.mp4 {total:.1f}s, {len(slides)} scenes, voice lines: {len(voice_at)}, music: {spec.get('music', 'lofi')}")
 
 
 if __name__ == "__main__":
