@@ -1,0 +1,9 @@
+{"series": "KYA AAP JAANTE HO",
+ "slides": [
+  {"type": "cover", "kicker": "Landlord ne 6 mahine ka deposit maanga?", "title": "Model kanoon kehta hai: *2 mahine* se zyada nahi.", "sub": "3 rules, jo har tenant ko pata hone chahiye."},
+  {"type": "stat", "stat": "2", "title": "mahine ka rent, max deposit", "body": "Ghar ke liye. Dukaan ke liye 6 mahine tak."},
+  {"type": "stat", "stat": "24h", "title": "pehle notice, phir entry", "body": "Landlord bina bataye room mein nahi aa sakta. Emergency alag baat."},
+  {"type": "stat", "stat": "90", "title": "din pehle batana hoga rent badhane se", "body": "Likh ke. Aur saal mein ek hi baar."},
+  {"type": "text", "title": "Ek *catch* hai", "body": "Ye Model Tenancy Act hai. State apnaye tab kanoon banta hai. Isliye ye teeno rules agreement mein likhwao."},
+  {"type": "takeaway", "title": "Sign karne se pehle\n*padho*, phir pen uthao.", "body": "Us dost ko bhejo jo naya room le raha hai."}
+ ]}
