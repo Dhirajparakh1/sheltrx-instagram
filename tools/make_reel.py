@@ -24,6 +24,31 @@ def words(s):
     return len(re.findall(r"\w+", txt))
 
 
+
+def mix_audio(silent, total, voice_at, spec, out_mp4, tmp):
+    """Add original music (and voice lines with ducking, if any) to a silent video."""
+    # original background music (tools/make_music.py), mood from spec["music"], default lofi
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from make_music import make_music
+    music = make_music(total, spec.get("music", "lofi"), os.path.join(tmp, "m.wav"), int(spec.get("seed", 7)))
+    ins = ["-i", silent, "-i", music]
+    if voice_at:
+        # voice on top; music ducks under it (sidechain), louder when no one speaks
+        parts, labels = [], []
+        for k, (vp, at) in enumerate(voice_at):
+            ins += ["-i", vp]
+            ms = int(at * 1000)
+            parts.append(f"[{k + 2}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={ms}|{ms},volume=1.6[v{k}]")
+            labels.append(f"[v{k}]")
+        fc = ";".join(parts) + f";{''.join(labels)}amix=inputs={len(labels)}:normalize=0[vo];[vo]asplit[vo1][vo2];" \
+             f"[1:a]volume=0.55[mu];[mu][vo1]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=350[duck];" \
+             f"[duck][vo2]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]"
+    else:
+        fc = "[1:a]volume=0.8,alimiter=limit=0.95[a]"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", fc,
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-t", f"{total:.2f}",
+                    "-movflags", "+faststart", out_mp4], check=True)
+
 def main(spec_path, out):
     spec = json.load(open(spec_path, encoding="utf-8"))
     os.makedirs(out, exist_ok=True)
@@ -53,27 +78,7 @@ def main(spec_path, out):
     open(lst, "w").write("".join(f"file '{c}'\n" for c in clips))
     silent = os.path.join(tmp, "v.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", silent], check=True)
-    # original background music (tools/make_music.py), mood from spec["music"], default lofi
-    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    from make_music import make_music
-    music = make_music(total, spec.get("music", "lofi"), os.path.join(tmp, "m.wav"), int(spec.get("seed", 7)))
-    ins = ["-i", silent, "-i", music]
-    if voice_at:
-        # voice on top; music ducks under it (sidechain), louder when no one speaks
-        parts, labels = [], []
-        for k, (vp, at) in enumerate(voice_at):
-            ins += ["-i", vp]
-            ms = int(at * 1000)
-            parts.append(f"[{k + 2}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={ms}|{ms},volume=1.6[v{k}]")
-            labels.append(f"[v{k}]")
-        fc = ";".join(parts) + f";{''.join(labels)}amix=inputs={len(labels)}:normalize=0[vo];[vo]asplit[vo1][vo2];" \
-             f"[1:a]volume=0.55[mu];[mu][vo1]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=350[duck];" \
-             f"[duck][vo2]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]"
-    else:
-        fc = "[1:a]volume=0.8,alimiter=limit=0.95[a]"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", fc,
-                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-t", f"{total:.2f}",
-                    "-movflags", "+faststart", os.path.join(out, "reel.mp4")], check=True)
+    mix_audio(silent, total, voice_at, spec, os.path.join(out, "reel.mp4"), tmp)
     from PIL import Image
     Image.open(os.path.join(out, "scene_01.jpg")).save(os.path.join(out, "cover.jpg"), quality=92)
     print(f"reel.mp4 {total:.1f}s, {len(slides)} scenes, voice lines: {len(voice_at)}, music: {spec.get('music', 'lofi')}")
