@@ -1,4 +1,4 @@
-status: APPROVED (Dhiraj approved MAIN on 16 Dec 2026); publish scheduled 19:00 IST
+status: POSTED 2026-12-16 19:00 IST (reel media id 18042253688653930, story media id 18111473141575854)
 genre: KYA AAP JAANTE HO
 format: reel (28.6s, 6 scenes) + story (cover)
 topic: Model Tenancy Act: deposit max 2 months, 24h notice before entry, 90 days notice before rent hike (model law; states must adopt)
