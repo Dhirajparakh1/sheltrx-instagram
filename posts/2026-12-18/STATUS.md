@@ -1,4 +1,4 @@
-status: AWAITING APPROVAL (sent 2026-12-18 ~10:00 IST)
+status: APPROVED by Dhiraj 2026-12-18 (in session); scheduled for 19:00 IST
 genre: EK GALTI, EK SABAK
 format: stick-story short (43.1s, 12 shots), voice Kokoro hm_omega, music bed
 topic: naye roommate ke saath pehle din 4 baatein tay karo (bill split, safai chart, guests rule, sone ka time)
