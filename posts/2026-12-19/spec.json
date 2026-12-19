@@ -1,0 +1,32 @@
+{
+ "series": "KAUNSA WALA HO TUM",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Pune ki December wali subah",
+   "title": "Thand mein\nPG ke *4 log*.\nTum kaunse ho?",
+   "sub": "Swipe karo. Last slide pe roommate ko tag karna hai."
+  },
+  {
+   "type": "text",
+   "title": "1. *Kambal ka kila*",
+   "body": "Subah 9 baje tak sirf naak bahar. Alarm 6 baar snooze. Breakfast? Kal dekhenge."
+  },
+  {
+   "type": "text",
+   "title": "2. *Geyser ka guard*",
+   "body": "Sabse pehle uthta hai, sirf garam paani ke liye. Baaki sab thande paani se kaam chalate hain."
+  },
+  {
+   "type": "text",
+   "title": "3. *Shorts wala hero*",
+   "body": "\"Itni bhi thand nahi hai bhai.\" Raat ko sabse pehle chheenk wahi maarta hai."
+  },
+  {
+   "type": "takeaway",
+   "title": "4. Jiske paas *kettle* hai, poore floor ka dost wahi.",
+   "body": "Comment mein apna number likho. Aur us roommate ko tag karo jo pakka 1 number hai.",
+   "kicker": "Aur floor ka asli VIP"
+  }
+ ]
+}

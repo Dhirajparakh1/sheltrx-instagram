@@ -104,7 +104,7 @@ def slide_html(spec, s, i, n, story=False):
                  f'<div class="stamp" style="color:{c};border-color:{c}">{esc(s["verdict"])}</div>'
                  + (f'<p>{esc(s["body"])}</p>' if s.get("body") else ""))
     elif t == "takeaway":
-        inner = f'<div class="kicker">Yaad rakhna</div><h1 style="font-size:78px">{rich(s["title"])}</h1>' + (
+        inner = f'<div class="kicker">{esc(s.get("kicker", "Yaad rakhna"))}</div><h1 style="font-size:78px">{rich(s["title"])}</h1>' + (
             f'<p>{esc(s["body"])}</p>' if s.get("body") else "")
         m = f'<div class="mascot">{teacher_svg("neutral", 230)}</div>'
     elif t == "sources":

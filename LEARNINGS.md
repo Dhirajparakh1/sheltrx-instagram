@@ -5,10 +5,11 @@ Baseline before 16 Dec 2026 (news-page format, 7 posts): reach 12-35 per post, a
 | Date | Genre | Format | Topic | Hook | Reach | Non-follower reach | Saves | Shares | Follows | Score |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-16 | KYA AAP JAANTE HO | reel 29s | Model Tenancy Act: deposit cap, 24h entry notice, 90-day rent-hike notice | Landlord ne 6 mahine ka deposit maanga? | 39 | ~26 (account-level, 16 Dec) | 0 | 0 | 0 | 2.6 |
-| 2026-12-18 | EK GALTI, EK SABAK | stick-story short 43s | Naye roommate ke saath pehle din 4 baatein (bill, safai, guests, sone ka time) | Naya roommate aaya, sab mast... phir bijli ka bill | pending | | | | | |
+| 2026-12-18 | EK GALTI, EK SABAK | stick-story short 43s | Naye roommate ke saath pehle din 4 baatein (bill, safai, guests, sone ka time) | Naya roommate aaya, sab mast... phir bijli ka bill | 144 | ~130 (account-level, 18 Dec) | 1 | 1 | 0 | 18.0 |
 
 ## Notes
 - 2026-12-18 (Windsor, 48h): 16 Dec reel = best reach yet (39 vs 12-35 before), 50 views, 5 likes, 0 saves/shares/follows/comments. Avg watch 6.1 s of 29 s: people leave early. Stick-story shorts (from 18 Dec) open on a picture + situation in the first second to hold longer.
+- 2026-12-19 (Windsor, ~24h): 18 Dec stick-story short = best post ever: reach 144 (3.7x the 16 Dec reel), 176 views, ~130 non-follower reach, first save + first share, avg watch 15.6 s of 43 s (vs 5.9 s). 5 likes, 0 comments, 0 follows; followers still 26. Stick-story format clearly pulls non-followers; next gap is turning reach into follows.
 
 ## Weekly lessons
 
