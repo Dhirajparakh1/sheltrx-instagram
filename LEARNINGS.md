@@ -6,6 +6,7 @@ Baseline before 16 Dec 2026 (news-page format, 7 posts): reach 12-35 per post, a
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-16 | KYA AAP JAANTE HO | reel 29s | Model Tenancy Act: deposit cap, 24h entry notice, 90-day rent-hike notice | Landlord ne 6 mahine ka deposit maanga? | 39 | ~26 (account-level, 16 Dec) | 0 | 0 | 0 | 2.6 |
 | 2026-12-18 | EK GALTI, EK SABAK | stick-story short 43s | Naye roommate ke saath pehle din 4 baatein (bill, safai, guests, sone ka time) | Naya roommate aaya, sab mast... phir bijli ka bill | 144 | ~130 (account-level, 18 Dec) | 1 | 1 | 0 | 18.0 |
+| 2026-12-19 | KAUNSA WALA HO TUM | carousel 5 slides | Thand mein PG ke 4 log (kambal ka kila, geyser ka guard, shorts wala hero, kettle wala VIP) | Thand mein PG ke 4 log. Tum kaunse ho? | pending | | | | | |
 
 ## Notes
 - 2026-12-18 (Windsor, 48h): 16 Dec reel = best reach yet (39 vs 12-35 before), 50 views, 5 likes, 0 saves/shares/follows/comments. Avg watch 6.1 s of 29 s: people leave early. Stick-story shorts (from 18 Dec) open on a picture + situation in the first second to hold longer.
