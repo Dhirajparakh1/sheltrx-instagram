@@ -23,3 +23,4 @@ Baseline before 16 Dec 2026 (news-page format, 7 posts): reach 12-35 per post, a
 - 2026-12-18 21:07 IST: replies 0, hidden 0, flagged 0 (no comments in Windsor for last 7 days)
 - 2026-12-19 21:07 IST: replies 0, hidden 0, flagged 0 (no comments in Windsor for last 7 days)
 - 2026-12-20 21:07 IST: replies 0, hidden 0, flagged 0 (no comments in Windsor for last 7 days)
+- 2026-12-21 21:07 IST: replies 0, hidden 0, flagged 0 (no comments in Windsor for last 7 days)
