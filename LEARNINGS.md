@@ -4,15 +4,18 @@ Baseline before 16 Dec 2026 (news-page format, 7 posts): reach 12-35 per post, a
 
 | Date | Genre | Format | Topic | Hook | Reach | Non-follower reach | Saves | Shares | Follows | Score |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-16 | KYA AAP JAANTE HO | reel 29s | Model Tenancy Act: deposit cap, 24h entry notice, 90-day rent-hike notice | Landlord ne 6 mahine ka deposit maanga? | 39 | ~26 (account-level, 16 Dec) | 0 | 0 | 0 | 2.6 |
-| 2026-12-18 | EK GALTI, EK SABAK | stick-story short 43s | Naye roommate ke saath pehle din 4 baatein (bill, safai, guests, sone ka time) | Naya roommate aaya, sab mast... phir bijli ka bill | 144 | ~130 (account-level, 18 Dec) | 1 | 1 | 0 | 18.0 |
-| 2026-12-19 | KAUNSA WALA HO TUM | carousel 5 slides | Thand mein PG ke 4 log (kambal ka kila, geyser ka guard, shorts wala hero, kettle wala VIP) | Thand mein PG ke 4 log. Tum kaunse ho? | pending | | | | | |
+| 2026-12-16 | KYA AAP JAANTE HO | reel 29s | Model Tenancy Act: deposit cap, 24h entry notice, 90-day rent-hike notice | Landlord ne 6 mahine ka deposit maanga? | 41 | ~26 (account-level, 16 Dec) | 0 | 0 | 0 | 2.6 |
+| 2026-12-18 | EK GALTI, EK SABAK | stick-story short 43s | Naye roommate ke saath pehle din 4 baatein (bill, safai, guests, sone ka time) | Naya roommate aaya, sab mast... phir bijli ka bill | 145 | ~130 (account-level, 18 Dec) | 1 | 1 | 0 | 18.0 |
+| 2026-12-19 | KAUNSA WALA HO TUM | carousel 5 slides | Thand mein PG ke 4 log (kambal ka kila, geyser ka guard, shorts wala hero, kettle wala VIP) | Thand mein PG ke 4 log. Tum kaunse ho? | 13 | 0 (account-level, 19 Dec) | 1 | 0 | 0 | 2.0 |
+| 2026-12-21 | PG KA SACH | stick-story short 45s | PG ad ki dictionary (furnished = ek gadda, homely food = aloo, 24x7 paani = 7-9, WiFi = 20 log, metro = 1 ghanta) + visit checklist | PG ke ad ka asli matlab sunoge? | pending | | | | | |
 
 ## Notes
 - 2026-12-18 (Windsor, 48h): 16 Dec reel = best reach yet (39 vs 12-35 before), 50 views, 5 likes, 0 saves/shares/follows/comments. Avg watch 6.1 s of 29 s: people leave early. Stick-story shorts (from 18 Dec) open on a picture + situation in the first second to hold longer.
 - 2026-12-19 (Windsor, ~24h): 18 Dec stick-story short = best post ever: reach 144 (3.7x the 16 Dec reel), 176 views, ~130 non-follower reach, first save + first share, avg watch 15.6 s of 43 s (vs 5.9 s). 5 likes, 0 comments, 0 follows; followers still 26. Stick-story format clearly pulls non-followers; next gap is turning reach into follows.
+- 2026-12-21 (Windsor, 48h+): 19 Dec carousel reach 13, 43 views, 0 non-follower reach (account-level 19 Dec: all 19 from followers), 1 save, 0 shares/follows. Carousels don't get pushed to non-followers; stick-story shorts do (18 Dec: 145 reach, 42% skip, avg watch 15.7 s). 16 Dec text reel: 63% skipped in first 3 s. Followers 25 (was 26). No post on 20 Dec.
 
 ## Weekly lessons
+- Week of 14-20 Dec: stick-story shorts are the only format reaching non-followers (130 of 145). Carousel and text reel stayed inside followers. Follows still 0 on every post. Next: shorts as the main format, stronger share/tag ask at the end, test new genres (PG KA SACH, GHAR KI YAAD) inside the short format.
 
 ## Comments
 - 2026-12-16 21:07 IST: replies 0, hidden 0, flagged 0 (no comments in Windsor for last 7 or 30 days)
