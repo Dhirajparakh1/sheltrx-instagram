@@ -1,0 +1,34 @@
+{
+ "series": "KYA AAP JAANTE HO",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Pune mein rent pe ho? Salary wale suno",
+   "title": "Pune ab\n*50% HRA* wala\nshehar hai.",
+   "sub": "Par proof galat diya toh fayda gaya. Swipe karo, 30 second ka kaam hai."
+  },
+  {
+   "type": "stat",
+   "stat": "40% → 50%",
+   "title": "Pune ka HRA limit badha",
+   "body": "1 April 2026 se Pune, Bengaluru, Hyderabad, Ahmedabad bhi Mumbai-Delhi wali list mein. Basic ka 50% tak.",
+   "src": "Income Tax Rules 2026 (Moneylife, Business Today)"
+  },
+  {
+   "type": "chain",
+   "title": "HR ko *ye sab* chahiye",
+   "steps": ["Rent agreement", "Har mahine ki raseed", "Landlord ka naam + address", "PAN, agar saal ka rent ₹1 lakh+"]
+  },
+  {
+   "type": "text",
+   "title": "3 galtiyan jo *HRA kha jaati* hain",
+   "body": "1. Rent cash mein, koi record nahi.\n2. Papa ko rent diya, relation chhupaya.\n3. New regime chuna? Wahan HRA hai hi nahi."
+  },
+  {
+   "type": "takeaway",
+   "kicker": "Kaam ki baat",
+   "title": "Rent ka *har payment* UPI ya bank se karo.",
+   "body": "Save karo, proof ke time kaam aayega. Aur us dost ko bhejo jo har saal HRA chhod deta hai."
+  }
+ ]
+}
