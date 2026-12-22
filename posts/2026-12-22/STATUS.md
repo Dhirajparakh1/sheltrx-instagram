@@ -1,4 +1,4 @@
-status: AWAITING APPROVAL (sent 2026-12-22 ~10:00 IST)
+status: NOT POSTED (no approval by 6 PM, 2026-12-22 18:00 IST)
 genre: KYA AAP JAANTE HO (+ EK GALTI checklist)
 format: carousel, 5 slides (01-05.jpg, 1080x1350) + story.jpg (slide 01 via story_from_slide.py)
 topic: Pune now in 50% HRA city list from 1 Apr 2026; proofs HR needs (agreement, monthly receipts, landlord name+address, PAN if rent > Rs 1 lakh/yr); 3 mistakes (cash rent, hidden family relation, new regime has no HRA)
