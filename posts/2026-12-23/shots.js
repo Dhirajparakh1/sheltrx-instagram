@@ -143,11 +143,11 @@ export function buildShots() {
   { const st = cut(5), ch = Wd('chor', 5) - st, up = Wd('upi', 5) - st, pm = Wd('payment', 5) - st;
     add({ id: 'S08', at: st, cam: [540, 900], note: 'navy bg; ASLI CHOR pill on "chor"; UPI phone, items stack from "upi"; red total on "payment"', draw(lt, d, t) {
       ctx.fillStyle = P.navy; ctx.fillRect(-300, -300, W + 600, H + 600);
-      const c0 = Wd('chor', 5) - st + 0.3, n = lt > c0 ? Math.min(5, 1 + Math.floor((lt - c0) / ((pm - c0) / 5))) : 0;
+      const c0 = 0.5, n = lt > c0 ? Math.min(5, 1 + Math.floor((lt - c0) / ((pm - c0) / 5))) : 0;
       upiPhone(540, 930, eob(seg(lt, 0, 0.3)) * 1.05, n, lt > pm ? eo(seg(lt, pm, pm + 0.25)) : 0);
       K.counterPill('ASLI CHOR?', 540, 330, lt > ch ? eob(seg(lt, ch, ch + 0.25)) * 1.2 : 0);
     } });
-    cue(st, 'whoosh'); cue(st + ch, 'pop'); { const c0 = Wd('chor', 5) - st + 0.3; for (let i = 0; i < 5; i++) cue(st + c0 + i * (pm - c0) / 5, 'pop', { gain: 0.3 }); } cue(st + pm, 'thud', { gain: 0.5 }); }
+    cue(st, 'whoosh'); cue(st + ch, 'pop'); { const c0 = 0.5; for (let i = 0; i < 5; i++) cue(st + c0 + i * (pm - c0) / 5, 'pop', { gain: 0.3 }); } cue(st + pm, 'thud', { gain: 0.5 }); }
 
   // 9 · step four: five-minute check at month end
   { const st = cut(6), fo = Wd('four', 6) - st, mn = Wd('minute', 6) - st, hs = Wd('hisaab', 6) - st;

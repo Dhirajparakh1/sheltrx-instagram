@@ -5,3 +5,5 @@ topic: Salary 1 ko aayi, 20 tak gayab: rent alag, pehle bachat, roz ka limit, 5 
 file: salary-captions.mp4 · cover.jpg · story.jpg · caption.txt · script.json · shots.js
 (salary-20-tareekh.mp4 = earlier Kokoro version, not posted)
 sources: common-sense money habits; no legal, tax, statistical or investment claims
+
+v2 (voice): salary-bunty.mp4, 37.1 s, ElevenLabs Bunty (FZkK3TvQ0pjyDmT8fzIW, eleven_v4, 227 credits), posting ~20:30 IST 23 Dec (Dhiraj: "aaj ek banakr upload kro, mujhse mt puchna").
