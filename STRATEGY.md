@@ -11,7 +11,7 @@ Approval: nothing is posted without Dhiraj's explicit "approve" in the Claude ap
 - WEEK: Mon reel (scam), Wed reel (haq), Fri reel (scam), Sat one save-worthy post. Each gets a story right after posting. Nothing on Tue, Thu, Sun. Starts Fri 25 Dec 2026.
 - APPROVAL: made from 6 AM, sent 9 AM, posted 7 PM only after his OK. No OK by 6 PM = one reminder, no post. No weekly topic list; Claude picks topics.
 - FESTIVAL STORIES: approval at 6 PM the day before, posted at 12 AM only after his OK.
-  Look (Dhiraj, 24 Dec): basic and clean. Plain light background, one short wish in English with no second line ("Merry Christmas"), the festival's own icons in the middle (Christmas = tree and Santa), small SheltrX logo + name in the bottom right. No tagline, mascot, scam or niche message, no busy background. Reference: samples/festival-story/christmas.jpg (run christmas.py inside that folder; it writes s3.html to screenshot).
+  Look (Dhiraj, 24 Dec): basic but with ONE strong picture idea built from the festival's own icons (Christmas = Santa whose hat is the tree, wish written on his beard), flat bold festive colours, no template look (he rejected a cream background with serif text), one short wish in English with no second line, small SheltrX logo + name in the bottom right. No tagline, mascot, scam or niche message. Use the frontend-design skill. Reference: samples/festival-story/christmas.jpg (christmas.py writes s4.html to screenshot).
 - VOICE: ElevenLabs Bunty, always, with background music.
 - Keep this niche for 3 weeks (9 reels), then judge by the numbers: follows per 1,000 views, shares, saves, by topic.
 
