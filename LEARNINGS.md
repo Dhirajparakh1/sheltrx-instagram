@@ -9,7 +9,7 @@ Baseline before 16 Dec 2026 (news-page format, 7 posts): reach 12-35 per post, a
 | 2026-12-19 | KAUNSA WALA HO TUM | carousel 5 slides | Thand mein PG ke 4 log (kambal ka kila, geyser ka guard, shorts wala hero, kettle wala VIP) | Thand mein PG ke 4 log. Tum kaunse ho? | 13 | 0 (account-level, 19 Dec) | 1 | 0 | 0 | 2.0 |
 | 2026-12-21 | PG KA SACH | stick-story short 45s | PG ad ki dictionary (furnished = ek gadda, homely food = aloo, 24x7 paani = 7-9, WiFi = 20 log, metro = 1 ghanta) + visit checklist | PG ke ad ka asli matlab sunoge? | 127 (48h) | ~112 (account-level, 21 Dec) | 0 | 1 | n/a | 14.2 (48h) |
 | 2026-12-22 | KYA AAP JAANTE HO | carousel 5 slides | Pune ab 50% HRA city (1 Apr 2026) + HR proof checklist + 3 galtiyan | Pune ab 50% HRA wala shehar hai. | NOT POSTED (no approval by 6 PM) | | | | | |
-| 2026-12-23 | EK GALTI, EK SABAK | stick-story short 45s | Salary 1 ko aayi, 20 tak gayab: rent alag, pehle bachat, roz ka limit, 5 min hisaab | Salary aayi, mood king wala... 20 taarikh, ₹200 | NOT POSTED (Dhiraj: Kokoro voice sounds forced; no approval by 6 PM) | | | | | |
+| 2026-12-23 | EK GALTI, EK SABAK | stick-story short 45s | Salary 1 ko aayi, 20 tak gayab: rent alag, pehle bachat, roz ka limit, 5 min hisaab | Salary aayi, mood king wala... 20 taarikh, ₹200 | POSTED ~19:55 IST as captions-only 34 s version (media 17913096759331034), pending | | | | | |
 
 ## Notes
 - 2026-12-18 (Windsor, 48h): 16 Dec reel = best reach yet (39 vs 12-35 before), 50 views, 5 likes, 0 saves/shares/follows/comments. Avg watch 6.1 s of 29 s: people leave early. Stick-story shorts (from 18 Dec) open on a picture + situation in the first second to hold longer.

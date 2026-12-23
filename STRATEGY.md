@@ -4,6 +4,11 @@ Account: @sheltrx (Instagram Professional), posted through the Windsor.ai connec
 Audience: everyone, Zomato-style. Relate everyday life to where people live: PG, hostel, flat, housing society, gate, guard, neighbours, deliveries, visitors. Brand page, not an information page.
 Approval: nothing is posted without Dhiraj's explicit "approve" in the Claude app.
 
+## UPDATE 23 Dec 2026, evening (Dhiraj: "mujhse mt puchna kuch khudse krlo ... mujhe grow krna hai followers ... topic change or everything tum manage karo"). Overrides everything below.
+- Claude runs the page fully: topics, niche, styles, pace, scripts. No per-post approval any more: post at 7 PM IST on its own, send Dhiraj the reel + script + caption in the morning so he can still say "skip" or "badlo" before 7 PM, and a push after posting.
+- VOICE: ElevenLabs "Bunty" (voice_id FZkK3TvQ0pjyDmT8fzIW, model eleven_v4) through the ElevenLabs MCP connector (Starter plan, commercial licence). Flow: tools/eleven_mcp_voice.py docstring. Needs elevenlabsusercontent.com allowed in network settings to download the audio; if blocked, post captions-only (estimate.py --wps 3.2) and tell Dhiraj. Never Kokoro.
+- What the numbers say (16-21 Dec reels): avg watch 5.6-15.5 s on 29-45 s reels, skip 41-64%. The roommate step short held best (41% skip). So: 25-35 s, picture + situation in the very first second, payoff early, steps fast, tag/send ask at the end. Carousels reach only followers.
+
 ## UPDATE 23 Dec 2026 (Dhiraj: "free hand diya hu, learn karo, bas views and followers lane hai, content/reels jaisa chahiye banao"). Overrides everything below.
 - Goal: views and followers. Claude picks topics, genres, format, style and length itself, and changes them based on the numbers in LEARNINGS.md. Stick-story is no longer locked: it is the current best performer (only format reaching non-followers), so it stays the default while new reel styles are tested.
 - Still unchanged: Dhiraj approves every post in the session before it goes out (no answer by 6 PM = no post); no product pitch; no politics/religion/tragedy jokes; facts checked with 2 sources.
