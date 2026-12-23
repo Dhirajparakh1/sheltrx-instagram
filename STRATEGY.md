@@ -4,6 +4,16 @@ Account: @sheltrx (Instagram Professional), posted through the Windsor.ai connec
 Audience: everyone, Zomato-style. Relate everyday life to where people live: PG, hostel, flat, housing society, gate, guard, neighbours, deliveries, visitors. Brand page, not an information page.
 Approval: nothing is posted without Dhiraj's explicit "approve" in the Claude app.
 
+## UPDATE 24 Dec 2026 (locked with Dhiraj). Overrides everything below.
+- NICHE: "Ullu mat bano". Promise: "Roz koi na koi tumhe ullu banata hai. Hum pehle bata dete hain." Topics: SCAM (main), TUMHARE HAQ, PHONE KA RAAZ (rare). Goal: people remember the SheltrX name as the one that keeps them from being fooled. The name is in every piece, the product never is.
+- Test: does it end with "ab tum ye karo"? If not, it is not a SheltrX topic. "How things work" and historical true stories belong to his other page, Underlens Films. No PG, flat, landlord or roommate content.
+- Story and comedy first, the useful fact in the last seconds. Hero: Bunty. Reels numbered "Case #N". Last line: "SheltrX. Ullu mat bano." Footer "sheltrx · ullu mat bano".
+- WEEK: Mon reel (scam), Wed reel (haq), Fri reel (scam), Sat one save-worthy post. Each gets a story right after posting. Nothing on Tue, Thu, Sun. Starts Fri 25 Dec 2026.
+- APPROVAL: made from 6 AM, sent 9 AM, posted 7 PM only after his OK. No OK by 6 PM = one reminder, no post. No weekly topic list; Claude picks topics.
+- FESTIVAL STORIES: approval at 6 PM the day before, posted at 12 AM only after his OK.
+- VOICE: ElevenLabs Bunty, always, with background music.
+- Keep this niche for 3 weeks (9 reels), then judge by the numbers: follows per 1,000 views, shares, saves, by topic.
+
 ## UPDATE 23 Dec 2026, night (Dhiraj: "reels banane ke baad approval le lena, main ek baar dekh lunga; jis din upload plan hai us din subah 11 baje notification bhej dena"). Overrides the "no per-post approval" line below.
 - Content choices stay with Claude (topic, niche, style, pace). But every reel goes to Dhiraj for approval at 11:00 AM IST on upload days (Mon/Wed/Fri); post at 7 PM only after his OK in the session. No OK by 6 PM = no post, one reminder.
 

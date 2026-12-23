@@ -24,10 +24,21 @@ k = 0; L, Wd = [], []
 for i, ln in enumerate(S["lines"]):
     n = len((ln.get("speak") or ln["text"]).split())
     seg = words[k:k + n]; k += n
+    # audio tags like [sighs] are in the prompt but are not caption words
+    depth, keep = 0, []
+    for w in seg:
+        if w["text"].startswith("["): depth = 1
+        if not depth: keep.append(w)
+        if w["text"].endswith("]"): depth = 0
+    seg = keep or seg
     if not seg: sys.exit(f"ran out of ElevenLabs words at line {i}: check that the prompt was every 'speak' joined")
     s, e = seg[0]["start"] + lead, seg[-1]["end"] + lead
     L.append({"i": i, "text": ln["text"], "start": round(s, 3), "end": round(e, 3)})
-    toks = ln["text"].split(); let = [len(re.sub(r"[^A-Za-z0-9]", "", w)) or 1 for w in toks]
+    toks = ln["text"].split()
+    if len(toks) == len(seg):  # one Roman word per spoken word: use the exact times
+        for w, x in zip(toks, seg): Wd.append({"w": w, "line": i, "s": round(x["start"] + lead, 3), "e": round(x["end"] + lead, 3)})
+        continue
+    let = [len(re.sub(r"[^A-Za-z0-9]", "", w)) or 1 for w in toks]
     unit = (e - s) / sum(l + 2.5 for l in let); tw = s
     for w, l in zip(toks, let):
         dd = (l + 2.5) * unit; Wd.append({"w": w, "line": i, "s": round(tw, 3), "e": round(tw + dd * 0.92, 3)}); tw += dd

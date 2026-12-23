@@ -1,0 +1,63 @@
+{
+ "title": "Mummy ka phone: khana khaya?",
+ "voice": "ElevenLabs Bunty",
+ "lead": 0.12,
+ "outro": 2.0,
+ "gap": 0.2,
+ "music": "bed",
+ "sources": [
+  "Fiction / observation, no factual claims."
+ ],
+ "lines": [
+  {
+   "text": "Mummy ka phone aaya.",
+   "speak": "मम्मी का फ़ोन आया.",
+   "caps": "*Mummy ka phone"
+  },
+  {
+   "text": "Poocha, khana khaya?",
+   "speak": "पूछा, \"खाना खाया?\"",
+   "caps": "*Khana khaya?"
+  },
+  {
+   "text": "Maine bola, haan mummy,",
+   "speak": "मैंने बोला, हाँ मम्मी,",
+   "caps": "haan *mummy,"
+  },
+  {
+   "text": "daal, chawal, sabzi, sab khaya.",
+   "speak": "दाल, चावल, सब्ज़ी, सब खाया.",
+   "caps": "*daal, | *chawal, | *sabzi, | *sab khaya."
+  },
+  {
+   "text": "Saamne plate mein...",
+   "speak": "[short pause] सामने प्लेट में...",
+   "caps": "saamne *plate mein..."
+  },
+  {
+   "text": "aadhi Maggi thi.",
+   "speak": "आधी मैगी थी.",
+   "caps": "aadhi *Maggi."
+  },
+  {
+   "text": "Phir mummy boli,",
+   "speak": "[sighs] फिर मम्मी बोलीं,",
+   "caps": "phir mummy *boli,"
+  },
+  {
+   "text": "Achha? To zara video call kar.",
+   "speak": "\"अच्छा? तो ज़रा वीडियो कॉल कर.\"",
+   "caps": "*Achha? | zara *video call kar."
+  },
+  {
+   "text": "Bhai,",
+   "speak": "[gasps] भाई,",
+   "caps": "*Bhai..."
+  },
+  {
+   "text": "us din maine tees second mein daal order ki hai!",
+   "speak": "उस दिन मैंने तीस सेकंड में दाल ऑर्डर की है!",
+   "caps": "us din *30 second mein | *daal order ki hai!"
+  }
+ ]
+}

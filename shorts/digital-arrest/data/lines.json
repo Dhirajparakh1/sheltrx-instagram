@@ -1,0 +1,85 @@
+{
+ "duration": 36.2,
+ "estimated": false,
+ "source": "elevenlabs mcp",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Mujhe CBI ka video call aaya.",
+   "start": 0.12,
+   "end": 2.12
+  },
+  {
+   "i": 1,
+   "text": "Bola, tum digital arrest mein ho!",
+   "start": 2.347,
+   "end": 4.52
+  },
+  {
+   "i": 2,
+   "text": "Camera ke saamne se hilna mat!",
+   "start": 4.56,
+   "end": 6.36
+  },
+  {
+   "i": 3,
+   "text": "Maine poocha, sir, bathroom?",
+   "start": 6.6,
+   "end": 9.08
+  },
+  {
+   "i": 4,
+   "text": "Bola, bilkul nahi!",
+   "start": 9.149,
+   "end": 10.76
+  },
+  {
+   "i": 5,
+   "text": "Maine bola, sir, asli jail mein bhi bathroom hota hai!",
+   "start": 10.92,
+   "end": 14.36
+  },
+  {
+   "i": 6,
+   "text": "Do second chup.",
+   "start": 15.36,
+   "end": 16.48
+  },
+  {
+   "i": 7,
+   "text": "Phir bola, do lakh bhejo, case khatam.",
+   "start": 16.76,
+   "end": 19.64
+  },
+  {
+   "i": 8,
+   "text": "Maine bola, CBI bhi UPI leti hai?",
+   "start": 19.8,
+   "end": 23.0
+  },
+  {
+   "i": 9,
+   "text": "Usne khud hi call kaat diya!",
+   "start": 23.8,
+   "end": 25.16
+  },
+  {
+   "i": 10,
+   "text": "Yaad rakho, digital arrest kanoon mein hota hi nahi.",
+   "start": 25.8,
+   "end": 29.32
+  },
+  {
+   "i": 11,
+   "text": "Aisa call kaato, aur 1930 par batao.",
+   "start": 29.4,
+   "end": 32.4
+  },
+  {
+   "i": 12,
+   "text": "SheltrX. Ullu mat bano!",
+   "start": 32.68,
+   "end": 34.68
+  }
+ ]
+}
