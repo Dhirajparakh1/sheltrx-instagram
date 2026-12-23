@@ -1,0 +1,74 @@
+{
+ "title": "Salary 1 ko aayi, 20 tak gayab?",
+ "voice": "hm_omega",
+ "speed": 1.0,
+ "lead": 0.35,
+ "outro": 1.4,
+ "gap": 0.26,
+ "music": "bed",
+ "sources": [
+  "Common-sense money habits (separate rent/bills, save first, daily spend limit, monthly check). No legal, tax or statistical claims; no product or investment advice."
+ ],
+ "lines": [
+  {
+   "text": "Pehli taarikh ko salary aayi, mood ekdum king wala,",
+   "caps": "Salary *aayi, | mood *king wala,",
+   "speak": "पहली तारीख को सैलरी आई, मूड एकदम किंग वाला,"
+  },
+  {
+   "text": "par bees taarikh tak account mein bache sirf do sau rupaye.",
+   "caps": "bees *taarikh tak, | bache *do sau!",
+   "speak": "पर बीस तारीख तक अकाउंट में बचे सिर्फ़ दो सौ रुपये."
+  },
+  {
+   "text": "Har mahine yahi kahani? Toh suno.",
+   "caps": "Har *mahine? | Toh *suno.",
+   "speak": "हर महीने यही कहानी? तो सुनो."
+  },
+  {
+   "text": "Step one: salary aate hi rent aur bills alag rakh do,",
+   "caps": "Step *one: | rent *alag rakho,",
+   "speak": "स्टेप वन: सैलरी आते ही रेंट और बिल्स अलग रख दो,"
+  },
+  {
+   "text": "kyunki jo paisa dikhta nahi, woh udta bhi nahi.",
+   "caps": "jo *dikhta nahi, | woh *udta nahi.",
+   "speak": "क्योंकि जो पैसा दिखता नहीं, वो उड़ता भी नहीं."
+  },
+  {
+   "text": "Step two: kharch se pehle bachat, chahe sirf das percent.",
+   "caps": "Step *two: | pehle *bachat, | das *percent.",
+   "speak": "स्टेप टू: खर्च से पहले बचत, चाहे सिर्फ़ दस परसेंट."
+  },
+  {
+   "text": "Step three: roz ka ek limit rakho,",
+   "caps": "Step *three: | roz ka *limit,",
+   "speak": "स्टेप थ्री: रोज़ का एक लिमिट रखो,"
+  },
+  {
+   "text": "kyunki asli chor shopping nahi, chhote chhote UPI payment hain.",
+   "caps": "asli *chor? | chhote *UPI | *payment!",
+   "speak": "क्योंकि असली चोर शॉपिंग नहीं, छोटे छोटे यू पी आई पेमेंट हैं."
+  },
+  {
+   "text": "Step four: mahine ke end mein paanch minute hisaab dekho.",
+   "caps": "Step *four: | paanch *minute | ka *hisaab.",
+   "speak": "स्टेप फ़ोर: महीने के एंड में पांच मिनट हिसाब देखो."
+  },
+  {
+   "text": "Kyunki salary chhoti nahi hoti,",
+   "caps": "Salary *chhoti | nahi hoti,",
+   "speak": "क्योंकि सैलरी छोटी नहीं होती,"
+  },
+  {
+   "text": "bas bina plan ke jaldi bhaag jaati hai.",
+   "caps": "bina *plan ke | *bhaag jaati hai.",
+   "speak": "बस बिना प्लान के जल्दी भाग जाती है."
+  },
+  {
+   "text": "Bhejo us dost ko jo bees taarikh ko udhaar maangta hai.",
+   "caps": "*Bhejo | us *dost ko | jo bees *taarikh | *udhaar maangta!",
+   "speak": "भेजो उस दोस्त को जो बीस तारीख को उधार मांगता है."
+  }
+ ]
+}
