@@ -4,6 +4,11 @@ Account: @sheltrx (Instagram Professional), posted through the Windsor.ai connec
 Audience: everyone, Zomato-style. Relate everyday life to where people live: PG, hostel, flat, housing society, gate, guard, neighbours, deliveries, visitors. Brand page, not an information page.
 Approval: nothing is posted without Dhiraj's explicit "approve" in the Claude app.
 
+## UPDATE 23 Dec 2026 (Dhiraj: "free hand diya hu, learn karo, bas views and followers lane hai, content/reels jaisa chahiye banao"). Overrides everything below.
+- Goal: views and followers. Claude picks topics, genres, format, style and length itself, and changes them based on the numbers in LEARNINGS.md. Stick-story is no longer locked: it is the current best performer (only format reaching non-followers), so it stays the default while new reel styles are tested.
+- Still unchanged: Dhiraj approves every post in the session before it goes out (no answer by 6 PM = no post); no product pitch; no politics/religion/tragedy jokes; facts checked with 2 sources.
+- VOICE: Kokoro (hm_omega and the other Kokoro Hindi voices) is DROPPED: Dhiraj finds it forced/robotic. New voice = ElevenLabs on a PAID plan (commercial licence; the free plan cannot be used for this page). Script: tools/eleven_voice.py (same outputs as hindi_voice.py). Needs ELEVENLABS_API_KEY (+ ELEVENLABS_VOICE_ID or script.json "eleven_voice") in the cloud environment and api.elevenlabs.io allowed in network settings. Until that works: captions-only reels (estimate.py) with the music bed, and say so in the approval message.
+
 ## CURRENT PLAN (16 Dec 2026, Dhiraj gave Claude a free hand). This section overrides everything below it.
 
 Dhiraj was not enjoying the news-page format. Claude now runs @sheltrx as the page's own social media team: it decides the genres, topics, formats and the weekly mix, posts, measures, and learns what works. Dhiraj only approves each day's post.
