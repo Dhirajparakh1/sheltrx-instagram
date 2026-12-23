@@ -4,6 +4,9 @@ Account: @sheltrx (Instagram Professional), posted through the Windsor.ai connec
 Audience: everyone, Zomato-style. Relate everyday life to where people live: PG, hostel, flat, housing society, gate, guard, neighbours, deliveries, visitors. Brand page, not an information page.
 Approval: nothing is posted without Dhiraj's explicit "approve" in the Claude app.
 
+## UPDATE 23 Dec 2026, night (Dhiraj: "reels banane ke baad approval le lena, main ek baar dekh lunga; jis din upload plan hai us din subah 11 baje notification bhej dena"). Overrides the "no per-post approval" line below.
+- Content choices stay with Claude (topic, niche, style, pace). But every reel goes to Dhiraj for approval at 11:00 AM IST on upload days (Mon/Wed/Fri); post at 7 PM only after his OK in the session. No OK by 6 PM = no post, one reminder.
+
 ## UPDATE 23 Dec 2026, evening (Dhiraj: "mujhse mt puchna kuch khudse krlo ... mujhe grow krna hai followers ... topic change or everything tum manage karo"). Overrides everything below.
 - Claude runs the page fully: topics, niche, styles, pace, scripts. No per-post approval any more: post at 7 PM IST on its own, send Dhiraj the reel + script + caption in the morning so he can still say "skip" or "badlo" before 7 PM, and a push after posting.
 - VOICE: ElevenLabs "Bunty" (voice_id FZkK3TvQ0pjyDmT8fzIW, model eleven_v4) through the ElevenLabs MCP connector (Starter plan, commercial licence). Flow: tools/eleven_mcp_voice.py docstring. Needs elevenlabsusercontent.com allowed in network settings to download the audio. NEVER post a reel without voice (Dhiraj, 23 Dec: captions-only reel was wrong, asked to delete it). If the voice can't be made, don't post; push Dhiraj what's blocking. Never Kokoro.
