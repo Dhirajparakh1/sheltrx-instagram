@@ -6,4 +6,4 @@ file: salary-captions.mp4 · cover.jpg · story.jpg · caption.txt · script.jso
 (salary-20-tareekh.mp4 = earlier Kokoro version, not posted)
 sources: common-sense money habits; no legal, tax, statistical or investment claims
 
-v2 (voice): salary-bunty.mp4, 37.1 s, ElevenLabs Bunty (FZkK3TvQ0pjyDmT8fzIW, eleven_v4, 227 credits), posting ~20:30 IST 23 Dec (Dhiraj: "aaj ek banakr upload kro, mujhse mt puchna").
+v2 (voice): salary-bunty.mp4, 37.1 s, ElevenLabs Bunty (FZkK3TvQ0pjyDmT8fzIW, eleven_v4, 227 credits), POSTED ~20:30 IST 23 Dec (reel media id 18134772565885119, story media id 18106971956552878) (Dhiraj: "aaj ek banakr upload kro, mujhse mt puchna").

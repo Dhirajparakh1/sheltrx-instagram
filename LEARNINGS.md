@@ -10,6 +10,7 @@ Baseline before 16 Dec 2026 (news-page format, 7 posts): reach 12-35 per post, a
 | 2026-12-21 | PG KA SACH | stick-story short 45s | PG ad ki dictionary (furnished = ek gadda, homely food = aloo, 24x7 paani = 7-9, WiFi = 20 log, metro = 1 ghanta) + visit checklist | PG ke ad ka asli matlab sunoge? | 127 (48h) | ~112 (account-level, 21 Dec) | 0 | 1 | n/a | 14.2 (48h) |
 | 2026-12-22 | KYA AAP JAANTE HO | carousel 5 slides | Pune ab 50% HRA city (1 Apr 2026) + HR proof checklist + 3 galtiyan | Pune ab 50% HRA wala shehar hai. | NOT POSTED (no approval by 6 PM) | | | | | |
 | 2026-12-23 | EK GALTI, EK SABAK | stick-story short 45s | Salary 1 ko aayi, 20 tak gayab: rent alag, pehle bachat, roz ka limit, 5 min hisaab | Salary aayi, mood king wala... 20 taarikh, ₹200 | POSTED ~19:55 IST captions-only (media 17913096759331034); DELETED by Dhiraj (no voice). Do not count it. | | | | | |
+| 2026-12-23 v2 | EK GALTI, EK SABAK | stick-story short 37s, ElevenLabs Bunty voice (first) | Salary 1 ko aayi, 20 tak gayab (same script, tightened to 10 lines) | Salary aayi, mood king wala... 20 taarikh, ₹200 | pending (posted ~20:30 IST, media 18134772565885119) | | | | | |
 
 ## Notes
 - 2026-12-18 (Windsor, 48h): 16 Dec reel = best reach yet (39 vs 12-35 before), 50 views, 5 likes, 0 saves/shares/follows/comments. Avg watch 6.1 s of 29 s: people leave early. Stick-story shorts (from 18 Dec) open on a picture + situation in the first second to hold longer.
