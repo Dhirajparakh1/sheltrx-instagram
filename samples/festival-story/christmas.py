@@ -40,5 +40,5 @@ html=f'''<!doctype html><meta charset=utf8><style>*{{margin:0}}body{{width:1080p
 <g transform="translate(385 1560)">{tree}</g>{gift(190,1610,130,110,'#5BB8E8','#FFFFFF')}{gift(330,1640,150,94,'#E8483F','#F7C948')}{gift(478,1618,110,120,'#F7C948','#E8483F')}
 <g transform="translate(800 1598) scale(1.02)">{santa}</g></svg>
 <div class=t style="top:290px;font:800 124px/1 Poppins;letter-spacing:-2px;white-space:nowrap;font-size:112px;text-shadow:0 4px 0 #0c1a2e55">Merry Christmas</div>
-<div class=t style="top:430px;font:500 44px Poppins;color:#DCE7F5">Aapko aur aapke parivaar ko</div>'''
+<div class=t style="top:424px;font:500 58px Poppins;color:#DCE7F5">to all</div>'''
 open('s2.html','w').write(html)
