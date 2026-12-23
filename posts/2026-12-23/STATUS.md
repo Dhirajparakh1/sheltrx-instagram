@@ -1,4 +1,4 @@
-status: POSTED 2026-12-23 ~19:55 IST (reel media id 17913096759331034, story media id 17928774258452600). Dhiraj in session: "aaj ek banakr upload kro, mujhse mt puchna"
+status: POSTED 2026-12-23 ~19:55 IST (reel media id 17913096759331034, story media id 17928774258452600). Dhiraj in session: "aaj ek banakr upload kro, mujhse mt puchna" | Dhiraj asked to DELETE it (no voice). Windsor cannot delete (account uses Instagram Login); Dhiraj to delete in the Instagram app.
 genre: EK GALTI, EK SABAK
 format: stick-story short, CAPTIONS-ONLY (34.0s, 10 shots, no voice: ElevenLabs audio download blocked by network settings in this session; Kokoro rejected), music bed
 topic: Salary 1 ko aayi, 20 tak gayab: rent alag, pehle bachat, roz ka limit, 5 min hisaab
