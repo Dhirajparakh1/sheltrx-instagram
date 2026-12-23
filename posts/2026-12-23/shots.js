@@ -104,17 +104,8 @@ export function buildShots() {
     } });
     cue(st, 'whoosh'); cue(st + ta, 'pop'); cue(st + ds, 'thud'); }
 
-  // 3 · every month? close-up, worried then determined
-  { const st = cut(2), mh = Wd('mahine', 2) - st, su = Wd('suno', 2) - st;
-    add({ id: 'S03', at: st, cam: [540, 950], zoom: 0.12, note: 'big head close-up; HAR MAHINE pill on "mahine" (worried); turns determined on "suno"', draw(lt, d, t) {
-      ctx.fillStyle = P.wall; ctx.fillRect(-300, -300, W + 600, H + 600);
-      K.bigHead(540, 1000, 320, { mood: lt > su ? 'determined' : 'worried', look: [lt > su ? 0 : -0.7, lt > su ? 0 : 0.3] });
-      K.counterPill('HAR MAHINE?', 540, 420, lt > mh ? eob(seg(lt, mh, mh + 0.25)) * 1.2 : 0);
-    } });
-    cue(st, 'whoosh'); cue(st + mh, 'pop'); cue(st + su, 'tock'); }
-
   // 4 · step one: rent and bills into their own jar
-  { const st = cut(3), on = Wd('one', 3) - st, rn = Wd('rent', 3) - st, al = Wd('alag', 3) - st;
+  { const st = cut(2), on = Wd('one', 2) - st, rn = Wd('rent', 2) - st, al = Wd('alag', 2) - st;
     add({ id: 'S04', at: st, cam: [540, 1100], note: 'kitchen day; card 1; RENT+BILLS jar on "rent"; notes fly from hand into it on "alag"', draw(lt, d, t) {
       K.kitchen({});
       const jv = lt > rn ? eob(seg(lt, rn, rn + 0.3)) : 0;
@@ -126,22 +117,8 @@ export function buildShots() {
     } });
     cue(st, 'whoosh'); cue(st + on, 'pop'); cue(st + rn, 'plop'); for (let k = 0; k < 3; k++) cue(st + al + k * 0.3, 'pop', { gain: 0.3 }); }
 
-  // 5 · what you don't see doesn't fly: jar lid closes on "dikhta", loose notes fly off on "udta"
-  { const st = cut(4), dk = Wd('dikhta', 4) - st, ud = Wd('udta', 4) - st;
-    add({ id: 'S05', at: st, cam: [540, 1080], note: 'day; jar (left) lid closes on "dikhta" + check; loose notes on the right sprout wings and fly on "udta" + cross', draw(lt, d, t) {
-      K.livingRoom({});
-      const lid = lt > dk ? eo(seg(lt, dk, dk + 0.3)) : 0;
-      jar(250, 1230, 1.2, 'RENT', 0.7, lid);
-      K.check(250, 860, lt > dk + 0.2 ? eob(seg(lt, dk + 0.2, dk + 0.45)) : 0);
-      const fly = lt > ud ? lt - ud : 0;
-      for (let k = 0; k < 3; k++) note(720 + k * 110 + Math.sin(fly * 4 + k) * 30 * (fly > 0), 1240 - k * 30 - fly * (380 + k * 90), 0.6, -0.15 + k * 0.1, fly > 0 ? fly + k : 0);
-      K.cross(830, 720, lt > ud + 0.3 ? eob(seg(lt, ud + 0.3, ud + 0.55)) : 0);
-      K.person({ x: 520, y: GROUND, h: 760, mood: fly > 0 ? 'worried' : 'calm', look: [fly > 0 ? 0.6 : -0.6, -0.6], blink: blink(t) });
-    } });
-    cue(st, 'whoosh'); cue(st + dk, 'tock'); cue(st + dk + 0.2, 'pop', { gain: 0.4 }); cue(st + ud, 'whoosh', { gain: 0.4 }); cue(st + ud + 0.3, 'boing', { gain: 0.4 }); }
-
   // 6 · step two: save first, even ten percent
-  { const st = cut(5), tw = Wd('two', 5) - st, bc = Wd('bachat', 5) - st, pc = Wd('percent', 5) - st;
+  { const st = cut(3), tw = Wd('two', 3) - st, bc = Wd('bachat', 3) - st, pc = Wd('percent', 3) - st;
     add({ id: 'S06', at: st, cam: [540, 1100], note: 'living room; card 2; BACHAT jar pops on "bachat" and fills a little; 10% pill on "percent"', draw(lt, d, t) {
       K.livingRoom({});
       const jv = lt > bc ? eob(seg(lt, bc, bc + 0.3)) : 0;
@@ -153,7 +130,7 @@ export function buildShots() {
     cue(st, 'whoosh'); cue(st + tw, 'pop'); cue(st + bc, 'plop'); cue(st + pc, 'pop'); }
 
   // 7 · step three: a daily limit
-  { const st = cut(6), th = Wd('three', 6) - st, lm = Wd('limit', 6) - st;
+  { const st = cut(4), th = Wd('three', 4) - st, lm = Wd('limit', 4) - st;
     add({ id: 'S07', at: st, cam: [540, 1100], note: 'hallway day; card 3; hero holds phone, LIMIT ₹300 / DIN pill on "limit"', draw(lt, d, t) {
       K.hallway({ a: '4A', b: '4B' });
       K.person({ x: 540, y: GROUND, h: 840, mood: 'determined', look: [0.4, 0.6], blink: blink(t), arms: { L: [-8, 12], R: [60, 60] }, hold: (x, y) => K.phone(x + 12, y - 40, 0.6, true) });
@@ -163,17 +140,17 @@ export function buildShots() {
     cue(st, 'whoosh'); cue(st + th, 'pop'); cue(st + lm, 'tock'); }
 
   // 8 · the real thief: small UPI payments stacking up
-  { const st = cut(7), ch = Wd('chor', 7) - st, up = Wd('upi', 7) - st, pm = Wd('payment', 7) - st;
+  { const st = cut(5), ch = Wd('chor', 5) - st, up = Wd('upi', 5) - st, pm = Wd('payment', 5) - st;
     add({ id: 'S08', at: st, cam: [540, 900], note: 'navy bg; ASLI CHOR pill on "chor"; UPI phone, items stack from "upi"; red total on "payment"', draw(lt, d, t) {
       ctx.fillStyle = P.navy; ctx.fillRect(-300, -300, W + 600, H + 600);
-      const c0 = Wd('chhote', 7) - st, n = lt > c0 ? Math.min(5, 1 + Math.floor((lt - c0) / ((pm - c0) / 5))) : 0;
+      const c0 = Wd('chor', 5) - st + 0.3, n = lt > c0 ? Math.min(5, 1 + Math.floor((lt - c0) / ((pm - c0) / 5))) : 0;
       upiPhone(540, 930, eob(seg(lt, 0, 0.3)) * 1.05, n, lt > pm ? eo(seg(lt, pm, pm + 0.25)) : 0);
       K.counterPill('ASLI CHOR?', 540, 330, lt > ch ? eob(seg(lt, ch, ch + 0.25)) * 1.2 : 0);
     } });
-    cue(st, 'whoosh'); cue(st + ch, 'pop'); { const c0 = Wd('chhote', 7) - st; for (let i = 0; i < 5; i++) cue(st + c0 + i * (pm - c0) / 5, 'pop', { gain: 0.3 }); } cue(st + pm, 'thud', { gain: 0.5 }); }
+    cue(st, 'whoosh'); cue(st + ch, 'pop'); { const c0 = Wd('chor', 5) - st + 0.3; for (let i = 0; i < 5; i++) cue(st + c0 + i * (pm - c0) / 5, 'pop', { gain: 0.3 }); } cue(st + pm, 'thud', { gain: 0.5 }); }
 
   // 9 · step four: five-minute check at month end
-  { const st = cut(8), fo = Wd('four', 8) - st, mn = Wd('minute', 8) - st, hs = Wd('hisaab', 8) - st;
+  { const st = cut(6), fo = Wd('four', 6) - st, mn = Wd('minute', 6) - st, hs = Wd('hisaab', 6) - st;
     add({ id: 'S09', at: st, cam: [540, 1100], note: 'night living room, lamp on; card 4; hero + notebook; 5 MIN pill on "minute"; lines fill on "hisaab"', draw(lt, d, t) {
       K.livingRoom({ night: true, lampOn: true });
       notebook(720, 1060, 1.1, lt > hs ? (lt - hs) * 3 : 0);
@@ -184,7 +161,7 @@ export function buildShots() {
     cue(st, 'whoosh'); cue(st + fo, 'pop'); cue(st + mn, 'tock'); cue(st + hs, 'slide', { dur: 0.6, gain: 0.3 }); }
 
   // 10 · salary isn't small: money bag, CHHOTI? pill crossed out on "nahi"
-  { const st = cut(9), ch = Wd('chhoti', 9) - st, nh = Wd('nahi', 9) - st;
+  { const st = cut(7), ch = Wd('chhoti', 7) - st, nh = Wd('nahi', 7) - st;
     add({ id: 'S10', at: st, cam: [540, 1050], note: 'day; money bag next to hero; CHHOTI? pill on "chhoti", cross on "nahi"', draw(lt, d, t) {
       K.livingRoom({});
       K.person({ x: 300, y: GROUND, h: 820, mood: lt > nh ? 'determined' : 'calm', look: [1, 0.2], blink: blink(t) });
@@ -195,7 +172,7 @@ export function buildShots() {
     cue(st, 'whoosh'); cue(st + ch, 'pop'); cue(st + nh, 'boing', { gain: 0.45 }); }
 
   // 11 · without a plan it runs away: notes with legs run out the open door, hero chases
-  { const st = cut(10), pl = Wd('plan', 10) - st, bh = Wd('bhaag', 10) - st;
+  { const st = cut(8), pl = Wd('plan', 8) - st, bh = Wd('bhaag', 8) - st;
     add({ id: 'S11', at: st, cam: [600, 1080], note: 'hallway; door 4B opens on "plan"; notes with legs run out on "bhaag"; hero scared', draw(lt, d, t) {
       const op = eio(seg(lt, pl - 0.1, pl + 0.3));
       K.hallway({ a: '4A', b: '4B', openB: op });
@@ -207,7 +184,7 @@ export function buildShots() {
     cue(st, 'whoosh'); cue(st + pl, 'pop'); cue(st + bh, 'slide', { dur: 0.6, gain: 0.4 }); }
 
   // 12 · send it to the friend who asks for a loan every 20th
-  { const st = cut(11), bh = Wd('bhejo', 11) - st, ud = Wd('udhaar', 11) - st;
+  { const st = cut(9), bh = Wd('bhejo', 9) - st, ud = Wd('udhaar', 9) - st;
     add({ id: 'S12', at: st, cam: [540, 1000], zoom: 0.06, note: 'day; hero sends on "bhejo"; friend (cap) holds out palm, UDHAAR? pill on "udhaar"; footer at end', draw(lt, d, t) {
       K.livingRoom({});
       const sent = lt > bh + 0.3;

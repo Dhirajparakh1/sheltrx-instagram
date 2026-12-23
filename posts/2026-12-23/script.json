@@ -1,6 +1,6 @@
 {
  "title": "Salary 1 ko aayi, 20 tak gayab?",
- "voice": "hm_omega",
+ "voice": "none (captions-only)",
  "speed": 1.0,
  "lead": 0.35,
  "outro": 1.4,
@@ -21,19 +21,9 @@
    "speak": "पर बीस तारीख तक अकाउंट में बचे सिर्फ़ दो सौ रुपये."
   },
   {
-   "text": "Har mahine yahi kahani? Toh suno.",
-   "caps": "Har *mahine? | Toh *suno.",
-   "speak": "हर महीने यही कहानी? तो सुनो."
-  },
-  {
    "text": "Step one: salary aate hi rent aur bills alag rakh do,",
    "caps": "Step *one: | rent *alag rakho,",
    "speak": "स्टेप वन: सैलरी आते ही रेंट और बिल्स अलग रख दो,"
-  },
-  {
-   "text": "kyunki jo paisa dikhta nahi, woh udta bhi nahi.",
-   "caps": "jo *dikhta nahi, | woh *udta nahi.",
-   "speak": "क्योंकि जो पैसा दिखता नहीं, वो उड़ता भी नहीं."
   },
   {
    "text": "Step two: kharch se pehle bachat, chahe sirf das percent.",
