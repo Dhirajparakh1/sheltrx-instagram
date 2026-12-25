@@ -1,4 +1,4 @@
-status: APPROVED by Dhiraj in session (25 Dec 2026, 15:19 IST). Post at 19:00 IST, not posted yet.
+status: POSTED 25 Dec 2026, ~19:01 IST (reel media id 18016832049006957, story media id 17995857108089701). Approved by Dhiraj in session, 15:19 IST.
 genre: SCAM · Case #1 Digital arrest
 format: stick-story reel, 29.9 s, 15 shots, ElevenLabs Bunty voice (saved take, tightened, no new credits) + music bed
 file: case-01-digital-arrest.mp4 · cover.jpg · story.jpg · caption.txt · script.json · shots.js
