@@ -1,0 +1,79 @@
+{
+ "title": "Case #1: Digital arrest",
+ "voice": "ElevenLabs Bunty",
+ "lead": 0.12,
+ "outro": 1.2,
+ "gap": 0.2,
+ "music": "bed",
+ "sources": [
+  "I4C advisory: CBI/police/customs/ED/judges do not arrest on video call; report on 1930 (Tribune, Deccan Herald)",
+  "RBI message: no such thing as digital arrest in the law, call 1930 (Telangana Today, 11 Feb 2025)"
+ ],
+ "lines": [
+  {
+   "text": "Mujhe CBI ka video call aaya.",
+   "speak": "मुझे सीबीआई का वीडियो कॉल आया.",
+   "caps": "Mujhe *CBI ka | *video call aaya."
+  },
+  {
+   "text": "Bola, tum digital arrest mein ho!",
+   "speak": "[shouting] बोला, \"तुम डिजिटल अरेस्ट में हो!",
+   "caps": "tum *digital arrest | mein *ho!"
+  },
+  {
+   "text": "Camera ke saamne se hilna mat!",
+   "speak": "कैमरे के सामने से हिलना मत!\"",
+   "caps": "*camera ke saamne se | *hilna mat!"
+  },
+  {
+   "text": "Maine poocha, sir, bathroom?",
+   "speak": "[nervous] मैंने पूछा, \"सर... बाथरूम?\"",
+   "caps": "*sir... | *bathroom?"
+  },
+  {
+   "text": "Bola, bilkul nahi!",
+   "speak": "[shouting] बोला, \"बिल्कुल नहीं!\"",
+   "caps": "*bilkul nahi!"
+  },
+  {
+   "text": "Maine bola, sir, asli jail mein bhi bathroom hota hai!",
+   "speak": "[confused] मैंने बोला, \"सर, असली जेल में भी बाथरूम होता है!\"",
+   "caps": "sir, *asli jail mein bhi | *bathroom hota hai!"
+  },
+  {
+   "text": "Do second chup.",
+   "speak": "[sighs] दो सेकंड चुप.",
+   "caps": "do second *chup."
+  },
+  {
+   "text": "Phir bola, do lakh bhejo, case khatam.",
+   "speak": "फिर बोला, \"दो लाख भेजो, केस ख़त्म.\"",
+   "caps": "*do lakh bhejo, | case *khatam."
+  },
+  {
+   "text": "Maine bola, CBI bhi UPI leti hai?",
+   "speak": "[curious] मैंने बोला, \"सीबीआई भी यूपीआई लेती है?\"",
+   "caps": "*CBI bhi | *UPI leti hai?"
+  },
+  {
+   "text": "Usne khud hi call kaat diya!",
+   "speak": "[laughs] उसने ख़ुद ही कॉल काट दिया!",
+   "caps": "usne *khud hi | *call kaat diya!"
+  },
+  {
+   "text": "Yaad rakho, digital arrest kanoon mein hota hi nahi.",
+   "speak": "[serious] याद रखो, डिजिटल अरेस्ट क़ानून में होता ही नहीं.",
+   "caps": "digital *arrest | *kanoon mein | hota hi *nahi."
+  },
+  {
+   "text": "Aisa call kaato, aur 1930 par batao.",
+   "speak": "ऐसा कॉल काटो, और वन नाइन थ्री ज़ीरो पर बताओ.",
+   "caps": "aisa *call kaato, | *1930 par batao."
+  },
+  {
+   "text": "SheltrX. Ullu mat bano!",
+   "speak": "[confident] शेल्टर एक्स. उल्लू मत बनो!",
+   "caps": "*SheltrX. | *Ullu mat bano!"
+  }
+ ]
+}
