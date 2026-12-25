@@ -1,4 +1,4 @@
-status: awaiting approval
+status: APPROVED by Dhiraj in session (25 Dec 2026, 15:19 IST). Post at 19:00 IST, not posted yet.
 genre: SCAM · Case #1 Digital arrest
 format: stick-story reel, 29.9 s, 15 shots, ElevenLabs Bunty voice (saved take, tightened, no new credits) + music bed
 file: case-01-digital-arrest.mp4 · cover.jpg · story.jpg · caption.txt · script.json · shots.js
