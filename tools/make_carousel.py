@@ -133,6 +133,11 @@ def main(spec_path, out):
     spec = json.load(open(spec_path, encoding="utf-8"))
     os.makedirs(out, exist_ok=True)
     n = len(spec["slides"])
+    if spec.get("theme") == "ullu":  # current look (26 Dec 2026), see ullu_carousel.py; story.jpg comes from story_from_slide.py
+        import ullu_carousel
+        for i, s in enumerate(spec["slides"], 1):
+            shot(ullu_carousel.slide_html(s, i, n), 1080, 1350, os.path.join(out, f"{i:02d}.jpg"))
+        return
     for i, s in enumerate(spec["slides"], 1):
         shot(slide_html(spec, s, i, n), 1080, 1350, os.path.join(out, f"{i:02d}.jpg"))
     shot(slide_html(spec, spec["slides"][0], 1, n, story=True), 1080, 1920, os.path.join(out, "story.jpg"))
