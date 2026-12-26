@@ -4,6 +4,11 @@ Account: @sheltrx (Instagram Professional), posted through the Windsor.ai connec
 Audience: everyone, Zomato-style. Relate everyday life to where people live: PG, hostel, flat, housing society, gate, guard, neighbours, deliveries, visitors. Brand page, not an information page.
 Approval: nothing is posted without Dhiraj's explicit "approve" in the Claude app.
 
+## UPDATE 26 Dec 2026 (Dhiraj: "ullu mat bano ... ye thora aggressive line hai ... thora satark types"; then "approved"). Overrides the lines named here, below and in the scheduled task's prompt.
+- CLOSING LINE for reels and posts: "SheltrX. Satark raho." (was "SheltrX. Ullu mat bano."). Footer "sheltrx · satark raho". Follow ask: "Satark raho, @sheltrx ko follow karo." Hashtag #SatarkRaho.
+- Caption DM line: "Tumhare saath kaunsa scam hua? Apna case DM karo, OTP ya bank details kabhi mat bhejna." (change "scam" to fit the topic).
+- Niche, topics, Bunty, "Case #N" and the schedule stay the same.
+
 ## UPDATE 24 Dec 2026 (locked with Dhiraj). Overrides everything below.
 - NICHE: "Ullu mat bano". Promise: "Roz koi na koi tumhe ullu banata hai. Hum pehle bata dete hain." Topics: SCAM (main), TUMHARE HAQ, PHONE KA RAAZ (rare). Goal: people remember the SheltrX name as the one that keeps them from being fooled. The name is in every piece, the product never is.
 - Test: does it end with "ab tum ye karo"? If not, it is not a SheltrX topic. "How things work" and historical true stories belong to his other page, Underlens Films. No PG, flat, landlord or roommate content.
