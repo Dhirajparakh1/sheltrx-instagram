@@ -1,5 +1,5 @@
 change (Dhiraj, 26 Dec, in session): "ullu mat bano" is too aggressive as the closing line, wants a "satark" tone. Changed to "satark raho" in footer, slides 4-5 and caption.
-status: APPROVED by Dhiraj in session, 26 Dec (v2) (post 2026-12-26 19:00 IST only if Dhiraj says OK in session)
+status: POSTED 26 Dec 2026, ~19:01 IST (carousel media id 17995398126094917, story media id 18137016463705404). Approved by Dhiraj in session (v2).
 genre: SCAM (Saturday save post)
 format: carousel, 5 slides (01-05.jpg, 1080x1350, theme "ullu") + story.jpg (slide 1 via story_from_slide.py)
 topic: Scam ho gaya? Pehle ye 5 kaam karo
