@@ -88,4 +88,4 @@ def slide_html(s, i, n):
                 f'<div style="background:{NAVY};color:#fff;border-radius:34px;padding:34px 40px;margin-top:38px" class="dk"><div style="font:900 42px/1.25 Inter;color:{GOLD}">{rich(s["box_title"])}</div><div style="font:600 35px/1.42 Inter;margin-top:14px">{rich(s["box"])}</div></div>'
                 f'<div style="font:800 40px/1.3 Inter;margin-top:30px;text-align:center">{rich(s["cta"])}</div></div>')
     return (f'<!doctype html><meta charset=utf-8><style>{CSS}</style><body class="{"dk" if dk else ""}">{body}'
-            f'<div class="foot"><div>sheltrx <b>· ullu mat bano</b></div><div style="opacity:.6">{i}/{n}</div></div></body>')
+            f'<div class="foot"><div>sheltrx <b>· {s.get("tagline", "satark raho")}</b></div><div style="opacity:.6">{i}/{n}</div></div></body>')
