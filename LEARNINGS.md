@@ -13,7 +13,7 @@ Baseline before 16 Dec 2026 (news-page format, 7 posts): reach 12-35 per post, a
 | 2026-12-23 v2 | EK GALTI, EK SABAK | stick-story short 37s, ElevenLabs Bunty voice (first) | Salary 1 ko aayi, 20 tak gayab (same script, tightened to 10 lines) | Salary aayi, mood king wala... 20 taarikh, ₹200 | 133 (~34h) | ~119 (account-level, 23 Dec) | 0 | 0 | n/a | 11.9 (~34h) |
 | 2026-12-25 | SCAM | stick-story reel 30s, Bunty voice | Case #1 Digital arrest | Mujhe CBI ka video call aaya | 1098 (~2.5 days) | ~1110 (account-level, 25 Dec) | 2 | 0 | n/a (followers 25) | 115 |
 | 2026-12-26 | SCAM | carousel 5 slides, Bunty look | Scam ho gaya? Pehle ye 5 kaam karo (1930, bank, portal, saboot, recovery scam) + RBI rule from 1 Jan 2027 | Scam ho gaya? | 8 (~35h, media 17995398126094917) | ~4 (account-level, 26 Dec) | 0 | 0 | 0 | 0.4 (~35h) |
-| 2026-12-28 | SCAM | stick-story reel 30s, Bunty voice | Case #2 QR aur PIN thag | Do minute mein mera sofa bik gaya | approved, posts 19:00 IST | | | | | |
+| 2026-12-28 | SCAM | stick-story reel 30s, Bunty voice | Case #2 QR aur PIN thag | Do minute mein mera sofa bik gaya | pending (posted ~19:01 IST, media 18135555418866302) | | | | | |
 
 ## Notes
 - 2026-12-18 (Windsor, 48h): 16 Dec reel = best reach yet (39 vs 12-35 before), 50 views, 5 likes, 0 saves/shares/follows/comments. Avg watch 6.1 s of 29 s: people leave early. Stick-story shorts (from 18 Dec) open on a picture + situation in the first second to hold longer.
