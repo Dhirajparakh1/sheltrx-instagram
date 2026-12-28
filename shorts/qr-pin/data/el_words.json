@@ -1,0 +1,602 @@
+[
+  {
+    "text": "[excited]",
+    "type": "word",
+    "start": 0,
+    "end": 0.133
+  },
+  {
+    "text": "दो",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.32
+  },
+  {
+    "text": "मिनट",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.64
+  },
+  {
+    "text": "में",
+    "type": "word",
+    "start": 0.72,
+    "end": 0.8
+  },
+  {
+    "text": "मेरा",
+    "type": "word",
+    "start": 0.827,
+    "end": 1.04
+  },
+  {
+    "text": "सोफ़ा",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.44
+  },
+  {
+    "text": "बिक",
+    "type": "word",
+    "start": 1.48,
+    "end": 1.6
+  },
+  {
+    "text": "गया!",
+    "type": "word",
+    "start": 1.68,
+    "end": 2.16
+  },
+  {
+    "text": "बायर",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.64
+  },
+  {
+    "text": "बोला,",
+    "type": "word",
+    "start": 2.68,
+    "end": 2.96
+  },
+  {
+    "text": "\"क्यूआर",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.56
+  },
+  {
+    "text": "स्कैन",
+    "type": "word",
+    "start": 3.6,
+    "end": 3.84
+  },
+  {
+    "text": "करो!",
+    "type": "word",
+    "start": 3.88,
+    "end": 4.2
+  },
+  {
+    "text": "पिन",
+    "type": "word",
+    "start": 4.32,
+    "end": 4.48
+  },
+  {
+    "text": "डालो,",
+    "type": "word",
+    "start": 4.52,
+    "end": 5.04
+  },
+  {
+    "text": "पाँच",
+    "type": "word",
+    "start": 5.08,
+    "end": 5.28
+  },
+  {
+    "text": "हज़ार",
+    "type": "word",
+    "start": 5.36,
+    "end": 5.6
+  },
+  {
+    "text": "आ",
+    "type": "word",
+    "start": 5.64,
+    "end": 5.68
+  },
+  {
+    "text": "जाएँगे!\"",
+    "type": "word",
+    "start": 5.76,
+    "end": 6.16
+  },
+  {
+    "text": "[confused]",
+    "type": "word",
+    "start": 6.48,
+    "end": 6.544
+  },
+  {
+    "text": "मैंने",
+    "type": "word",
+    "start": 6.56,
+    "end": 6.8
+  },
+  {
+    "text": "सोचा,",
+    "type": "word",
+    "start": 6.84,
+    "end": 7.52
+  },
+  {
+    "text": "पैसे",
+    "type": "word",
+    "start": 7.56,
+    "end": 7.88
+  },
+  {
+    "text": "लेने",
+    "type": "word",
+    "start": 7.92,
+    "end": 8.12
+  },
+  {
+    "text": "के",
+    "type": "word",
+    "start": 8.16,
+    "end": 8.213
+  },
+  {
+    "text": "लिए",
+    "type": "word",
+    "start": 8.24,
+    "end": 8.4
+  },
+  {
+    "text": "पिन?",
+    "type": "word",
+    "start": 8.48,
+    "end": 8.8
+  },
+  {
+    "text": "शादी",
+    "type": "word",
+    "start": 9.28,
+    "end": 9.6
+  },
+  {
+    "text": "का",
+    "type": "word",
+    "start": 9.64,
+    "end": 9.72
+  },
+  {
+    "text": "लिफ़ाफ़ा",
+    "type": "word",
+    "start": 9.76,
+    "end": 10.12
+  },
+  {
+    "text": "लेते",
+    "type": "word",
+    "start": 10.16,
+    "end": 10.36
+  },
+  {
+    "text": "टाइम",
+    "type": "word",
+    "start": 10.4,
+    "end": 10.56
+  },
+  {
+    "text": "तो",
+    "type": "word",
+    "start": 10.6,
+    "end": 10.68
+  },
+  {
+    "text": "पिन",
+    "type": "word",
+    "start": 10.72,
+    "end": 10.84
+  },
+  {
+    "text": "नहीं",
+    "type": "word",
+    "start": 10.88,
+    "end": 11.013
+  },
+  {
+    "text": "लगता!",
+    "type": "word",
+    "start": 11.04,
+    "end": 11.36
+  },
+  {
+    "text": "[mischievously]",
+    "type": "word",
+    "start": 11.76,
+    "end": 11.82
+  },
+  {
+    "text": "मैंने",
+    "type": "word",
+    "start": 11.83,
+    "end": 12.04
+  },
+  {
+    "text": "बोला,",
+    "type": "word",
+    "start": 12.08,
+    "end": 12.4
+  },
+  {
+    "text": "\"पहले",
+    "type": "word",
+    "start": 12.8,
+    "end": 13.16
+  },
+  {
+    "text": "तुम",
+    "type": "word",
+    "start": 13.28,
+    "end": 13.44
+  },
+  {
+    "text": "मेरा",
+    "type": "word",
+    "start": 13.48,
+    "end": 13.64
+  },
+  {
+    "text": "क्यूआर",
+    "type": "word",
+    "start": 13.68,
+    "end": 13.96
+  },
+  {
+    "text": "स्कैन",
+    "type": "word",
+    "start": 14,
+    "end": 14.24
+  },
+  {
+    "text": "करो!\"",
+    "type": "word",
+    "start": 14.28,
+    "end": 14.56
+  },
+  {
+    "text": "[shouting]",
+    "type": "word",
+    "start": 14.88,
+    "end": 14.926
+  },
+  {
+    "text": "वो",
+    "type": "word",
+    "start": 14.937,
+    "end": 14.96
+  },
+  {
+    "text": "बोला,",
+    "type": "word",
+    "start": 15.04,
+    "end": 15.36
+  },
+  {
+    "text": "\"पागल",
+    "type": "word",
+    "start": 15.4,
+    "end": 15.72
+  },
+  {
+    "text": "है",
+    "type": "word",
+    "start": 15.76,
+    "end": 15.84
+  },
+  {
+    "text": "क्या?",
+    "type": "word",
+    "start": 15.867,
+    "end": 16.32
+  },
+  {
+    "text": "मेरे",
+    "type": "word",
+    "start": 16.347,
+    "end": 16.56
+  },
+  {
+    "text": "पैसे",
+    "type": "word",
+    "start": 16.6,
+    "end": 16.84
+  },
+  {
+    "text": "कट",
+    "type": "word",
+    "start": 16.88,
+    "end": 16.96
+  },
+  {
+    "text": "जाएँगे!\"",
+    "type": "word",
+    "start": 17.04,
+    "end": 17.6
+  },
+  {
+    "text": "[laughs]",
+    "type": "word",
+    "start": 17.68,
+    "end": 18.08
+  },
+  {
+    "text": "मैंने",
+    "type": "word",
+    "start": 18.4,
+    "end": 18.68
+  },
+  {
+    "text": "बोला,",
+    "type": "word",
+    "start": 18.72,
+    "end": 19.2
+  },
+  {
+    "text": "\"वही",
+    "type": "word",
+    "start": 19.253,
+    "end": 19.44
+  },
+  {
+    "text": "तो!\"",
+    "type": "word",
+    "start": 19.52,
+    "end": 19.92
+  },
+  {
+    "text": "[serious]",
+    "type": "word",
+    "start": 20.32,
+    "end": 20.368
+  },
+  {
+    "text": "याद",
+    "type": "word",
+    "start": 20.384,
+    "end": 20.56
+  },
+  {
+    "text": "रखो,",
+    "type": "word",
+    "start": 20.64,
+    "end": 21.28
+  },
+  {
+    "text": "यूपीआई",
+    "type": "word",
+    "start": 21.36,
+    "end": 21.76
+  },
+  {
+    "text": "पिन",
+    "type": "word",
+    "start": 21.84,
+    "end": 22.08
+  },
+  {
+    "text": "पैसे",
+    "type": "word",
+    "start": 22.12,
+    "end": 22.48
+  },
+  {
+    "text": "भेजने",
+    "type": "word",
+    "start": 22.56,
+    "end": 22.92
+  },
+  {
+    "text": "के",
+    "type": "word",
+    "start": 22.96,
+    "end": 23.04
+  },
+  {
+    "text": "लिए",
+    "type": "word",
+    "start": 23.067,
+    "end": 23.2
+  },
+  {
+    "text": "होता",
+    "type": "word",
+    "start": 23.227,
+    "end": 23.467
+  },
+  {
+    "text": "है,",
+    "type": "word",
+    "start": 23.493,
+    "end": 23.92
+  },
+  {
+    "text": "लेने",
+    "type": "word",
+    "start": 24,
+    "end": 24.24
+  },
+  {
+    "text": "के",
+    "type": "word",
+    "start": 24.32,
+    "end": 24.373
+  },
+  {
+    "text": "लिए",
+    "type": "word",
+    "start": 24.4,
+    "end": 24.52
+  },
+  {
+    "text": "नहीं.",
+    "type": "word",
+    "start": 24.56,
+    "end": 25.2
+  },
+  {
+    "text": "पैसे",
+    "type": "word",
+    "start": 25.24,
+    "end": 25.48
+  },
+  {
+    "text": "कट",
+    "type": "word",
+    "start": 25.52,
+    "end": 25.68
+  },
+  {
+    "text": "गए?",
+    "type": "word",
+    "start": 25.72,
+    "end": 26.24
+  },
+  {
+    "text": "तुरंत",
+    "type": "word",
+    "start": 26.32,
+    "end": 26.72
+  },
+  {
+    "text": "वन",
+    "type": "word",
+    "start": 26.76,
+    "end": 26.88
+  },
+  {
+    "text": "नाइन",
+    "type": "word",
+    "start": 26.96,
+    "end": 27.2
+  },
+  {
+    "text": "थ्री",
+    "type": "word",
+    "start": 27.227,
+    "end": 27.36
+  },
+  {
+    "text": "ज़ीरो",
+    "type": "word",
+    "start": 27.44,
+    "end": 27.627
+  },
+  {
+    "text": "पर",
+    "type": "word",
+    "start": 27.68,
+    "end": 27.76
+  },
+  {
+    "text": "कॉल",
+    "type": "word",
+    "start": 27.84,
+    "end": 28
+  },
+  {
+    "text": "करो.",
+    "type": "word",
+    "start": 28.08,
+    "end": 28.64
+  },
+  {
+    "text": "[warm]",
+    "type": "word",
+    "start": 28.656,
+    "end": 28.704
+  },
+  {
+    "text": "जो",
+    "type": "word",
+    "start": 28.72,
+    "end": 28.88
+  },
+  {
+    "text": "दोस्त",
+    "type": "word",
+    "start": 28.92,
+    "end": 29.16
+  },
+  {
+    "text": "कुछ",
+    "type": "word",
+    "start": 29.2,
+    "end": 29.36
+  },
+  {
+    "text": "बेच",
+    "type": "word",
+    "start": 29.44,
+    "end": 29.68
+  },
+  {
+    "text": "रहा",
+    "type": "word",
+    "start": 29.72,
+    "end": 29.92
+  },
+  {
+    "text": "है,",
+    "type": "word",
+    "start": 30,
+    "end": 30.32
+  },
+  {
+    "text": "उसे",
+    "type": "word",
+    "start": 30.36,
+    "end": 30.56
+  },
+  {
+    "text": "भेजो.",
+    "type": "word",
+    "start": 30.6,
+    "end": 31.28
+  },
+  {
+    "text": "[confident]",
+    "type": "word",
+    "start": 31.293,
+    "end": 31.347
+  },
+  {
+    "text": "शेल्टर",
+    "type": "word",
+    "start": 31.36,
+    "end": 31.68
+  },
+  {
+    "text": "एक्स.",
+    "type": "word",
+    "start": 31.76,
+    "end": 32.32
+  },
+  {
+    "text": "सतर्क",
+    "type": "word",
+    "start": 32.4,
+    "end": 32.72
+  },
+  {
+    "text": "रहो!",
+    "type": "word",
+    "start": 32.76,
+    "end": 33.36
+  }
+]

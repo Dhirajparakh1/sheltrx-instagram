@@ -1,0 +1,75 @@
+{
+ "title": "Case #2: QR aur PIN thag",
+ "voice": "ElevenLabs Bunty",
+ "lead": 0.12,
+ "outro": 1.2,
+ "gap": 0.2,
+ "music": "bed",
+ "sources": [
+  "NPCI UPI Safety Shield: PIN only to deduct money, QR only for making payment. https://npci.org.in/what-we-do/upi/upi-safety-shield",
+  "Ujjivan SFB, 14 Jul 2026: https://www.ujjivansfb.bank.in/banking-blogs/personal-finance/upi-safety-tips",
+  "Moneylife, 28 Aug 2026 (PIN, 1930): https://www.moneylife.in/article/fraud-alert-upi-is-fast-and-convenient-but-one-careless-tap-can-cost-you-dearly/81497.html"
+ ],
+ "lines": [
+  {
+   "text": "Do minute mein mera sofa bik gaya!",
+   "speak": "[excited] दो मिनट में मेरा सोफ़ा बिक गया!",
+   "caps": "*do minute mein | mera *sofa bik gaya!"
+  },
+  {
+   "text": "Buyer bola, QR scan karo!",
+   "speak": "बायर बोला, \"क्यूआर स्कैन करो!",
+   "caps": "buyer bola, | *QR scan karo!"
+  },
+  {
+   "text": "PIN daalo, paanch hazaar aa jayenge!",
+   "speak": "पिन डालो, पाँच हज़ार आ जाएँगे!\"",
+   "caps": "*PIN daalo, | *paanch hazaar | aa *jayenge!"
+  },
+  {
+   "text": "Maine socha, paise lene ke liye PIN?",
+   "speak": "[confused] मैंने सोचा, पैसे लेने के लिए पिन?",
+   "caps": "maine *socha, | paise *lene | ke liye *PIN?"
+  },
+  {
+   "text": "Shaadi ka lifafa lete time toh PIN nahi lagta!",
+   "speak": "शादी का लिफ़ाफ़ा लेते टाइम तो पिन नहीं लगता!",
+   "caps": "shaadi ka *lifafa | *lete time toh | *PIN nahi lagta!"
+  },
+  {
+   "text": "Maine bola, pehle tum mera QR scan karo!",
+   "speak": "[mischievously] मैंने बोला, \"पहले तुम मेरा क्यूआर स्कैन करो!\"",
+   "caps": "maine *bola, | pehle *tum | *mera QR scan karo!"
+  },
+  {
+   "text": "Woh bola, pagal hai kya? Mere paise kat jayenge!",
+   "speak": "[shouting] वो बोला, \"पागल है क्या? मेरे पैसे कट जाएँगे!\"",
+   "caps": "*pagal hai kya? | mere *paise | *kat jayenge!"
+  },
+  {
+   "text": "Maine bola, wahi toh!",
+   "speak": "[laughs] मैंने बोला, \"वही तो!\"",
+   "caps": "*wahi toh!"
+  },
+  {
+   "text": "Yaad rakho, UPI PIN paise bhejne ke liye hota hai, lene ke liye nahi.",
+   "speak": "[serious] याद रखो, यूपीआई पिन पैसे भेजने के लिए होता है, लेने के लिए नहीं.",
+   "caps": "yaad *rakho, | *UPI PIN | paise *bhejne ke liye | *lene ke liye nahi."
+  },
+  {
+   "text": "Paise kat gaye? Turant 1930 par call karo.",
+   "speak": "पैसे कट गए? तुरंत वन नाइन थ्री ज़ीरो पर कॉल करो.",
+   "caps": "paise *kat gaye? | turant *1930 | par *call karo."
+  },
+  {
+   "text": "Jo dost kuch bech raha hai, use bhejo.",
+   "speak": "[warm] जो दोस्त कुछ बेच रहा है, उसे भेजो.",
+   "caps": "jo *dost kuch | *bech raha hai, | use *bhejo."
+  },
+  {
+   "text": "SheltrX. Satark raho!",
+   "speak": "[confident] शेल्टर एक्स. सतर्क रहो!",
+   "caps": "*SheltrX. | *Satark raho!"
+  }
+ ]
+}

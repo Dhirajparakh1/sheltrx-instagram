@@ -11,8 +11,9 @@ Baseline before 16 Dec 2026 (news-page format, 7 posts): reach 12-35 per post, a
 | 2026-12-22 | KYA AAP JAANTE HO | carousel 5 slides | Pune ab 50% HRA city (1 Apr 2026) + HR proof checklist + 3 galtiyan | Pune ab 50% HRA wala shehar hai. | NOT POSTED (no approval by 6 PM) | | | | | |
 | 2026-12-23 | EK GALTI, EK SABAK | stick-story short 45s | Salary 1 ko aayi, 20 tak gayab: rent alag, pehle bachat, roz ka limit, 5 min hisaab | Salary aayi, mood king wala... 20 taarikh, ₹200 | POSTED ~19:55 IST captions-only (media 17913096759331034); DELETED by Dhiraj (no voice). Do not count it. | | | | | |
 | 2026-12-23 v2 | EK GALTI, EK SABAK | stick-story short 37s, ElevenLabs Bunty voice (first) | Salary 1 ko aayi, 20 tak gayab (same script, tightened to 10 lines) | Salary aayi, mood king wala... 20 taarikh, ₹200 | 133 (~34h) | ~119 (account-level, 23 Dec) | 0 | 0 | n/a | 11.9 (~34h) |
-| 2026-12-25 | SCAM | stick-story reel 30s, Bunty voice | Case #1 Digital arrest | Mujhe CBI ka video call aaya | 1083 (~11h) | ~1103 (account-level, 25 Dec) | 2 | 0 | n/a (followers 25 to 26) | |
-| 2026-12-26 | SCAM | carousel 5 slides, Bunty look | Scam ho gaya? Pehle ye 5 kaam karo (1930, bank, portal, saboot, recovery scam) + RBI rule from 1 Jan 2027 | Scam ho gaya? | pending (posted ~19:01 IST, media 17995398126094917) | | | | | |
+| 2026-12-25 | SCAM | stick-story reel 30s, Bunty voice | Case #1 Digital arrest | Mujhe CBI ka video call aaya | 1098 (~2.5 days) | ~1110 (account-level, 25 Dec) | 2 | 0 | n/a (followers 25) | 115 |
+| 2026-12-26 | SCAM | carousel 5 slides, Bunty look | Scam ho gaya? Pehle ye 5 kaam karo (1930, bank, portal, saboot, recovery scam) + RBI rule from 1 Jan 2027 | Scam ho gaya? | 8 (~35h, media 17995398126094917) | ~4 (account-level, 26 Dec) | 0 | 0 | 0 | 0.4 (~35h) |
+| 2026-12-28 | SCAM | stick-story reel 30s, Bunty voice | Case #2 QR aur PIN thag | Do minute mein mera sofa bik gaya | awaiting approval | | | | | |
 
 ## Notes
 - 2026-12-18 (Windsor, 48h): 16 Dec reel = best reach yet (39 vs 12-35 before), 50 views, 5 likes, 0 saves/shares/follows/comments. Avg watch 6.1 s of 29 s: people leave early. Stick-story shorts (from 18 Dec) open on a picture + situation in the first second to hold longer.
@@ -30,7 +31,12 @@ Baseline before 16 Dec 2026 (news-page format, 7 posts): reach 12-35 per post, a
 - Follows per 1,000 views by topic: SCAM about 0.7 (+1 follower over 1,393 views, from follower count); all old topics about 0 (614 views). One day of data, still early.
 - Lesson applied to the 26 Dec carousel: the Bunty/scam look travels but nobody shares. So it uses the reel's look (new "ullu" theme, tools/ullu_carousel.py), "Save karlo" on the cover, a one-screen save card at the end and one clear send ask ("Mummy-papa ko abhi bhejo"). Expect low reach (carousels stay inside followers); judge it on saves and shares.
 
+- 2026-12-28 (Windsor): Case #1 reel stopped growing: reach 1098 (1083 on 26 Dec), 1409 views, 32 likes, 2 saves, 0 shares, 0 comments, avg watch 15.6 s of 30 s, skip 34.6%. 26 Dec carousel: reach 8, 18 views, 3 likes, 0 saves/shares/follows = weakest post in the log. Older: 23 Dec 135 reach / 164 views, 21 Dec 130 / 166, 18 Dec 148 / 185, 16 Dec 45 / 62, 19 Dec carousel 17 / 53. Followers 25 (back from 26), media 14. Account non-follower reach: 26 Dec 4, 27 Dec 1 (no post).
+- Follows per 1,000 views by topic: SCAM 0 net (25 followers before, 25 now, over 1,427 views); old topics 0 (630 views). Reach comes from reels; follows and shares are the gap.
+- Lesson applied to Case #2: Case #1 got 1,098 reach but 0 shares, because nobody was told whom to send it to. So the share ask is now spoken and shown ("Jo dost kuch bech raha hai, use bhejo"), aimed at one specific person, and the twist sits at 13-16 s, where people used to leave.
+
 ## Weekly lessons
+- Week of 21-27 Dec: a SCAM story reel with the Bunty voice reached 7x more than any PG/salary reel. Carousels still stay inside followers (8 and 17 reach). Still 0 net follows. Next: keep SCAM reels, test a specific send-to ask, watch shares.
 - Week of 14-20 Dec: stick-story shorts are the only format reaching non-followers (130 of 145). Carousel and text reel stayed inside followers. Follows still 0 on every post. Next: shorts as the main format, stronger share/tag ask at the end, test new genres (PG KA SACH, GHAR KI YAAD) inside the short format.
 
 ## Comments
