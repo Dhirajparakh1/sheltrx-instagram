@@ -1,4 +1,4 @@
-status: awaiting approval
+status: APPROVED by Dhiraj in session (28 Dec 2026, 15:04 IST), posts at 19:00 IST
 genre: SCAM · Case #2 QR aur PIN thag
 format: stick-story reel, 29.6 s, 15 shots, ElevenLabs Bunty voice (new take, 273 credits, tightened) + music bed
 file: case-02-qr-pin.mp4 · cover.jpg · story.jpg · caption.txt · script.json · shots.js
