@@ -1,0 +1,48 @@
+import numpy as np
+from scipy.signal import butter,sosfilt,fftconvolve
+from scipy.io import wavfile
+sr=48000;D=13.5;n=int(sr*D);t=np.arange(n)/sr;r=np.random.default_rng(4)
+M=np.zeros((n,2));V=np.zeros((n,2))
+def bp(x,a,b,o=2): return sosfilt(butter(o,[a,b],'band',fs=sr,output='sos'),x)
+def lp(x,a,o=2): return sosfilt(butter(o,a,'low',fs=sr,output='sos'),x)
+def add(x,at,g=1,pan=0,send=.3):
+    i=int(at*sr); x=x[:max(0,n-i)]; s=np.c_[x*np.cos((pan+1)*np.pi/4),x*np.sin((pan+1)*np.pi/4)]*g*1.3
+    M[i:i+len(x)]+=s; V[i:i+len(x)]+=s*send
+def sm(a,b): x=np.clip((t-a)/(b-a),0,1); return x*x*(3-2*x)
+f=lambda m:440*2**((m-69)/12)
+def pad(ns,a,b,g,cut):
+    e=sm(a,a+.5)*(1-sm(b-.5,b+.6))
+    for k,m in enumerate(ns):
+        for d in(-.06,.05):
+            x=sum(np.sin(2*np.pi*f(m+d)*h*t+r.random()*6)/h**1.5 for h in range(1,7)); add(lp(x,cut)*e,0,g,(-1)**k*.45*(d>0)+.1,.5)
+pad([38,50,57,62,64],0,3.3,.020,900); pad([43,50,59,62,66,69],3.35,5.4,.026,2200); pad([45,52,57,61,64],5.3,7.4,.024,1700); pad([38,50,57,62,66,69,74],7.3,13.4,.030,2600)
+for k in range(5):  # clock ticks up to midnight
+    x=np.exp(-np.arange(4000)/260)*np.sin(2*np.pi*(2100 if k%2 else 1650)*np.arange(4000)/sr); add(x,.35+k*.6,.13,0,.6)
+nz=r.normal(size=n); q=np.clip((t-2.2)/1.15,0,1)*(t<3.35); add(bp(nz,500,6000)*q**3,0,.10,0,.4)
+def boom(at,g,pan):
+    m=int(1.6*sr);u=np.arange(m)/sr; x=np.sin(2*np.pi*(38*u+30*(1-np.exp(-u*14))/14*3))*np.exp(-u*3.6)+lp(r.normal(size=m),380)*np.exp(-u*5)*2.2; add(np.tanh(x*1.3),at,g,pan,.45)
+    c=np.zeros(m); 
+    for _ in range(110):
+        i=int((.25+r.beta(1.6,3)*1.2)*sr); c[i]+=r.uniform(.2,1)
+    c=fftconvolve(c,np.exp(-np.arange(300)/45)*r.normal(size=300))[:m]; add(bp(c,1800,9000),at,g*.20,pan,.3)
+TB=3.35
+for a,x,g in[(0,150,.55),(.12,935,.45),(.3,420,.25),(.42,650,.25),(1.0,960,.3),(1.25,90,.3),(1.5,1000,.2),(2.1,240,.16),(4.15,110,.28),(4.35,980,.28),(5.1,70,.16),(5.5,1010,.16),(6.3,120,.24),(6.7,965,.24),(7.7,130,.18),(8.1,960,.18),(8.9,90,.18),(9.1,1000,.18)]: boom(TB+a+.05,g,(x-540)/650)
+w=np.exp(-((t-6.2)/.75)**2); y=bp(r.normal(size=n),300,3500); add(y*w,0,.09,-.3,.5); add(np.roll(y,900)*w,0,.09,.3,.5)
+def bell(m,at,g,pan=0):
+    u=np.arange(int(2.6*sr))/sr; add(sum(np.sin(2*np.pi*f(m)*h*u)*a*np.exp(-u*d) for h,a,d in((1,1,2),(2.01,.45,3),(3.9,.2,5),(5.4,.1,8))),at,g,pan,.8)
+for k,m in enumerate([74,78,81,86]): bell(m,3.38+k*.13,.075,(-.4+.25*k))
+for k,m in enumerate([69,74,78,81,86,90]): bell(m,7.25+k*.11,.075,(-.5+.2*k))
+for a,m in[(8.3,81),(8.9,78),(9.5,86),(10.4,85),(11.0,81),(11.6,86)]: bell(m,a,.05,r.uniform(-.4,.4))
+# distant crowd: murmur, then a cheer made of many gliding voices
+mur=bp(r.normal(size=n),250,1100)*(1+.5*lp(r.normal(size=n),5)*20).clip(.3,2); add(mur,0,.012,-.3,.4); add(np.roll(mur,7000),0,.012,.3,.4)
+def cheer(at,L,g):
+    m=int(L*sr);u=np.arange(m)/sr
+    for v in range(46):
+        f0=r.uniform(210,520); dl=r.uniform(0,.35); ln=r.uniform(.8,L-.4); e=np.clip((u-dl)/.12,0,1)*np.clip((dl+ln-u)/.6,0,1)
+        fr=f0*(1+.22*np.exp(-((u-dl-.35)/.35)**2)-.10*u/L)*(1+.012*np.sin(2*np.pi*r.uniform(4,7)*u+r.random()*6)); p=2*np.pi*np.cumsum(fr)/sr
+        s=((p/(2*np.pi))%1*2-1)+r.normal(size=m)*.35; x=bp(s,r.uniform(650,900),r.uniform(1300,1700))+.5*bp(s,2300,3300); add(x*e,at,g,r.uniform(-.8,.8),.7)
+cheer(3.45,2.6,.013); cheer(7.45,2.4,.009)
+L=int(2.4*sr);u=np.arange(L)/sr; ir=np.c_[r.normal(size=L),r.normal(size=L)]*np.exp(-u*2.6)[:,None]; ir/=np.sqrt((ir**2).sum(0))
+wet=np.c_[fftconvolve(V[:,0],ir[:,0])[:n],fftconvolve(V[:,1],ir[:,1])[:n]]
+o=M+wet*.55; o-=o.mean(0); o=np.tanh(o/np.abs(o).max()*1.9); o*=(np.clip(t/.05,0,1)*np.clip((D-t)/.9,0,1))[:,None]; o*=.84/np.abs(o).max()
+wavfile.write('a.wav',sr,(o*32767).astype(np.int16)); print([round(float(np.sqrt((o[i*sr:(i+1)*sr]**2).mean())),3) for i in range(13)])
