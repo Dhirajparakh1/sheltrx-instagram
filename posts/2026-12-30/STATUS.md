@@ -1,4 +1,4 @@
-status: awaiting approval (sent to Dhiraj 9:00 AM IST, 30 Dec 2026; post 7 PM IST only after his OK)
+status: APPROVED by Dhiraj in session, 30 Dec 2026 16:46 IST; to be posted 7 PM IST
 genre: TUMHARE HAQ · Case #3 Restaurant service charge
 format: stick-story reel, 29.9 s, 16 shots, ElevenLabs Bunty voice (one take, 282 credits, tightened) + music bed
 file: case-03-service-charge.mp4 · cover.jpg · story.jpg · caption.txt · script.json · shots.js
