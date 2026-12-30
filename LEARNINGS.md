@@ -14,7 +14,7 @@ Baseline before 16 Dec 2026 (news-page format, 7 posts): reach 12-35 per post, a
 | 2026-12-25 | SCAM | stick-story reel 30s, Bunty voice | Case #1 Digital arrest | Mujhe CBI ka video call aaya | 1098 (~2.5 days) | ~1110 (account-level, 25 Dec) | 2 | 0 | n/a (followers 25) | 115 |
 | 2026-12-26 | SCAM | carousel 5 slides, Bunty look | Scam ho gaya? Pehle ye 5 kaam karo (1930, bank, portal, saboot, recovery scam) + RBI rule from 1 Jan 2027 | Scam ho gaya? | 8 (~35h, media 17995398126094917) | ~4 (account-level, 26 Dec) | 0 | 0 | 0 | 0.4 (~35h) |
 | 2026-12-28 | SCAM | stick-story reel 30s, Bunty voice | Case #2 QR aur PIN thag | Do minute mein mera sofa bik gaya | 133 (~35h, media 18135555418866302) | ~120 (account-level, 28 Dec) | 0 | 0 | n/a (followers 26) | 13.3 (~35h) |
-| 2026-12-30 | TUMHARE HAQ | stick-story reel 30s, Bunty voice | Case #3 Restaurant service charge | Bill mein sau rupaye extra? Kis baat ke? | approved, posting 7 PM | | | | | |
+| 2026-12-30 | TUMHARE HAQ | stick-story reel 30s, Bunty voice | Case #3 Restaurant service charge | Bill mein sau rupaye extra? Kis baat ke? | pending (posted ~19:01 IST, media 18141467059658785) | | | | | |
 
 ## Notes
 - 2026-12-18 (Windsor, 48h): 16 Dec reel = best reach yet (39 vs 12-35 before), 50 views, 5 likes, 0 saves/shares/follows/comments. Avg watch 6.1 s of 29 s: people leave early. Stick-story shorts (from 18 Dec) open on a picture + situation in the first second to hold longer.
