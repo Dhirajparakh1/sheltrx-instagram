@@ -13,7 +13,8 @@ Baseline before 16 Dec 2026 (news-page format, 7 posts): reach 12-35 per post, a
 | 2026-12-23 v2 | EK GALTI, EK SABAK | stick-story short 37s, ElevenLabs Bunty voice (first) | Salary 1 ko aayi, 20 tak gayab (same script, tightened to 10 lines) | Salary aayi, mood king wala... 20 taarikh, ₹200 | 133 (~34h) | ~119 (account-level, 23 Dec) | 0 | 0 | n/a | 11.9 (~34h) |
 | 2026-12-25 | SCAM | stick-story reel 30s, Bunty voice | Case #1 Digital arrest | Mujhe CBI ka video call aaya | 1098 (~2.5 days) | ~1110 (account-level, 25 Dec) | 2 | 0 | n/a (followers 25) | 115 |
 | 2026-12-26 | SCAM | carousel 5 slides, Bunty look | Scam ho gaya? Pehle ye 5 kaam karo (1930, bank, portal, saboot, recovery scam) + RBI rule from 1 Jan 2027 | Scam ho gaya? | 8 (~35h, media 17995398126094917) | ~4 (account-level, 26 Dec) | 0 | 0 | 0 | 0.4 (~35h) |
-| 2026-12-28 | SCAM | stick-story reel 30s, Bunty voice | Case #2 QR aur PIN thag | Do minute mein mera sofa bik gaya | pending (posted ~19:01 IST, media 18135555418866302) | | | | | |
+| 2026-12-28 | SCAM | stick-story reel 30s, Bunty voice | Case #2 QR aur PIN thag | Do minute mein mera sofa bik gaya | 133 (~35h, media 18135555418866302) | ~120 (account-level, 28 Dec) | 0 | 0 | n/a (followers 26) | 13.3 (~35h) |
+| 2026-12-30 | TUMHARE HAQ | stick-story reel 30s, Bunty voice | Case #3 Restaurant service charge | Bill mein sau rupaye extra? Kis baat ke? | awaiting approval | | | | | |
 
 ## Notes
 - 2026-12-18 (Windsor, 48h): 16 Dec reel = best reach yet (39 vs 12-35 before), 50 views, 5 likes, 0 saves/shares/follows/comments. Avg watch 6.1 s of 29 s: people leave early. Stick-story shorts (from 18 Dec) open on a picture + situation in the first second to hold longer.
@@ -34,6 +35,10 @@ Baseline before 16 Dec 2026 (news-page format, 7 posts): reach 12-35 per post, a
 - 2026-12-28 (Windsor): Case #1 reel stopped growing: reach 1098 (1083 on 26 Dec), 1409 views, 32 likes, 2 saves, 0 shares, 0 comments, avg watch 15.6 s of 30 s, skip 34.6%. 26 Dec carousel: reach 8, 18 views, 3 likes, 0 saves/shares/follows = weakest post in the log. Older: 23 Dec 135 reach / 164 views, 21 Dec 130 / 166, 18 Dec 148 / 185, 16 Dec 45 / 62, 19 Dec carousel 17 / 53. Followers 25 (back from 26), media 14. Account non-follower reach: 26 Dec 4, 27 Dec 1 (no post).
 - Follows per 1,000 views by topic: SCAM 0 net (25 followers before, 25 now, over 1,427 views); old topics 0 (630 views). Reach comes from reels; follows and shares are the gap.
 - Lesson applied to Case #2: Case #1 got 1,098 reach but 0 shares, because nobody was told whom to send it to. So the share ask is now spoken and shown ("Jo dost kuch bech raha hai, use bhejo"), aimed at one specific person, and the twist sits at 13-16 s, where people used to leave.
+
+- 2026-12-30 (Windsor, ~35h): Case #2 QR/PIN reel = weak next to Case #1: reach 133 (vs 1,100), 162 views, 7 likes, 0 saves/shares/comments, avg watch 11.8 s of 29.6 s (40%, Case #1 had 52%), skip 39.3% (Case #1 34.6%). So the big reach of Case #1 is not automatic for SCAM. Older: 25 Dec 1100 reach / 1411 views, 26 Dec carousel 12 / 29, 23 Dec 135 / 164, 21 Dec 130 / 166, 19 Dec carousel 19 / 56, 18 Dec 148 / 185, 16 Dec 45 / 62. Followers 26 (was 25), media 15. Account non-follower reach: 28 Dec 120, 29 Dec 1.
+- Follows per 1,000 views by topic: SCAM about 0 to 0.6 (25 to 26 followers over 1,602 views on 3 posts, one follower is noise); old topics 0 (633 views). HAQ starts today.
+- Lesson applied to Case #3 (one change to test): Case #1 opened on a threat (CBI calling), Case #2 on good news (sofa sold) and lost more people early. So Case #3 opens on the conflict itself: Rs 100 extra on the bill, "Kis baat ke?" in the first line. Payoff joke moved earlier, and the send ask is tied to one person this week (whoever pays the New Year party bill).
 
 ## Weekly lessons
 - Week of 21-27 Dec: a SCAM story reel with the Bunty voice reached 7x more than any PG/salary reel. Carousels still stay inside followers (8 and 17 reach). Still 0 net follows. Next: keep SCAM reels, test a specific send-to ask, watch shares.

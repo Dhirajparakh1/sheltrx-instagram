@@ -1,0 +1,81 @@
+{
+ "title": "Case #3: Restaurant service charge",
+ "voice": "ElevenLabs Bunty",
+ "lead": 0.12,
+ "outro": 1.2,
+ "gap": 0.2,
+ "music": "bed",
+ "sources": [
+  "PIB, 19 Jul 2026 (CCPA guidelines, Delhi HC, 1915): https://pib.gov.in/PressReleasePage.aspx?PRID=2286326",
+  "PIB 2022 (consumer can ask to remove it): https://pib.gov.in/PressReleasePage.aspx?PRID=1840362",
+  "Business Standard, 19 Nov 2026 (no interim relief for restaurants): https://www.business-standard.com/amp/india-news/delhi-hc-says-restaurants-hotels-cannot-impose-mandatory-service-charges-126111901187_1.html",
+  "News On AIR, 19 Jul 2026 (voluntary, 1915): https://newsonair.gov.in/ccpa-initiates-suo-motu-action-against-41-restaurants-over-service-charge/"
+ ],
+ "lines": [
+  {
+   "text": "Bill mein sau rupaye extra? Kis baat ke?",
+   "speak": "[shocked] बिल में सौ रुपये एक्स्ट्रा? किस बात के?",
+   "caps": "bill mein | *sau rupaye extra? | *kis baat ke?"
+  },
+  {
+   "text": "Manager bola, service charge hai, sir!",
+   "speak": "मैनेजर बोला, \"सर्विस चार्ज है, सर!\"",
+   "caps": "*manager bola, | *service charge | hai, *sir!"
+  },
+  {
+   "text": "Service? Paani tak maine khud liya tha!",
+   "speak": "[annoyed] सर्विस? पानी तक मैंने ख़ुद लिया था!",
+   "caps": "*service? | *paani tak maine | *khud liya tha!"
+  },
+  {
+   "text": "Woh bola, compulsory hai!",
+   "speak": "वो बोला, \"कंपल्सरी है!\"",
+   "caps": "woh *bola, | *compulsory hai!"
+  },
+  {
+   "text": "Toh maine bhi apna bill bana diya!",
+   "speak": "[mischievously] तो मैंने भी अपना बिल बना दिया!",
+   "caps": "toh *maine bhi | apna *bill | *bana diya!"
+  },
+  {
+   "text": "Chaalis minute wait kiya, waiting charge do sau!",
+   "speak": "चालीस मिनट वेट किया, वेटिंग चार्ज दो सौ!",
+   "caps": "*chaalis minute | *wait kiya, | *waiting charge | *do sau!"
+  },
+  {
+   "text": "Woh chillaya, yeh kaun deta hai?",
+   "speak": "[shouting] वो चिल्लाया, \"ये कौन देता है?!\"",
+   "caps": "woh *chillaya, | yeh *kaun deta hai?"
+  },
+  {
+   "text": "Maine bola, compulsory hai, sir!",
+   "speak": "[laughs] मैंने बोला, \"कंपल्सरी है, सर!\"",
+   "caps": "maine *bola, | *compulsory hai, sir!"
+  },
+  {
+   "text": "Yaad rakho, service charge dena tumhari marzi hai, majboori nahi.",
+   "speak": "[serious] याद रखो, सर्विस चार्ज देना तुम्हारी मर्ज़ी है, मजबूरी नहीं.",
+   "caps": "yaad *rakho, | *service charge | dena *tumhari | *marzi hai, | *majboori nahi."
+  },
+  {
+   "text": "Bill mein juda hai? Bolo, ise hatao.",
+   "speak": "बिल में जुड़ा है? बोलो, \"इसे हटाओ.\"",
+   "caps": "bill mein *juda hai? | bolo, ise *hatao."
+  },
+  {
+   "text": "Na hataye, toh 1915 par complaint karo.",
+   "speak": "ना हटाए, तो वन नाइन वन फ़ाइव पर कंप्लेंट करो.",
+   "caps": "na *hataye, | toh *1915 par | *complaint karo."
+  },
+  {
+   "text": "New Year party ka bill jo dega, use bhejo.",
+   "speak": "[warm] न्यू ईयर पार्टी का बिल जो देगा, उसे भेजो.",
+   "caps": "*New Year party | ka *bill jo dega, | use *bhejo."
+  },
+  {
+   "text": "SheltrX. Satark raho!",
+   "speak": "[confident] शेल्टर एक्स. सतर्क रहो!",
+   "caps": "*SheltrX. | *Satark raho!"
+  }
+ ]
+}
