@@ -1,2 +1,3 @@
+NOT POSTED (31 Dec 2026, 10 PM IST): v4 video sent to Dhiraj at 6 PM, no answer yet; one reminder sent at 10 PM. Post only after his OK (use video_url with festival_story.mp4).
 AWAITING APPROVAL (v4, 29 Dec 2026): VIDEO festival_story.mp4, 13.5 s. Drone show 2026 > 2027 > globe > SheltrX mark, with a real 3D crowd, shadows and firework light. Made in code, no ElevenLabs credits. Not posted.
 v1 (rooftop friends) and v2 (hourglass photo, festival_story.jpg) rejected 28 Dec. v3 (flat crowd): Dhiraj liked the idea, asked to improve animation, shadows, people. Lesson: the logo must have a natural reason to be in the scene; agree the idea with him first.
