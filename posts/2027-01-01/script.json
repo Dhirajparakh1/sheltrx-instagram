@@ -1,0 +1,76 @@
+{
+ "title": "Case #4: Bijli kat jayegi message",
+ "voice": "ElevenLabs Bunty",
+ "lead": 0.12,
+ "outro": 1.2,
+ "gap": 0.2,
+ "music": "bed",
+ "sources": [
+  "Electricity Act 2003, Section 56(1), 15 clear days' written notice: https://www.advocatekhoj.com/library/bareacts/electricity/56.php and https://lawgist.in/electricity-act-2003/56",
+  "MSEDCL: no messages from personal numbers, no third-party apps, 1912 (Free Press Journal, 14 Apr 2026): https://www.freepressjournal.in/pune/chhatrapati-sambhajinagar-msedcl-warns-of-spike-in-fake-power-disconnection-messages",
+  "MSEDCL: fake 'disconnected tonight' SMS, asked to download software, 1930 and cybercrime.gov.in (Nagpur Today, 21 Feb 2026): https://www.nagpurtoday.in/maharashtra-state-electricity-distribution-company-limited-warns-consumers-against-fake-power-bill-payment-messages/",
+  "Tata Power-DDL: pay only through official apps and websites, 1930 (Tribune, 21 Feb 2026): https://www.tribuneindia.com/news/delhi/tata-power-ddl-warns-consumers-against-rising-cyber-frauds-linked-to-fake-billing-messages/"
+ ],
+ "lines": [
+  {
+   "text": "Aaj raat nau baje tumhari bijli kat jayegi!",
+   "speak": "[threatening] आज रात नौ बजे तुम्हारी बिजली कट जाएगी!",
+   "caps": "*aaj raat | *nau baje | tumhari *bijli | *kat jayegi!"
+  },
+  {
+   "text": "Bijli officer ka message aaya!",
+   "speak": "[nervous] बिजली ऑफ़िसर का मैसेज आया!",
+   "caps": "*bijli officer ka | *message aaya!"
+  },
+  {
+   "text": "Maine call kiya, sir, please mat kaato!",
+   "speak": "मैंने कॉल किया, \"सर, प्लीज़ मत काटो!\"",
+   "caps": "maine *call kiya, | sir, please | *mat kaato!"
+  },
+  {
+   "text": "Bola, turant ye app daalo!",
+   "speak": "[shouting] बोला, \"तुरंत ये ऐप डालो!\"",
+   "caps": "*bola, | *turant ye | *app daalo!"
+  },
+  {
+   "text": "Maine bola, sir, do percent battery hai.",
+   "speak": "[nervous] मैंने बोला, \"सर, दो परसेंट बैटरी है.\"",
+   "caps": "maine *bola, sir, | *do percent | *battery hai."
+  },
+  {
+   "text": "Bola, toh charge karo!",
+   "speak": "[shouting] बोला, \"तो चार्ज करो!\"",
+   "caps": "*bola, | toh *charge karo!"
+  },
+  {
+   "text": "Maine bola, kaise? Subah se bijli hi nahi hai!",
+   "speak": "[laughs] मैंने बोला, \"कैसे? सुबह से बिजली ही नहीं है!\"",
+   "caps": "maine bola, *kaise? | *subah se | *bijli hi | *nahi hai!"
+  },
+  {
+   "text": "Woh bola, toh phir main kya kaatun?",
+   "speak": "[confused] वो बोला, \"तो फिर मैं क्या काटूँ?\"",
+   "caps": "woh *bola, | toh phir *main | *kya kaatun?"
+  },
+  {
+   "text": "Yaad rakho, bill baaki ho, tab bhi bijli kaatne se pehle pandrah din ka likhit notice zaroori hai.",
+   "speak": "[serious] याद रखो, बिल बाक़ी हो, तब भी बिजली काटने से पहले पंद्रह दिन का लिखित नोटिस ज़रूरी है.",
+   "caps": "yaad *rakho, | bill *baaki ho, tab bhi | *bijli kaatne | se *pehle | *pandrah din ka | *likhit notice | *zaroori hai."
+  },
+  {
+   "text": "Us number par call mat karo, bill official app par dekho.",
+   "speak": "उस नंबर पर कॉल मत करो, बिल ऑफ़िशियल ऐप पर देखो.",
+   "caps": "us *number par | *call mat karo, | bill *official | *app par dekho."
+  },
+  {
+   "text": "Ghar ka bijli bill jo bharta hai, use bhejo.",
+   "speak": "[warm] घर का बिजली बिल जो भरता है, उसे भेजो.",
+   "caps": "ghar ka *bijli bill | jo *bharta hai, | use *bhejo."
+  },
+  {
+   "text": "SheltrX. Satark raho!",
+   "speak": "[confident] शेल्टर एक्स. सतर्क रहो!",
+   "caps": "*SheltrX. | *Satark raho!"
+  }
+ ]
+}
