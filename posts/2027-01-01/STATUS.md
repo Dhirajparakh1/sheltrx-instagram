@@ -1,4 +1,4 @@
-status: APPROVED by Dhiraj in session, 14:28 IST (typed "Appr9vwd"); to post 1 Jan 2027, 19:00 IST
+status: POSTED 1 Jan 2027, ~19:01 IST (reel media id 18664387129000178, story media id 18494944267117061). Approved by Dhiraj in session, 14:28 IST.
 genre: SCAM · Case #4 Bijli kat jayegi message
 format: stick-story reel, 29.7 s, 16 shots, ElevenLabs Bunty voice (one take, 616 credits, tightened; the spoken 1930 line was cut for length and is on screen + in the caption) + music bed
 file: case-04-bijli-message.mp4 · cover.jpg · story.jpg · caption.txt · script.json · shots.js
