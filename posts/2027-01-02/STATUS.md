@@ -1,4 +1,4 @@
-status: awaiting approval
+status: NOT POSTED (no approval by 6 PM IST, 2 Jan 2027)
 genre: SCAM + HAQ (Saturday save post)
 format: carousel, 5 slides (01-05.jpg, 1080x1350, theme "ullu") + story.jpg (slide 1)
 topic: Thage gaye? Ye 4 number save karo (1930, 1915, 14448, 139) + fake customer care number
