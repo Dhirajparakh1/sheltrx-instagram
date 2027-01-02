@@ -16,7 +16,7 @@ Baseline before 16 Dec 2026 (news-page format, 7 posts): reach 12-35 per post, a
 | 2026-12-28 | SCAM | stick-story reel 30s, Bunty voice | Case #2 QR aur PIN thag | Do minute mein mera sofa bik gaya | 133 (~35h, media 18135555418866302) | ~120 (account-level, 28 Dec) | 0 | 0 | n/a (followers 26) | 13.3 (~35h) |
 | 2026-12-30 | TUMHARE HAQ | stick-story reel 30s, Bunty voice | Case #3 Restaurant service charge | Bill mein sau rupaye extra? Kis baat ke? | 134 (~35h, media 18141467059658785) | ~120 (account-level reach 140 on 30 Dec, split not read) | 1 | 0 | n/a (followers 26) | 14.0 (~35h) |
 | 2027-01-01 | SCAM | stick-story reel 30s, Bunty voice | Case #4 Bijli kat jayegi message | Aaj raat nau baje tumhari bijli kat jayegi! | 139 (~11h, media 18664387129000178) | ~149 (account-level, 1 Jan) | 0 | 0 | n/a (followers 26) | 0 (~11h) |
-| 2027-01-02 | SCAM + HAQ | carousel 5 slides, Bunty look | Ye 4 number save karo (1930, 1915, 14448, 139) + fake customer care | Thage gaye? | NOT POSTED (no approval by 6 PM) | | | | | |
+| 2027-01-02 | SCAM + HAQ | carousel 5 slides, Bunty look | Ye 4 number save karo (1930, 1915, 14448, 139) + fake customer care | Thage gaye? | approved 18:08 IST, posting at 7 PM | | | | | |
 
 ## Notes
 - 2026-12-18 (Windsor, 48h): 16 Dec reel = best reach yet (39 vs 12-35 before), 50 views, 5 likes, 0 saves/shares/follows/comments. Avg watch 6.1 s of 29 s: people leave early. Stick-story shorts (from 18 Dec) open on a picture + situation in the first second to hold longer.
