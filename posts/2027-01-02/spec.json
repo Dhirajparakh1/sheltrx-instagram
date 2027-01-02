@@ -1,0 +1,13 @@
+{"theme":"ullu","slides":[
+{"type":"cover","tag":"1 MINUTE KA KAAM","l1":"THAGE GAYE?","l2":"Ye 4 number save karo","contacts":[["Online thagi","1930"],["Dukaan, refund","1915"],["Bank sune nahi","14448"],["Train mein loot","139"]]},
+{"type":"steps","pose":"call","mood":"o","steps":[
+{"n":1,"title":"Online paisa gaya?\n*1930*","body":"Cyber fraud helpline, 24 ghante. Jitni jaldi call, paisa rukne ka utna zyada chance."},
+{"n":2,"title":"Refund nahi de rahe?\n*1915*","body":"National Consumer Helpline. Dukaan, online order, restaurant ki shikayat."}],
+"note":"Dono ka farak: *chor* ke liye 1930, *dukaan* ke liye 1915."},
+{"type":"steps","pose":"stop","mood":"flat","steps":[
+{"n":3,"title":"Bank sun nahi raha?\n*14448*","body":"RBI ki helpline, complaint ka raasta batati hai. Complaint khud cms.rbi.org.in par daalo, free hai."},
+{"n":4,"title":"Train mein zyada paise?\n*139*","body":"Khaane-paani ke zyada maange toh. PNR aur seat number batao."}],
+"note":"Pehle *bank ko* likho. 30 din mein jawab nahi, tab RBI."},
+{"type":"chat","n":"!","title":"*Google wala* number?","bubble":"Sir, main customer care se. Refund ke liye ye app daalo aur OTP bata do.","reply":"Refund mera, OTP bhi mera. Nahi dunga.","body":"Search mein mila number nakli ho sakta hai. Company ka number uski *app ya website* se lo."},
+{"type":"card","title":"Kab, *kaunsa number*","items":["*1930* · online paisa gaya","*1915* · dukaan, refund, extra charge","*14448* · bank 30 din mein na sune","*139* · train mein zyada paise"],
+"box_title":"Abhi karo, 1 minute","box":"Phone kholo, *chaaro number* naam ke saath save karo. Phir mummy-papa ke phone mein bhi. Jis din zaroorat padegi, us din search nahi karna padega.","cta":"Ghar ke group mein *abhi bhejo.*\nSatark raho, *@sheltrx* ko follow karo."}]}

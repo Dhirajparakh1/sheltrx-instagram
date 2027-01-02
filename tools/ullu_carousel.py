@@ -1,7 +1,8 @@
 """Ullu mat bano carousel look (26 Dec 2026): same navy/purple burst, gold and Bunty as the reels.
 Used by make_carousel.py when spec has "theme": "ullu".
 
-Slides: {"type":"cover","tag","l1","l2","sub","alert":[..2 lines]}
+Slides: {"type":"cover","tag","l1","l2","sub","alert":[..3 lines]}
+        cover can take "contacts":[[name, number],..4] instead of "alert"/"sub" (phone shows a contact list)
         {"type":"steps","steps":[{"n","title","body"}...],"mood","note"}
         {"type":"chat","n","title","bubble","reply","body"}
         {"type":"card","title","items":[...],"box_title","box","cta"}
@@ -64,14 +65,18 @@ svg.bg{{position:absolute;inset:0}}.a{{position:absolute}}em{{font-style:normal;
 def slide_html(s, i, n):
     t = s["type"]; dk = t in ("cover", "chat")
     if t == "cover":
-        al = s["alert"]
+        if s.get("contacts"):
+            rows = "".join(f'<div style="background:#fff;color:{NAVY};border-radius:20px;padding:8px 12px 10px;margin-bottom:12px"><div style="font:700 27px/1.2 Inter;color:#55617a">{rich(a)}</div><div style="font:900 52px/1.05 Inter">{rich(b)}</div></div>' for a, b in s["contacts"])
+            screen, pad = rows, "30px 22px"
+        else:
+            al = s["alert"]; pad = "70px 26px"
+            screen = (f'<div style="background:#fff;color:{NAVY};border-radius:22px;padding:26px 14px"><div style="font:700 28px Inter;color:#6b7686">{rich(al[0])}</div><div style="font:900 60px/1.25 Inter;color:#D8453A">{rich(al[1])}</div><div style="font:700 28px Inter;color:#6b7686">{rich(al[2])}</div></div>'
+                      f'<div style="font:800 36px/1.3 Inter;margin-top:44px;white-space:nowrap;margin-left:-20px;margin-right:-20px">{rich(s["sub"])}</div>')
         body = (f'<svg class="bg" viewBox="0 0 1080 1350">{burst(540,900)}{bunty(310,790,.8,"panic","o",True)}</svg>'
                 f'<div class="a" style="left:0;right:0;top:84px;text-align:center"><div class="tag">{rich(s["tag"])}</div>'
                 f'<div style="font:900 138px/1.06 Inter;letter-spacing:-4px;margin-top:26px">{rich(s["l1"])}</div>'
                 f'<div style="font:900 72px/1.15 Inter;letter-spacing:-1.5px;margin-top:14px;color:{GOLD}">{rich(s["l2"])}</div></div>'
-                f'<div class="a" style="left:560px;top:640px;width:390px;height:560px;background:{NAVY};border:22px solid {INK};border-radius:58px;transform:rotate(4deg);padding:70px 26px;text-align:center">'
-                f'<div style="background:#fff;color:{NAVY};border-radius:22px;padding:26px 14px"><div style="font:700 28px Inter;color:#6b7686">{rich(al[0])}</div><div style="font:900 60px/1.25 Inter;color:#D8453A">{rich(al[1])}</div><div style="font:700 28px Inter;color:#6b7686">{rich(al[2])}</div></div>'
-                f'<div style="font:800 36px/1.3 Inter;margin-top:44px;white-space:nowrap;margin-left:-20px;margin-right:-20px">{rich(s["sub"])}</div></div>')
+                f'<div class="a" style="left:560px;top:640px;width:390px;height:560px;background:{NAVY};border:22px solid {INK};border-radius:58px;transform:rotate(4deg);padding:{pad};text-align:center">{screen}</div>')
     elif t == "steps":
         body = "".join(f'<div class="st"><div class="n">{x["n"]}</div><div><h2>{rich(x["title"])}</h2><p>{rich(x["body"])}</p></div></div>' for x in s["steps"])
         body = (f'<div class="a" style="left:80px;right:80px;top:110px">{body}</div><svg class="bg" viewBox="0 0 1080 1350">{bunty(880,905,.58,s["pose"],s["mood"])}</svg>'
@@ -83,7 +88,7 @@ def slide_html(s, i, n):
                 f'<div class="a" style="right:80px;top:705px;width:540px;background:{GOLD};color:{NAVY};border-radius:36px 36px 36px 8px;padding:32px 38px;font:900 46px/1.25 Inter">{rich(s["reply"])}</div>'
                 f'<div class="a" style="right:80px;top:960px;width:540px;font:700 42px/1.4 Inter">{rich(s["body"])}</div>')
     else:
-        items = "".join(f'<div style="display:flex;gap:26px;align-items:center;padding:17px 0;border-bottom:3px solid #e2ddd0;font:800 43px/1.2 Inter"><div class="n" style="width:66px;height:66px;font:900 40px/66px Inter">{k}</div><div>{rich(x)}</div></div>' for k, x in enumerate(s["items"], 1))
+        items = "".join(f'<div style="display:flex;gap:26px;align-items:center;padding:{17 if len(s["items"]) > 4 else 27}px 0;border-bottom:3px solid #e2ddd0;font:800 43px/1.2 Inter"><div class="n" style="width:66px;height:66px;font:900 40px/66px Inter">{k}</div><div>{rich(x)}</div></div>' for k, x in enumerate(s["items"], 1))
         body = (f'<div class="a" style="left:80px;right:80px;top:84px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:22px"><h2 style="font-size:58px;white-space:nowrap">{rich(s["title"])}</h2><div class="tag" style="font-size:32px;white-space:nowrap;padding:12px 24px">SAVE KARO</div></div>{items}'
                 f'<div style="background:{NAVY};color:#fff;border-radius:34px;padding:34px 40px;margin-top:38px" class="dk"><div style="font:900 42px/1.25 Inter;color:{GOLD}">{rich(s["box_title"])}</div><div style="font:600 35px/1.42 Inter;margin-top:14px">{rich(s["box"])}</div></div>'
                 f'<div style="font:800 40px/1.3 Inter;margin-top:30px;text-align:center">{rich(s["cta"])}</div></div>')

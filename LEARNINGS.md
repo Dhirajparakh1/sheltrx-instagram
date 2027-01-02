@@ -15,7 +15,8 @@ Baseline before 16 Dec 2026 (news-page format, 7 posts): reach 12-35 per post, a
 | 2026-12-26 | SCAM | carousel 5 slides, Bunty look | Scam ho gaya? Pehle ye 5 kaam karo (1930, bank, portal, saboot, recovery scam) + RBI rule from 1 Jan 2027 | Scam ho gaya? | 8 (~35h, media 17995398126094917) | ~4 (account-level, 26 Dec) | 0 | 0 | 0 | 0.4 (~35h) |
 | 2026-12-28 | SCAM | stick-story reel 30s, Bunty voice | Case #2 QR aur PIN thag | Do minute mein mera sofa bik gaya | 133 (~35h, media 18135555418866302) | ~120 (account-level, 28 Dec) | 0 | 0 | n/a (followers 26) | 13.3 (~35h) |
 | 2026-12-30 | TUMHARE HAQ | stick-story reel 30s, Bunty voice | Case #3 Restaurant service charge | Bill mein sau rupaye extra? Kis baat ke? | 134 (~35h, media 18141467059658785) | ~120 (account-level reach 140 on 30 Dec, split not read) | 1 | 0 | n/a (followers 26) | 14.0 (~35h) |
-| 2027-01-01 | SCAM | stick-story reel 30s, Bunty voice | Case #4 Bijli kat jayegi message | Aaj raat nau baje tumhari bijli kat jayegi! | pending (posted ~19:01 IST, media 18664387129000178) | | | | | |
+| 2027-01-01 | SCAM | stick-story reel 30s, Bunty voice | Case #4 Bijli kat jayegi message | Aaj raat nau baje tumhari bijli kat jayegi! | 139 (~11h, media 18664387129000178) | ~149 (account-level, 1 Jan) | 0 | 0 | n/a (followers 26) | 0 (~11h) |
+| 2027-01-02 | SCAM + HAQ | carousel 5 slides, Bunty look | Ye 4 number save karo (1930, 1915, 14448, 139) + fake customer care | Thage gaye? | pending (awaiting approval) | | | | | |
 
 ## Notes
 - 2026-12-18 (Windsor, 48h): 16 Dec reel = best reach yet (39 vs 12-35 before), 50 views, 5 likes, 0 saves/shares/follows/comments. Avg watch 6.1 s of 29 s: people leave early. Stick-story shorts (from 18 Dec) open on a picture + situation in the first second to hold longer.
@@ -45,6 +46,10 @@ Baseline before 16 Dec 2026 (news-page format, 7 posts): reach 12-35 per post, a
 - Follows per 1,000 views by topic: SCAM about 0.6 (+1 over 1,603 views, one follower is noise); TUMHARE HAQ 0 (26 before, 26 now, 163 views); old topics 0 (634 views).
 - Pattern: every reel except Case #1 stops at 130-150 reach, so that looks like Instagram's first test batch. Case #1 had the lowest skip and the best watch share (52%) and was the only one pushed past it. Opening on a small money conflict (Rs 100) did not hold people; a threat from an "official" did.
 - Lesson applied to Case #4: go back to Case #1's recipe. First line is the threat itself with a deadline ("Aaj raat nau baje tumhari bijli kat jayegi!"), a fake officer who gives orders, and a two-step joke ("subah se bijli hi nahi hai" / "toh phir main kya kaatun?") at 12-16 s where people used to leave. Target: skip under 36%, watch over 50%.
+
+- 2027-01-02 (Windsor, ~11h): Case #4 bijli message: reach 139, 167 views, 4 likes, 0 saves/shares/comments, avg watch 10.3 s of 29.7 s (35%), skip 39.0%. Targets missed (skip under 36%, watch over 50%), so a threat opening alone does not repeat Case #1. Older: 30 Dec 135 reach / 168 views / 1 save, 28 Dec 134 / 163, 26 Dec carousel 12 / 29, 25 Dec 1100 / 1411 / 2 saves, 23 Dec 135 / 164, 21 Dec 130 / 166, 18 Dec 148 / 185, 16 Dec 45 / 62, 19 Dec carousel 19 / 57. Followers 26, media 17. Account reach: 30 Dec 140 (121 non-followers), 31 Dec 53 (37), 1 Jan 165 (149).
+- Follows per 1,000 views by topic: SCAM about 0.6 (+1 over 1,770 views on 4 posts, noise); TUMHARE HAQ 0 (168 views); old topics 0 (634 views).
+- Lesson applied to the 2 Jan carousel: the 26 Dec one hid its value behind the swipe (12 reach, 0 saves). So today's cover already shows all 4 numbers: slide 1 and the story are worth saving alone, and the ask is one 1-minute action plus "ghar ke group mein bhejo". Judge on saves and shares.
 
 ## Weekly lessons
 - Week of 21-27 Dec: a SCAM story reel with the Bunty voice reached 7x more than any PG/salary reel. Carousels still stay inside followers (8 and 17 reach). Still 0 net follows. Next: keep SCAM reels, test a specific send-to ask, watch shares.
